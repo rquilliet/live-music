@@ -6,7 +6,7 @@
  "low_below": 3,
  "cost": {
   "date": "2026-11-29",
-  "usd": 2.0815,
+  "usd": 2.2213,
   "steps": [
    {
     "what": "genres",
@@ -34,6 +34,13 @@
     "tokens_in": 144688,
     "tokens_out": 131593,
     "usd": 2.0066
+   },
+   {
+    "what": "troubleshooting",
+    "model": "Claude Code",
+    "batch": false,
+    "calls": 1,
+    "usd": 0.1398
    }
   ]
  },
@@ -761,7 +768,7 @@
   {
    "date": "2026-11-29",
    "run_url": "https://github.com/rquilliet/live-music/actions/runs/46268763011",
-   "usd": 2.0815,
+   "usd": 2.2213,
    "sources": {
     "opendata": 1171,
     "bataclan": 47,
