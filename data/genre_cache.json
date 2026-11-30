@@ -480,6 +480,16 @@
 "jazz violin"
 ]
 },
+"38riv-jazz-club|dorothy donegan par nina gat femmage au 38riv jazz club": {
+"genres": [
+"jazz"
+],
+"is_music": true,
+"subgenres": [
+"stride piano",
+"boogie-woogie"
+]
+},
 "38riv-jazz-club|duved trio django afternoon au 38riv jazz club": {
 "genres": [
 "jazz"
@@ -699,6 +709,15 @@
 "subgenres": [
 "cabaret",
 "swing"
+]
+},
+"38riv-jazz-club|geoffrey loyaux trio django afternoon au 38riv jazz club": {
+"genres": [
+"jazz"
+],
+"is_music": true,
+"subgenres": [
+"gypsy jazz"
 ]
 },
 "38riv-jazz-club|gilliam sayad standards trio au 38riv jazz club": {
@@ -3309,6 +3328,14 @@
 "is_music": true,
 "subgenres": []
 },
+"badaboum|jigitz en concert": {
+"genres": [
+"hip-hop",
+"electro"
+],
+"is_music": true,
+"subgenres": []
+},
 "badaboum|joker out": {
 "genres": [
 "rock",
@@ -3623,6 +3650,11 @@
 "subgenres": [
 "psychedelic"
 ]
+},
+"bal-chavaux|inauguration du bal chavaux": {
+"genres": [],
+"is_music": false,
+"subgenres": []
 },
 "bal-chavaux|jazz": {
 "genres": [
@@ -6784,6 +6816,16 @@
 "mélodie française"
 ]
 },
+"chapelle-notre-dame-des-anges|concertos pour la nuit de noel": {
+"genres": [
+"classical"
+],
+"is_music": true,
+"subgenres": [
+"baroque",
+"concerto"
+]
+},
 "chapelle-saint-louis-de-l-ecole-militaire|concert du 11 novembre les polytechniciens chantent pour le bleuet de france": {
 "genres": [
 "classical"
@@ -8480,6 +8522,13 @@
 "poetry and music"
 ]
 },
+"conservatoire-municipal-jean-philippe-rameau|escapade musicale d elle a lui": {
+"genres": [
+"chanson"
+],
+"is_music": true,
+"subgenres": []
+},
 "conservatoire-municipal-jean-philippe-rameau|escapade musicale voyage autour de faust": {
 "genres": [
 "classical"
@@ -9565,6 +9614,16 @@
 "traditional songs"
 ]
 },
+"eglise-saint-joseph-des-carmes|concert de noel sur les antiennes des o de marc antoine charpentier": {
+"genres": [
+"classical"
+],
+"is_music": true,
+"subgenres": [
+"baroque",
+"sacred choral"
+]
+},
 "eglise-saint-louis-en-l-ile|a la lueur des bougies stabat mater de dvorak": {
 "genres": [
 "classical"
@@ -10042,6 +10101,16 @@
 "subgenres": [
 "gypsy music",
 "tzigane"
+]
+},
+"eglise-st-antoine-des-quinze-vingts|fiesta latina": {
+"genres": [
+"classical",
+"latin"
+],
+"is_music": true,
+"subgenres": [
+"orchestral"
 ]
 },
 "eglise-st-jean-bosco|concert d orgue caritatif au profit de la renovation de l eglise art deco st jean bosco": {
@@ -11874,6 +11943,19 @@
 "disco"
 ]
 },
+"generator-paris|kaleifroscope 3 a l auberge generator paris entree gratuite sur inscription via shotgun": {
+"genres": [
+"afro",
+"electro",
+"latin"
+],
+"is_music": true,
+"subgenres": [
+"amapiano",
+"dancehall",
+"afrobeats"
+]
+},
 "glazart|after o clock x la plage open air camporeale opak sonia michigan": {
 "genres": [
 "electro"
@@ -12241,6 +12323,14 @@
 "subgenres": [
 "neo-soul"
 ]
+},
+"ground-control|le noel du motel a ground control": {
+"genres": [
+"indie",
+"rock"
+],
+"is_music": true,
+"subgenres": []
 },
 "gymnase-du-college-buffon|melomanes en culotte courte en attendant noel": {
 "genres": [
@@ -13961,6 +14051,13 @@
 "chanson à texte"
 ]
 },
+"la-bellevilloise|la bete devorante": {
+"genres": [
+"rock"
+],
+"is_music": true,
+"subgenres": []
+},
 "la-bellevilloise|la fusion": {
 "genres": [
 "hip-hop",
@@ -14503,6 +14600,15 @@
 ],
 "is_music": true,
 "subgenres": []
+},
+"la-boule-noire|d2r elyaquim": {
+"genres": [
+"hip-hop"
+],
+"is_music": true,
+"subgenres": [
+"rap français"
+]
 },
 "la-boule-noire|da break": {
 "genres": [
@@ -15557,6 +15663,16 @@
 "neo-soul"
 ]
 },
+"la-cigale|ballake sissoko": {
+"genres": [
+"world"
+],
+"is_music": true,
+"subgenres": [
+"kora",
+"mandingue"
+]
+},
 "la-cigale|beendo z": {
 "genres": [
 "hip-hop"
@@ -16197,6 +16313,15 @@
 ],
 "is_music": true,
 "subgenres": []
+},
+"la-cigale|pit baccardi": {
+"genres": [
+"hip-hop"
+],
+"is_music": true,
+"subgenres": [
+"rap français"
+]
 },
 "la-cigale|programme phare": {
 "genres": [
@@ -20043,6 +20168,17 @@
 "rap français"
 ]
 },
+"la-mission-bretonne-ti-ar-vretoned|fest noz en collaboration avec notre dame des champs": {
+"genres": [
+"folk",
+"world"
+],
+"is_music": true,
+"subgenres": [
+"fest-noz",
+"breton"
+]
+},
 "la-peniche-pop|festival re mix a l ecoute des fantomes": {
 "genres": [
 "experimental"
@@ -21684,6 +21820,13 @@
 ]
 },
 "la-station|soiree de soutien aux caisses de greve": {
+"genres": [
+"electro"
+],
+"is_music": true,
+"subgenres": []
+},
+"la-station|soiree de soutien love letter": {
 "genres": [
 "electro"
 ],
@@ -25425,6 +25568,16 @@
 "doom"
 ]
 },
+"le-trianon|arnold turboust": {
+"genres": [
+"pop",
+"chanson"
+],
+"is_music": true,
+"subgenres": [
+"synth-pop"
+]
+},
 "le-trianon|bag show 2026": {
 "genres": [],
 "is_music": false,
@@ -27498,6 +27651,16 @@
 "lyric singing"
 ]
 },
+"mairie-du-5e-arrondissement|concert symphonique du nouvel an chinois a la mairie du 5eme orchestre philharmonique logos": {
+"genres": [
+"classical"
+],
+"is_music": true,
+"subgenres": [
+"symphonic",
+"choral"
+]
+},
 "mairie-du-5eme-agora-jacqueline-de-romilly|concert de musique de chambre": {
 "genres": [
 "classical"
@@ -27505,6 +27668,16 @@
 "is_music": true,
 "subgenres": [
 "chamber music"
+]
+},
+"mairie-du-7e-arrondissement|concert de musique ancienne": {
+"genres": [
+"classical"
+],
+"is_music": true,
+"subgenres": [
+"baroque",
+"early music"
 ]
 },
 "mairie-du-7e-arrondissement|sonates de francis poulenc": {
@@ -27694,6 +27867,16 @@
 "subgenres": [
 "russian folk",
 "orthodox choral"
+]
+},
+"maison-de-victor-hugo|ruy blas concert et master classe pianoforte": {
+"genres": [
+"classical"
+],
+"is_music": true,
+"subgenres": [
+"romantic",
+"pianoforte"
 ]
 },
 "maison-de-victor-hugo|ruy blas de victor hugo": {
@@ -29363,6 +29546,16 @@
 "is_music": true,
 "subgenres": []
 },
+"nouveau-casino|chase matthew": {
+"genres": [
+"folk",
+"rock"
+],
+"is_music": true,
+"subgenres": [
+"country"
+]
+},
 "nouveau-casino|city of the sun": {
 "genres": [
 "indie",
@@ -29823,6 +30016,16 @@
 ],
 "is_music": true,
 "subgenres": []
+},
+"olympia|lola young": {
+"genres": [
+"pop",
+"soul-rnb"
+],
+"is_music": true,
+"subgenres": [
+"alt-pop"
+]
 },
 "olympia|marc lavoine": {
 "genres": [
@@ -30785,6 +30988,17 @@
 "singer-songwriter"
 ]
 },
+"petit-bain|helena deland": {
+"genres": [
+"indie",
+"folk"
+],
+"is_music": true,
+"subgenres": [
+"dream pop",
+"singer-songwriter"
+]
+},
 "petit-bain|henge": {
 "genres": [
 "electro",
@@ -31134,6 +31348,17 @@
 "is_music": true,
 "subgenres": [
 "thrash metal"
+]
+},
+"petit-bain|paco versailles": {
+"genres": [
+"electro",
+"latin"
+],
+"is_music": true,
+"subgenres": [
+"flamenco",
+"nu-disco"
 ]
 },
 "petit-bain|pearl the oysters": {
@@ -32770,6 +32995,16 @@
 "symphonic"
 ]
 },
+"philharmonie|votia en concert a paris maloya la reunion": {
+"genres": [
+"world"
+],
+"is_music": true,
+"subgenres": [
+"maloya",
+"créole"
+]
+},
 "philharmonie|vox naturae": {
 "genres": [
 "classical"
@@ -33189,6 +33424,13 @@
 "subgenres": [
 "improvisation"
 ]
+},
+"point-ephemere|f e g take over": {
+"genres": [
+"electro"
+],
+"is_music": true,
+"subgenres": []
 },
 "point-ephemere|face b jam": {
 "genres": [
@@ -34999,6 +35241,13 @@
 "genres": [
 "pop",
 "chanson"
+],
+"is_music": true,
+"subgenres": []
+},
+"popup|mstrklsh 1 the velvet brothers ppin platine mstrklsh dj s": {
+"genres": [
+"electro"
 ],
 "is_music": true,
 "subgenres": []
@@ -42176,6 +42425,17 @@
 "harp"
 ]
 },
+"theatre-silvia-monfort|ukraine creation sonore guerre et exil": {
+"genres": [
+"experimental",
+"classical"
+],
+"is_music": true,
+"subgenres": [
+"electroacoustic",
+"sound art"
+]
+},
 "theatre-silvia-monfort|while my guitar gently weeps quand recit personnel et musique se rencontrent au theatre silvia monfort": {
 "genres": [],
 "is_music": false,
@@ -42284,6 +42544,16 @@
 "subgenres": [
 "mélodie française",
 "opera"
+]
+},
+"zenith-de-paris-la-villette|the sheepdogs au trabendo": {
+"genres": [
+"rock"
+],
+"is_music": true,
+"subgenres": [
+"southern rock",
+"classic rock"
 ]
 },
 "zenith-paris|acid arab": {
@@ -42881,6 +43151,13 @@
 "ukrainian pop"
 ]
 },
+"zenith-paris|loic nottet": {
+"genres": [
+"pop"
+],
+"is_music": true,
+"subgenres": []
+},
 "zenith-paris|makala": {
 "genres": [
 "hip-hop"
@@ -43189,6 +43466,16 @@
 "subgenres": [
 "amapiano",
 "afropop"
+]
+},
+"zenith-paris|ub40": {
+"genres": [
+"reggae"
+],
+"is_music": true,
+"subgenres": [
+"pop reggae",
+"lovers rock"
 ]
 },
 "zenith-paris|valery meladze": {
