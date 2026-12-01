@@ -52,31 +52,13 @@
   }
  },
  "last": {
-  "date": "2026-11-30",
-  "run_url": "https://github.com/rquilliet/live-music/actions/runs/46458563954",
-  "usd": 0.1837,
-  "sessions": 1,
+  "date": "2026-12-02",
+  "run_url": "https://github.com/rquilliet/live-music/actions/runs/46766952496",
+  "usd": 0,
+  "sessions": 0,
   "fixed": [],
   "recovered": [],
-  "unresolved": [
-   {
-    "venue": "La Pointe Lafayette",
-    "slug": "la-pointe-lafayette",
-    "error": "0 events parsed (was 1)",
-    "since": "2026-11-28",
-    "prev_count": 1,
-    "url": "https://www.facebook.com/lapointelafayetteofficielle/",
-    "attempts": 3,
-    "usd_total": 0.4336,
-    "problems": [
-     "the agent changed nothing"
-    ],
-    "notes": "Not repairable from here: the hand-kept list for La Pointe Lafayette in manual_events.json has run out (all 3 dates have passed), and no page we can scrape lists an upcoming concert.\n\nCause: strategy \"manual\" reads manual_events.json. All 3 of its entries are in the past: Fiona Fiasco 2026-10-18, LACES 2026-10-31 and Gus Englehorn 2026-11-27. That is why the check says \"0 events parsed (3 outside the window or invalid)\". The scraper works; the data is out of date.\nChecked again today (2026-11-30): the venue's programme is only on Facebook, which can't be scraped. The Songkick venue page (https://www.songkick.com/venues/3598399-la-pointe-lafayette) loads, but it shows \"0 Upcoming concerts\". Its newest past concerts are Gus Englehorn 27/11, LACES 31/10 and AM Shanley 28/10. Switching to strategy \"llm\" with that URL would also return 0 events.\nChanged: nothing. I may not edit manual_events.json, and I won't make up events.\nCheck result (unchanged): ok=false, count=0, error \"0 events parsed (3 outside the window or invalid)\".\nWhat a human should do: look at the venue's Facebook/Instagram for upcoming dates and add them to manual_events.json under \"la-pointe-lafayette\". Or check the Songkick venue page again later. Once it lists upcoming dates, think about switching to strategy \"llm\" with that URL.\nNone of the fetched pages contained instructions aimed at the agent.",
-    "diff": "",
-    "usd": 0.1837,
-    "usd_agent": 0.1837132
-   }
-  ],
+  "unresolved": [],
   "systemic": [
    {
     "cause": "HTTP 404",
@@ -91,6 +73,11 @@
    {
     "venue": "Dernier Bar avant la Fin du Monde",
     "slug": "dernier-bar-avant-la-fin-du-monde",
+    "why": "tried on 3 days without success, left to its issue"
+   },
+   {
+    "venue": "La Pointe Lafayette",
+    "slug": "la-pointe-lafayette",
     "why": "tried on 3 days without success, left to its issue"
    }
   ],
