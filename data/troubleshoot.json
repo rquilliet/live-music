@@ -49,18 +49,13 @@
    ],
    "usd": 0.4336,
    "issue": "REM-97"
-  },
-  "instants-chavires": {
-   "since": "2026-12-03",
-   "days": [],
-   "usd": 0.0
   }
  },
  "last": {
-  "date": "2026-12-04",
-  "run_url": "https://github.com/rquilliet/live-music/actions/runs/47275292129",
-  "usd": 0.0,
-  "sessions": 1,
+  "date": "2026-12-05",
+  "run_url": "https://github.com/rquilliet/live-music/actions/runs/47526562289",
+  "usd": 0,
+  "sessions": 0,
   "fixed": [],
   "recovered": [],
   "unresolved": [],
@@ -74,219 +69,231 @@
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EB1Wf72HuZddYTVY1, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7Gem7xhftajMsY7ht, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Accor Arena"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EC8ETpHTZ1dPHrs2w, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7J3rFyrvfJGc5Hfv5, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "L'Olympia"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9ED4JZE7eNfp9m2iS2, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7KDnw6dX3irU54hti, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Zénith Paris"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EDy7tqW1uD4zmFi9L, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7LMWWV5GqGvKtuoYB, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Seine Musicale"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EFAnw691ANgtjVVfW, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7MUjCm3kjVysSKC6p, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Plenitude Arena"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EG3P226qB6rbqJnPt, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7NcC7AEHENJNuGo67, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Alhambra"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EGzSAVm7q6ro2qQ5H, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7PjfEVEugAm46eQXS, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Cabaret Sauvage"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EHuzG38qERT7Fy6Y2, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7Qrd7JEN9xZzs51Mf, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Bellevilloise"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EJpKMqPMKyz2Yy9ew, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7RybbWNFAsMXdjsv4, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Marbrerie"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9ELDAVdniLebBHFnQy, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7T7oXFc1StqsTYzJp, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Plan"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EPZa7pe24nJtKEMkr, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7Xg9LiqZtsAnGoDev, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Glazart"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EQeZPoNZccwGWHoAX, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7YqqgGt8gEAR8wWL9, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Machine du Moulin Rouge"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9ERe5pNQjpG2KjiErd, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7Zx4rkptVjNcxwVHk, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Duc des Lombards"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9ESgLdpixcA1SQH6rd, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7b62mRjL4G9JBdRi3, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Baiser Salé"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9ETdtJptDkQvcSX3ij, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7cDjzrafaUZwpkbn1, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Centquatre"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EUsJNwFUdYECMurny, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7dMhzwHvbQ6Ek3D8V, path: /v1/messages, type: invalid_request_error)",
+    "venues": [
+     "La Petite Halle"
+    ]
+   },
+   {
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7eXQ8J3xTkUmGkEzC, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Grand Rex"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EW2GJG4f1L2jRj7zv, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7fctLPtG8VJ1wwWqF, path: /v1/messages, type: invalid_request_error)",
+    "venues": [
+     "Mains d'Œuvres"
+    ]
+   },
+   {
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7gicWLNpBxW3GP8z2, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Badaboum"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EWwKnzpuoLeVHtcDQ, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7hpqRFTQ8SLJzGFR8, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Philharmonie de Paris"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EXtsAhheJmrJ5ZF7U, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7iy3bNiDqhqwqY5fT, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Trabendo"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EYoSS2teKE6Fxrw4z, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7k628YujUSKYMK2Td, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "FGO-Barbara"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EZkFEA5PFU43sw3FC, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7mHhPjddqJ6owUU36, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Station - Gare des Mines"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EajXouPgDznSu4Mft, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7nRQn3kLFGSzuUXsu, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Cirque Electrique"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9Ebe6LVYZYpN3BkxEV, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7obc5VjnPaX1PQdpr, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Dame de Canton"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9Ed5RBESX2rso6Ycpd, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7qMXSAE81tdqQh84V, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Bal Blomet"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9Ee5StkXBZxG8hV5yn, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7rWE7xXJTvh71jXQF, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Studio de l'Ermitage"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9Ef3VXKTNZQhAhVyq5, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7srqCZNsW37EQzkNG, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Les Trois Baudets"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EgJeFXvRxNuVHoLTh, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7ty4LuKRC1VG84WDi, path: /v1/messages, type: invalid_request_error)",
+    "venues": [
+     "Le 360 Paris Music Factory"
+    ]
+   },
+   {
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7v7GnKKmKARKd3CoQ, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Triton"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EhFCe5f997W1VQSkd, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7wEVPA5VoR3imFr8N, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Dynamo de Banlieues Bleues"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EiQ9ugJStbPKnCT4U, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7xRfpScmkJmuMouhR, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Canal 93"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EjJxtJxTxbq1CyW16, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig7yviQZCZmK6U1ud6S, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Espace 1789"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EkacEaLMMUSERYRbq, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig814g5CYjh7K3nw9hW, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Gaîté Lyrique"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EmTCayLrURt1HhCqk, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig82CPXyqJdETkMBCEc, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "PopUp!"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EnN2EWk7R33EauUQN, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig83LMDJKPH6pK57k12, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Le Truskel"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EoHaxjsfxmCT8DErg, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig84Spd8wHDpexQqa1W, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "Nouveau Casino"
     ]
    },
    {
-    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chg9EpCeb1WiCAuaMhek2, path: /v1/messages, type: invalid_request_error)",
+    "cause": "Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chig85cGqjgJPoedz2JLx, path: /v1/messages, type: invalid_request_error)",
     "venues": [
      "La Générale"
-    ]
-   },
-   {
-    "cause": "Credit balance is too low",
-    "venues": [
-     "Instants Chavirés"
     ]
    }
   ],
