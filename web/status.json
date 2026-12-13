@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T20:01:38Z",
- "today": "2026-12-12",
- "duration_s": 202,
- "run_url": "https://github.com/rquilliet/live-music/actions/runs/49019321689",
+ "generated_at": "2026-12-13T19:28:22Z",
+ "today": "2026-12-13",
+ "duration_s": 199,
+ "run_url": "https://github.com/rquilliet/live-music/actions/runs/49153029032",
  "low_below": 3,
  "cost": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "usd": 0,
   "steps": []
  },
@@ -15,36 +15,36 @@
    "slug": "opendata",
    "strategy": "opendata",
    "url": "https://opendata.paris.fr/explore/dataset/que-faire-a-paris-/",
-   "prev_count": 1232,
-   "seconds": 5.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "prev_count": 1200,
+   "seconds": 6.2,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 1200,
-   "last_ok": "2026-12-12"
+   "count": 1174,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Le Bataclan",
    "slug": "bataclan",
    "strategy": "bataclan",
    "url": "https://www.bataclan.fr/programmation",
-   "prev_count": 50,
+   "prev_count": 49,
    "seconds": 0.5,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
    "count": 49,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "La Cigale",
    "slug": "la-cigale",
    "strategy": "cigale",
    "url": "https://lacigale.fr/programmation/",
-   "prev_count": 97,
-   "seconds": 1.7,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "prev_count": 96,
+   "seconds": 0.2,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 96,
-   "last_ok": "2026-12-12"
+   "count": 95,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "La Boule Noire",
@@ -52,11 +52,11 @@
    "strategy": "boulenoire",
    "url": "https://laboule-noire.fr/",
    "prev_count": 70,
-   "seconds": 5.1,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 4.9,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 70,
-   "last_ok": "2026-12-12"
+   "count": 69,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Le Trianon",
@@ -64,11 +64,11 @@
    "strategy": "trianon",
    "url": "https://www.letrianon.fr/fr/programmation/",
    "prev_count": 35,
-   "seconds": 1.6,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 1.5,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
    "count": 35,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Élysée Montmartre",
@@ -76,11 +76,11 @@
    "strategy": "trianon",
    "url": "https://www.elyseemontmartre.com/fr/programmation/",
    "prev_count": 47,
-   "seconds": 1.8,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 1.5,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 47,
-   "last_ok": "2026-12-12"
+   "count": 46,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "La Maroquinerie",
@@ -88,11 +88,11 @@
    "strategy": "maroquinerie",
    "url": "https://www.lamaroquinerie.fr/fr/agenda/",
    "prev_count": 115,
-   "seconds": 1.8,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 2.2,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 115,
-   "last_ok": "2026-12-12"
+   "count": 114,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Petit Bain",
@@ -100,23 +100,23 @@
    "strategy": "petitbain",
    "url": "https://petitbain.org/agenda/",
    "prev_count": 41,
-   "seconds": 0.9,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 1.0,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
    "count": 41,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Point Éphémère",
    "slug": "point-ephemere",
    "strategy": "pointephemere",
    "url": "https://www.pointephemere.org/agenda",
-   "prev_count": 60,
-   "seconds": 1.3,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "prev_count": 55,
+   "seconds": 1.0,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 55,
-   "last_ok": "2026-12-12"
+   "count": 53,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Café de la Danse",
@@ -124,11 +124,11 @@
    "strategy": "cafedeladanse",
    "url": "https://www.cafedeladanse.com/",
    "prev_count": 23,
-   "seconds": 0.7,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 3.0,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
    "count": 23,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Le Hasard Ludique",
@@ -136,11 +136,11 @@
    "strategy": "hasardludique",
    "url": "https://www.lehasardludique.paris/programmation",
    "prev_count": 10,
-   "seconds": 2.6,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 2.1,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 10,
-   "last_ok": "2026-12-12"
+   "count": 11,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "New Morning",
@@ -149,7 +149,7 @@
    "url": "https://www.newmorning.com/programmation.html",
    "prev_count": 71,
    "seconds": 0.6,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
    "error": "HTTP 404 for https://www.newmorning.com/programmation.html",
    "last_ok": "2026-10-06",
@@ -163,22 +163,22 @@
    "url": "https://www.instantschavires.com/musique/concerts/",
    "prev_count": 1,
    "seconds": 1.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "low",
    "count": 1,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Bal Chavaux",
    "slug": "bal-chavaux",
    "strategy": "balchavaux",
    "url": "https://balchavaux.fr/agenda",
-   "prev_count": 44,
-   "seconds": 24.9,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "prev_count": 42,
+   "seconds": 27.7,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 42,
-   "last_ok": "2026-12-12"
+   "count": 40,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Supersonic",
@@ -186,10 +186,10 @@
    "strategy": "tribe",
    "url": "https://supersonic-club.fr",
    "prev_count": 61,
-   "seconds": 0.8,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 1.2,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-12&page=1",
+   "error": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-13&page=1",
    "last_ok": "2026-09-30",
    "failing_since": "2026-10-01",
    "carried": 0
@@ -200,8 +200,8 @@
    "strategy": "dernierbar",
    "url": "https://dernierbar.com/pages/paris",
    "prev_count": 1,
-   "seconds": 0.4,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 0.7,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
    "error": "0 events parsed (was 1)",
    "last_ok": "2026-10-27",
@@ -215,7 +215,7 @@
    "url": "https://www.facebook.com/lapointelafayetteofficielle/",
    "prev_count": 1,
    "seconds": 0.0,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
    "error": "0 events parsed (was 1)",
    "last_ok": "2026-11-27",
@@ -227,12 +227,12 @@
    "slug": "sunset-sunside",
    "strategy": "tribe",
    "url": "https://www.sunset-sunside.com",
-   "prev_count": 171,
-   "seconds": 12.3,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "prev_count": 167,
+   "seconds": 13.6,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "ok",
-   "count": 167,
-   "last_ok": "2026-12-12"
+   "count": 164,
+   "last_ok": "2026-12-13"
   },
   {
    "venue": "Accor Arena",
@@ -241,9 +241,9 @@
    "url": "https://www.accorarena.com/fr/programmation",
    "prev_count": 5,
    "seconds": 0.3,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReQ89Bd8M7PsFgb5HZ, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwK3jQjoGbWWAX92hY, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 1
@@ -255,9 +255,9 @@
    "url": "https://www.olympiahall.com/",
    "prev_count": 15,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReRCdULpnFGHMMf3zR, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwL7UnZ5sYUVc189bt, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 11
@@ -269,12 +269,12 @@
    "url": "https://www.zenith-paris.com/",
    "prev_count": 103,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReS9S77RsTH2eLr6kQ, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwM3HUqA9pi74qdPtj, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 95
+   "carried": 94
   },
   {
    "venue": "La Seine Musicale",
@@ -283,12 +283,12 @@
    "url": "https://www.laseinemusicale.com/",
    "prev_count": 64,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReT2GZGxmtQYB57sJZ, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwMtPWVAvXbzkmwuVw, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 58
+   "carried": 56
   },
   {
    "venue": "Plenitude Arena",
@@ -297,12 +297,12 @@
    "url": "https://www.plenitudearena.com/",
    "prev_count": 38,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReTtrfWAEfa3Cv9Ybi, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwNkiozBJZEQ6RkbuU, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 37
+   "carried": 36
   },
   {
    "venue": "Alhambra",
@@ -311,12 +311,12 @@
    "url": "https://www.alhambra-paris.com/",
    "prev_count": 53,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReUmwc7k53z161zjun, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwPc5EaaihFy54aVxK, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 46
+   "carried": 45
   },
   {
    "venue": "Cabaret Sauvage",
@@ -325,12 +325,12 @@
    "url": "https://www.cabaretsauvage.com/agenda",
    "prev_count": 44,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReVgm4mHHxbHde5McE, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwQTutqHf5TkrS19Kn, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-03",
    "failing_since": "2026-12-04",
-   "carried": 38
+   "carried": 36
   },
   {
    "venue": "La Bellevilloise",
@@ -339,12 +339,12 @@
    "url": "https://www.labellevilloise.com/agenda/",
    "prev_count": 58,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReWab2dwaUmssSHTQN, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwRLkT3Qxnn6gQoT24, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 39
+   "carried": 36
   },
   {
    "venue": "La Marbrerie",
@@ -352,13 +352,13 @@
    "strategy": "llm",
    "url": "https://www.lamarbrerie.fr/agenda/",
    "prev_count": 20,
-   "seconds": 0.3,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 0.2,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReXTv9FvCwQndXKuUh, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwSBbiCBocR4fy1tjf, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 13
+   "carried": 11
   },
   {
    "venue": "Le Plan",
@@ -367,9 +367,9 @@
    "url": "https://www.leplan.com/",
    "prev_count": 15,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReYqWgxu4JkRkWqdxo, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwT4vuh2Lf5u7Cy3Uh, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 13
@@ -380,8 +380,8 @@
    "strategy": "llm",
    "url": "https://www.file7.com/agenda",
    "prev_count": 9,
-   "seconds": 0.6,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 0.7,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
    "error": "HTTP 404 for https://www.file7.com/agenda",
    "last_ok": "2026-10-23",
@@ -395,12 +395,12 @@
    "url": "https://www.glazart.com/agenda/",
    "prev_count": 9,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRecPLPcwiMdBtZo2e8, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwX62oDfQWQtitEU2y, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-03",
    "failing_since": "2026-12-04",
-   "carried": 7
+   "carried": 6
   },
   {
    "venue": "La Machine du Moulin Rouge",
@@ -409,12 +409,12 @@
    "url": "https://www.lamachinedumoulinrouge.com/agenda/",
    "prev_count": 29,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRedHAC7NNDXJThUjot, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwXwdHo8QiLTe7coE7, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 23
+   "carried": 21
   },
   {
    "venue": "Duc des Lombards",
@@ -423,9 +423,9 @@
    "url": "https://www.ducdeslombards.com/",
    "prev_count": 9,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReeAExpe19ohjdM5Qb, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwYoxnzmeYM9hZDbHB, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 5
@@ -437,12 +437,12 @@
    "url": "https://www.lebaisersale.com/fr/agenda",
    "prev_count": 24,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRef3aNBNDx2G5uC5yz, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwZfZFaKZyk37FUdNk, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 8
+   "carried": 6
   },
   {
    "venue": "Le Centquatre",
@@ -451,12 +451,12 @@
    "url": "https://www.104.fr/",
    "prev_count": 18,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRefvf8xKJ4B1ZKtCQi, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwaVfLGeWx6Xgmi4AG, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 13
+   "carried": 12
   },
   {
    "venue": "La Petite Halle",
@@ -465,12 +465,12 @@
    "url": "https://www.lapetitehalle.com/programmation/",
    "prev_count": 14,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRegqj1XFWipxtQsSPe, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwbLGHiVYDZFP6ztDt, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-04",
    "failing_since": "2026-12-05",
-   "carried": 9
+   "carried": 8
   },
   {
    "venue": "Le Grand Rex",
@@ -479,12 +479,12 @@
    "url": "https://www.legrandrex.com/evenement/",
    "prev_count": 78,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRehip1yrEW4gfDHo4e, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwcCra4Zf2zNQBmp3M, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 75
+   "carried": 74
   },
   {
    "venue": "Mains d'Œuvres",
@@ -493,12 +493,12 @@
    "url": "https://mainsdoeuvres.org/",
    "prev_count": 6,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReidNoBJ7to7MJd7Ar, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwd6SGeRvU5WSA7SSt, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-04",
    "failing_since": "2026-12-05",
-   "carried": 5
+   "carried": 4
   },
   {
    "venue": "Badaboum",
@@ -506,13 +506,13 @@
    "strategy": "llm",
    "url": "https://badaboum.paris/agenda/",
    "prev_count": 21,
-   "seconds": 0.3,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 0.2,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRejqocTsK7fkPjZhsm, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwe6hqYAYrfnP4aJHp, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 16
+   "carried": 15
   },
   {
    "venue": "Philharmonie de Paris",
@@ -520,13 +520,13 @@
    "strategy": "llm",
    "url": "https://www.philharmoniedeparis.fr/fr/agenda",
    "prev_count": 270,
-   "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 0.3,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRekm7gRZ5hFR2aiQJp, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwfFAViYtiMiRkTGvP, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 250
+   "carried": 246
   },
   {
    "venue": "Le Trabendo",
@@ -535,12 +535,12 @@
    "url": "https://www.letrabendo.net/programmation/",
    "prev_count": 66,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRemjuZvxSz96Bc5du1, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwg8zLRX5VC6VXUMYi, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 57
+   "carried": 56
   },
   {
    "venue": "FGO-Barbara",
@@ -549,9 +549,9 @@
    "url": "https://fgo-barbara.fr/programmation",
    "prev_count": 15,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRenczKTcJ32whAMmqQ, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwh3KHJnSvwMmBehE3, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-03",
    "failing_since": "2026-12-04",
    "carried": 9
@@ -562,13 +562,13 @@
    "strategy": "llm",
    "url": "https://lastation.paris/stationgdm/agenda",
    "prev_count": 11,
-   "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "seconds": 0.3,
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReoVKu1XrVLod594kj, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwhw9F99mgy1L6PjTF, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 5
+   "carried": 4
   },
   {
    "venue": "Cirque Electrique",
@@ -577,12 +577,12 @@
    "url": "https://www.cirque-electrique.com/agenda",
    "prev_count": 33,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRepPA2PbyraLLUc34z, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwjKyf6oPm6F2tN2D1, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 20
+   "carried": 19
   },
   {
    "venue": "La Dame de Canton",
@@ -591,9 +591,9 @@
    "url": "https://www.damedecanton.com/event-list",
    "prev_count": 17,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReqEzkerEN3KZadbwU, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwkCKJnjtviFmwoPYi, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-03",
    "failing_since": "2026-12-04",
    "carried": 11
@@ -605,12 +605,12 @@
    "url": "https://www.la-java.fr/programmation",
    "prev_count": 8,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRer8pUarWnxcTs9dSH, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwm69H5aWqRWWLXbWQ, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-06",
    "failing_since": "2026-12-07",
-   "carried": 6
+   "carried": 4
   },
   {
    "venue": "DOC",
@@ -619,12 +619,12 @@
    "url": "https://doc.work/project_category/concert/",
    "prev_count": 3,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRes3e56g49MU8iGxL2, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwn1DF9UzmEFyEJWzi, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-07",
    "failing_since": "2026-12-08",
-   "carried": 1
+   "carried": 0
   },
   {
    "venue": "Le Bal Blomet",
@@ -633,12 +633,12 @@
    "url": "https://www.balblomet.fr/agenda",
    "prev_count": 15,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxResuyf9Z2Mk1rmKEe5, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwnunavys3pjq1Gy4e, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 6
+   "carried": 5
   },
   {
    "venue": "Studio de l'Ermitage",
@@ -647,12 +647,12 @@
    "url": "https://www.studio-ermitage.com/index.php/agenda",
    "prev_count": 34,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRetnpDymKbuqFous4M, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwomNpyTRnNV3QsYYA, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-03",
    "failing_since": "2026-12-04",
-   "carried": 27
+   "carried": 26
   },
   {
    "venue": "Les Trois Baudets",
@@ -661,9 +661,9 @@
    "url": "https://lestroisbaudets.com/l-agenda",
    "prev_count": 22,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReugtRUQNqDtLhVLr3, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwpdUCfKxiVeTkmURe, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-03",
    "failing_since": "2026-12-04",
    "carried": 15
@@ -675,12 +675,12 @@
    "url": "https://le360paris.com/programmation/",
    "prev_count": 4,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRevcCbxnyZiQKZMJ6t, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwqXJJts34zYXhhyFU, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-04",
    "failing_since": "2026-12-05",
-   "carried": 1
+   "carried": 0
   },
   {
    "venue": "Le Triton",
@@ -689,12 +689,12 @@
    "url": "https://letriton.com/agenda",
    "prev_count": 38,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRewUnp3faqpE3h6EeL, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwrT7EBPjYFfUKDgjA, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 28
+   "carried": 27
   },
   {
    "venue": "La Dynamo de Banlieues Bleues",
@@ -703,9 +703,9 @@
    "url": "https://www.banlieuesbleues.org/dynamo/",
    "prev_count": 6,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRexVK13EqSj5VUDsbd, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwsNB2xKgWqyniKrSe, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 3
@@ -717,9 +717,9 @@
    "url": "https://www.canal93.com/agendaetbilletterie",
    "prev_count": 1,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxReyTMakokhe9qHt1A6, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwtFWPQsiyuUCaaYmP, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 1
@@ -731,12 +731,12 @@
    "url": "https://www.espace-1789.com/spectacle/saison",
    "prev_count": 37,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRezLvxCASn4FmKFiZL, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwu8LP5EGUfG9izJrU, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-03",
    "failing_since": "2026-12-04",
-   "carried": 33
+   "carried": 32
   },
   {
    "venue": "La Gaîté Lyrique",
@@ -745,9 +745,9 @@
    "url": "https://www.gaite-lyrique.net/agenda/",
    "prev_count": 20,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRf1Em7CaCX95qWJuTR, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwv3QW2JHvUw5vSUSs, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 0
@@ -759,12 +759,12 @@
    "url": "https://www.popup.paris/agenda/",
    "prev_count": 63,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRf27quCSQrGU9sPMYB, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwvwj5iRtH5vkRHpsR, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 50
+   "carried": 48
   },
   {
    "venue": "Le Truskel",
@@ -773,9 +773,9 @@
    "url": "https://www.truskel.fr/",
    "prev_count": 4,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRf31RXDsHXa9P839B1, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwwoZxqZBw4DMgTZZU, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 0
@@ -787,12 +787,12 @@
    "url": "https://nouveaucasino.fr/",
    "prev_count": 25,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRf3tW4eJ8pb17CohiX, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwxfAfyk9DnMRxegum, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
-   "carried": 20
+   "carried": 18
   },
   {
    "venue": "La Générale",
@@ -801,15 +801,81 @@
    "url": "https://www.lagenerale.fr/",
    "prev_count": 9,
    "seconds": 0.2,
-   "checked_at": "2026-12-12T20:01:38Z",
+   "checked_at": "2026-12-13T19:28:22Z",
    "status": "failed",
-   "error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxRf4mLVF4MAXUccons6, path: /v1/messages, type: invalid_request_error)",
+   "error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwyYzcriwY86y3Kbmi, path: /v1/messages, type: invalid_request_error)",
    "last_ok": "2026-12-01",
    "failing_since": "2026-12-03",
    "carried": 1
   }
  ],
  "history": [
+  {
+   "date": "2026-12-13",
+   "run_url": "https://github.com/rquilliet/live-music/actions/runs/49153029032",
+   "usd": 0,
+   "sources": {
+    "opendata": 1174,
+    "bataclan": 49,
+    "la-cigale": 95,
+    "la-boule-noire": 69,
+    "le-trianon": 35,
+    "elysee-montmartre": 46,
+    "la-maroquinerie": 114,
+    "petit-bain": 41,
+    "point-ephemere": 53,
+    "cafe-de-la-danse": 23,
+    "le-hasard-ludique": 11,
+    "new-morning": "HTTP 404 for https://www.newmorning.com/programmation.html",
+    "instants-chavires": 1,
+    "bal-chavaux": 40,
+    "supersonic": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-13&page=1",
+    "dernier-bar-avant-la-fin-du-monde": "0 events parsed (was 1)",
+    "la-pointe-lafayette": "0 events parsed (was 1)",
+    "sunset-sunside": 164,
+    "accor-arena": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwK3jQjoGbWWAX92hY, path: /v1/messages, type: invalid_request_error)",
+    "olympia": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwL7UnZ5sYUVc189bt, path: /v1/messages, type: invalid_request_error)",
+    "zenith-paris": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwM3HUqA9pi74qdPtj, path: /v1/messages, type: invalid_request_error)",
+    "la-seine-musicale": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwMtPWVAvXbzkmwuVw, path: /v1/messages, type: invalid_request_error)",
+    "paris-la-defense-arena": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwNkiozBJZEQ6RkbuU, path: /v1/messages, type: invalid_request_error)",
+    "alhambra": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwPc5EaaihFy54aVxK, path: /v1/messages, type: invalid_request_error)",
+    "cabaret-sauvage": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwQTutqHf5TkrS19Kn, path: /v1/messages, type: invalid_request_error)",
+    "la-bellevilloise": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwRLkT3Qxnn6gQoT24, path: /v1/messages, type: invalid_request_error)",
+    "la-marbrerie": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwSBbiCBocR4fy1tjf, path: /v1/messages, type: invalid_request_error)",
+    "le-plan": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwT4vuh2Lf5u7Cy3Uh, path: /v1/messages, type: invalid_request_error)",
+    "file7": "HTTP 404 for https://www.file7.com/agenda",
+    "glazart": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwX62oDfQWQtitEU2y, path: /v1/messages, type: invalid_request_error)",
+    "la-machine": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwXwdHo8QiLTe7coE7, path: /v1/messages, type: invalid_request_error)",
+    "duc-des-lombards": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwYoxnzmeYM9hZDbHB, path: /v1/messages, type: invalid_request_error)",
+    "le-baiser-sale": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwZfZFaKZyk37FUdNk, path: /v1/messages, type: invalid_request_error)",
+    "le-104": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwaVfLGeWx6Xgmi4AG, path: /v1/messages, type: invalid_request_error)",
+    "la-petite-halle": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwbLGHiVYDZFP6ztDt, path: /v1/messages, type: invalid_request_error)",
+    "le-grand-rex": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwcCra4Zf2zNQBmp3M, path: /v1/messages, type: invalid_request_error)",
+    "mains-d-oeuvres": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwd6SGeRvU5WSA7SSt, path: /v1/messages, type: invalid_request_error)",
+    "badaboum": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwe6hqYAYrfnP4aJHp, path: /v1/messages, type: invalid_request_error)",
+    "philharmonie": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwfFAViYtiMiRkTGvP, path: /v1/messages, type: invalid_request_error)",
+    "le-trabendo": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwg8zLRX5VC6VXUMYi, path: /v1/messages, type: invalid_request_error)",
+    "fgo-barbara": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwh3KHJnSvwMmBehE3, path: /v1/messages, type: invalid_request_error)",
+    "la-station": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwhw9F99mgy1L6PjTF, path: /v1/messages, type: invalid_request_error)",
+    "cirque-electrique": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwjKyf6oPm6F2tN2D1, path: /v1/messages, type: invalid_request_error)",
+    "la-dame-de-canton": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwkCKJnjtviFmwoPYi, path: /v1/messages, type: invalid_request_error)",
+    "la-java": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwm69H5aWqRWWLXbWQ, path: /v1/messages, type: invalid_request_error)",
+    "doc": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwn1DF9UzmEFyEJWzi, path: /v1/messages, type: invalid_request_error)",
+    "le-bal-blomet": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwnunavys3pjq1Gy4e, path: /v1/messages, type: invalid_request_error)",
+    "studio-de-l-ermitage": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwomNpyTRnNV3QsYYA, path: /v1/messages, type: invalid_request_error)",
+    "les-trois-baudets": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwpdUCfKxiVeTkmURe, path: /v1/messages, type: invalid_request_error)",
+    "le-360": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwqXJJts34zYXhhyFU, path: /v1/messages, type: invalid_request_error)",
+    "le-triton": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwrT7EBPjYFfUKDgjA, path: /v1/messages, type: invalid_request_error)",
+    "la-dynamo": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwsNB2xKgWqyniKrSe, path: /v1/messages, type: invalid_request_error)",
+    "canal-93": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwtFWPQsiyuUCaaYmP, path: /v1/messages, type: invalid_request_error)",
+    "espace-1789": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwu8LP5EGUfG9izJrU, path: /v1/messages, type: invalid_request_error)",
+    "la-gaite-lyrique": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwv3QW2JHvUw5vSUSs, path: /v1/messages, type: invalid_request_error)",
+    "popup": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwvwj5iRtH5vkRHpsR, path: /v1/messages, type: invalid_request_error)",
+    "le-truskel": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwwoZxqZBw4DMgTZZU, path: /v1/messages, type: invalid_request_error)",
+    "nouveau-casino": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwxfAfyk9DnMRxegum, path: /v1/messages, type: invalid_request_error)",
+    "la-generale": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChzGwyYzcriwY86y3Kbmi, path: /v1/messages, type: invalid_request_error)"
+   }
+  },
   {
    "date": "2026-12-12",
    "run_url": "https://github.com/rquilliet/live-music/actions/runs/49019321689",
@@ -1600,72 +1666,6 @@
     "le-truskel": 4,
     "nouveau-casino": 25,
     "la-generale": 14
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "run_url": "https://github.com/rquilliet/live-music/actions/runs/46268763011",
-   "usd": 2.2213,
-   "sources": {
-    "opendata": 1171,
-    "bataclan": 47,
-    "la-cigale": 94,
-    "la-boule-noire": 66,
-    "le-trianon": 35,
-    "elysee-montmartre": 49,
-    "la-maroquinerie": 114,
-    "petit-bain": 43,
-    "point-ephemere": 63,
-    "cafe-de-la-danse": 20,
-    "le-hasard-ludique": 9,
-    "new-morning": "HTTP 404 for https://www.newmorning.com/programmation.html",
-    "instants-chavires": 1,
-    "bal-chavaux": 36,
-    "supersonic": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29&page=1",
-    "dernier-bar-avant-la-fin-du-monde": "0 events parsed (was 1)",
-    "la-pointe-lafayette": "0 events parsed (was 1)",
-    "sunset-sunside": 157,
-    "accor-arena": 5,
-    "olympia": 11,
-    "zenith-paris": 102,
-    "la-seine-musicale": 65,
-    "paris-la-defense-arena": 36,
-    "alhambra": 53,
-    "cabaret-sauvage": 42,
-    "la-bellevilloise": 61,
-    "la-marbrerie": 21,
-    "le-plan": 15,
-    "file7": "HTTP 404 for https://www.file7.com/agenda",
-    "glazart": 9,
-    "la-machine": 29,
-    "duc-des-lombards": 8,
-    "le-baiser-sale": 24,
-    "le-104": 5,
-    "la-petite-halle": 13,
-    "le-grand-rex": 77,
-    "mains-d-oeuvres": 6,
-    "badaboum": 21,
-    "philharmonie": 271,
-    "le-trabendo": 66,
-    "fgo-barbara": 16,
-    "la-station": 8,
-    "cirque-electrique": 34,
-    "la-dame-de-canton": 16,
-    "la-java": 15,
-    "doc": 5,
-    "le-bal-blomet": 17,
-    "studio-de-l-ermitage": 24,
-    "les-trois-baudets": 22,
-    "le-360": 5,
-    "le-triton": 35,
-    "la-dynamo": 7,
-    "canal-93": 1,
-    "espace-1789": 38,
-    "la-gaite-lyrique": 2,
-    "popup": 63,
-    "le-truskel": 4,
-    "nouveau-casino": 25,
-    "la-generale": 10
    }
   }
  ],
