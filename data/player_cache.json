@@ -1383,7 +1383,7 @@
 "checked": {
 "bandcamp": "2026-12-10",
 "spotify": "2026-12-12",
-"youtube": "2026-11-14"
+"youtube": "2026-12-14"
 },
 "name": "Les 4 Saisons de Vivaldi",
 "spotify": null,
@@ -1404,7 +1404,7 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-11",
-"spotify": "2026-11-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-20"
 },
 "name": "Les 4 Saisons de Vivaldi Intégrale & Petite Musique de Nuit de Mozart",
@@ -4243,12 +4243,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-20",
-"spotify": "2026-11-20"
+"spotify": "2026-11-20",
+"youtube": "2026-12-14"
 },
 "name": "Alan Cavé",
 "spotify": {
 "id": "1tNzo7FgikOLSyk1xf3cR2",
 "url": "https://open.spotify.com/artist/1tNzo7FgikOLSyk1xf3cR2"
+},
+"youtube": {
+"publishedAt": "2023-02-10",
+"title": "ALAN CAVE & HIS BAND FULL LIVE MONTREAL CANADA 28 JAN 2023 BAL NU LOOK ALAN CAVE",
+"videoId": "MywMDsEj35Q"
 }
 },
 "alan gilbert": {
@@ -4323,12 +4329,18 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "Alberta Cross",
 "spotify": {
 "id": "1hPgyZ5YatVFXQBhsXKTpq",
 "url": "https://open.spotify.com/artist/1hPgyZ5YatVFXQBhsXKTpq"
+},
+"youtube": {
+"publishedAt": "2019-06-16",
+"title": "Alberta Cross live | Rockpalast | 2009",
+"videoId": "LoAGbaiyrKw"
 }
 },
 "album": {
@@ -9405,6 +9417,17 @@
 "videoId": "BZ-ZI40t-og"
 }
 },
+"audition concert au centre socioculturel cerise": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Audition-Concert au centre socioculturel Cerise",
+"spotify": null,
+"youtube": null
+},
 "audition de classe": {
 "bandcamp": null,
 "checked": {
@@ -9431,7 +9454,7 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-11",
-"spotify": "2026-11-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-25"
 },
 "name": "Auditions 26-27",
@@ -9489,6 +9512,27 @@
 "publishedAt": "2020-12-22",
 "title": "Augustine - Live at Spotify Studios Stockholm",
 "videoId": "BJTxc4ZSi-A"
+}
+},
+"augustin braud": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1454119411/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://augustinbraud.bandcamp.com"
+},
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Augustin Braud",
+"spotify": {
+"id": "4DcZlUdPVgzQ0r7Mbc0img",
+"url": "https://open.spotify.com/artist/4DcZlUdPVgzQ0r7Mbc0img"
+},
+"youtube": {
+"publishedAt": "2019-07-19",
+"title": "Augustin Braud: Contrechoqué (2019)",
+"videoId": "Ry1srYyrSBE"
 }
 },
 "aupinard": {
@@ -11217,12 +11261,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-21",
-"spotify": "2026-10-22"
+"spotify": "2026-10-22",
+"youtube": "2026-12-14"
 },
 "name": "BALIK",
 "spotify": {
 "id": "6TazzHewPSEDGRhiMAXCxP",
 "url": "https://open.spotify.com/artist/6TazzHewPSEDGRhiMAXCxP"
+},
+"youtube": {
+"publishedAt": "2025-01-07",
+"title": "Dom Guyot and Adie perform \"balik\" LIVE on Wish 107.5 Bus",
+"videoId": "nX5ZduxIVhE"
 }
 },
 "balkanbeat paris new year guca to kafani": {
@@ -11639,10 +11689,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "Barbara et moi",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "barbara forstner": {
 "bandcamp": {
@@ -11820,6 +11872,24 @@
 "publishedAt": "2026-03-24",
 "title": "BARRENS live @ Control Club, 24.03.2026, Bucharest, Romania",
 "videoId": "jxwrOkq_6DM"
+}
+},
+"baryton": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Baryton",
+"spotify": {
+"id": "1WO8RTwIME2Aw3iXd7ikM8",
+"url": "https://open.spotify.com/artist/1WO8RTwIME2Aw3iXd7ikM8"
+},
+"youtube": {
+"publishedAt": "2018-11-11",
+"title": "Haydn Baryton Trio 81 - Valencia Baryton Project",
+"videoId": "cvXoWcH8fFw"
 }
 },
 "base": {
@@ -13540,7 +13610,7 @@
 "bess atwell": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-10-15"
 },
 "name": "BESS ATWELL",
@@ -14908,6 +14978,18 @@
 "name": "Bleu Death",
 "spotify": null,
 "youtube": null
+},
+"bleu nuage": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14"
+},
+"name": "BLEU NUAGE",
+"spotify": {
+"id": "4PSY0dGrFXLJvR9vuNYTq2",
+"url": "https://open.spotify.com/artist/4PSY0dGrFXLJvR9vuNYTq2"
+}
 },
 "bleue": {
 "bandcamp": null,
@@ -18640,12 +18722,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-19",
-"spotify": "2026-10-20"
+"spotify": "2026-10-20",
+"youtube": "2026-12-14"
 },
 "name": "CÂN BARDD",
 "spotify": {
 "id": "04wLDXvXFg0ZTn7BBGMBXH",
 "url": "https://open.spotify.com/artist/04wLDXvXFg0ZTn7BBGMBXH"
+},
+"youtube": {
+"publishedAt": "2026-10-18",
+"title": "CÂN BARDD - Une Couronne de Branches (live at Summer Breeze Open Air 2026)",
+"videoId": "796cTh2YkGc"
 }
 },
 "can t be blue": {
@@ -19323,9 +19411,12 @@
 }
 },
 "carnosus": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1988103954/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://carnosus.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14"
 },
 "name": "Carnosus",
@@ -19483,9 +19574,12 @@
 }
 },
 "carte blanche": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2360619757/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://carteblansh.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-11-28"
 },
@@ -20486,7 +20580,7 @@
 "checked": {
 "bandcamp": "2026-12-12",
 "spotify": "2026-12-12",
-"youtube": "2026-11-14"
+"youtube": "2026-12-14"
 },
 "name": "LA CH!CK",
 "spotify": null,
@@ -20707,6 +20801,18 @@
 },
 "name": "CHAMFORT TEMPS FORTS",
 "spotify": null
+},
+"chance the rapper": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14"
+},
+"name": "CHANCE THE RAPPER",
+"spotify": {
+"id": "1anyVhU62p31KFi8MEzkbf",
+"url": "https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf"
+}
 },
 "chanel beads": {
 "bandcamp": null,
@@ -21114,12 +21220,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-19",
-"spotify": "2026-10-20"
+"spotify": "2026-10-20",
+"youtube": "2026-12-14"
 },
 "name": "CHARLOTTE SANDS",
 "spotify": {
 "id": "2cAXhrWAztXGwk6r15ibW2",
 "url": "https://open.spotify.com/artist/2cAXhrWAztXGwk6r15ibW2"
+},
+"youtube": {
+"publishedAt": "2025-06-09",
+"title": "Charlotte Sands Live At Let's Go Fest 2025",
+"videoId": "ZDnjG49Da0U"
 }
 },
 "charlotte wessels": {
@@ -22102,6 +22214,24 @@
 "spotify": null,
 "youtube": null
 },
+"chopin": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Chopin",
+"spotify": {
+"id": "0mw7xfI8Z1pyVpgmmLADGI",
+"url": "https://open.spotify.com/artist/0mw7xfI8Z1pyVpgmmLADGI"
+},
+"youtube": {
+"publishedAt": "2016-11-03",
+"title": "Frédéric Chopin: Piano Concerto No. 1 e-minor (Olga Scheps live)",
+"videoId": "2bFo65szAP0"
+}
+},
 "chorale de chants traditionnels polyphoniques": {
 "bandcamp": null,
 "checked": {
@@ -22744,12 +22874,18 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "CINDER WELL",
 "spotify": {
 "id": "6BJ7iUkCa68mX6UnFBwzsV",
 "url": "https://open.spotify.com/artist/6BJ7iUkCa68mX6UnFBwzsV"
+},
+"youtube": {
+"publishedAt": "2024-02-23",
+"title": "Cinder Well: Tiny Desk Concert",
+"videoId": "BgQw-xNsQe8"
 }
 },
 "cine club tsedek l olivier du groupe cinema vincennes 1976": {
@@ -25499,6 +25635,28 @@
 "spotify": null,
 "youtube": null
 },
+"concert de musique de chambre vocale": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Concert de musique de chambre vocale",
+"spotify": null,
+"youtube": null
+},
+"concert de musiques actuelles": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Concert de musiques actuelles",
+"spotify": null,
+"youtube": null
+},
 "concert de noel": {
 "bandcamp": null,
 "checked": {
@@ -25522,6 +25680,17 @@
 "youtube": "2026-11-23"
 },
 "name": "Concert de Noël ArteLab Chœur et Orchestre",
+"spotify": null,
+"youtube": null
+},
+"concert de noel christmas par candelight": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Le concert de Noël « Christmas par Candelight »",
 "spotify": null,
 "youtube": null
 },
@@ -25799,6 +25968,17 @@
 "youtube": "2026-10-22"
 },
 "name": "Concert DEMI PORTION",
+"spotify": null,
+"youtube": null
+},
+"concert des ateliers vocaux": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Concert des ateliers vocaux",
 "spotify": null,
 "youtube": null
 },
@@ -26413,7 +26593,7 @@
 "checked": {
 "bandcamp": "2026-12-10",
 "spotify": "2026-12-12",
-"youtube": "2026-11-14"
+"youtube": "2026-12-14"
 },
 "name": "Concert intimiste Paris 17",
 "spotify": null,
@@ -26639,6 +26819,17 @@
 "spotify": null,
 "youtube": null
 },
+"concert paris dubai": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Concert Paris-Dubaï",
+"spotify": null,
+"youtube": null
+},
 "concert paroles de coeur": {
 "bandcamp": null,
 "checked": {
@@ -26770,10 +26961,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "Concert Romantismes",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "concert sami galbi": {
 "bandcamp": null,
@@ -27059,10 +27252,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-29",
-"spotify": "2026-11-29"
+"spotify": "2026-11-29",
+"youtube": "2026-12-14"
 },
 "name": "Concerts",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "concerts a 1000 bougies": {
 "bandcamp": null,
@@ -27979,12 +28174,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "Courtois",
 "spotify": {
 "id": "64BLHiaa7WXEUp6jKvzBx7",
 "url": "https://open.spotify.com/artist/64BLHiaa7WXEUp6jKvzBx7"
+},
+"youtube": {
+"publishedAt": "2025-06-17",
+"title": "Courtois at his best 😮‍💨",
+"videoId": "GqhGRdA_Nog"
 }
 },
 "coven": {
@@ -29429,12 +29630,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-19",
-"spotify": "2026-10-20"
+"spotify": "2026-10-20",
+"youtube": "2026-12-14"
 },
 "name": "DAMIEN RICE",
 "spotify": {
 "id": "14r9dR01KeBLFfylVSKCZQ",
 "url": "https://open.spotify.com/artist/14r9dR01KeBLFfylVSKCZQ"
+},
+"youtube": {
+"publishedAt": "2013-06-27",
+"title": "Damien Rice - Live at Best Kept Secret Festival [Full Set]",
+"videoId": "cL7QZv9wCZ8"
 }
 },
 "dan shake": {
@@ -29754,10 +29961,13 @@
 "youtube": null
 },
 "danse": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=3223538452/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://danse.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-12-11"
 },
 "name": "Danse",
@@ -29810,10 +30020,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "DANSONS-NOUS",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "danyl": {
 "bandcamp": null,
@@ -30551,6 +30763,17 @@
 "spotify": null,
 "youtube": null
 },
+"de l opera aux terres celtiques": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "De l’Opéra aux Terres Celtiques",
+"spotify": null,
+"youtube": null
+},
 "de l outre rhin": {
 "bandcamp": null,
 "checked": {
@@ -31150,9 +31373,12 @@
 }
 },
 "defeated sanity": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=4192829304/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://defeatedsanity.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14"
 },
 "name": "Defeated Sanity",
@@ -32360,12 +32586,18 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "DIE KRUPPS",
 "spotify": {
 "id": "0iDagYU2nu7gTWMdtCxzxW",
 "url": "https://open.spotify.com/artist/0iDagYU2nu7gTWMdtCxzxW"
+},
+"youtube": {
+"publishedAt": "2018-03-22",
+"title": "Die Krupps - Live Im Schatten Der Ringe 2014 (2016)",
+"videoId": "MTO6WlC-Wts"
 }
 },
 "diego imbert and michel perez": {
@@ -33603,7 +33835,7 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-12",
-"spotify": "2026-11-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-18"
 },
 "name": "Django afternoon",
@@ -34056,10 +34288,16 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "Domancich",
-"spotify": null
+"spotify": null,
+"youtube": {
+"publishedAt": "2016-04-15",
+"title": "Sophia Domancich chez Ackenbush",
+"videoId": "vYTkWdHfudE"
+}
 },
 "dombrance": {
 "bandcamp": null,
@@ -38023,12 +38261,18 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "EMMA RUTH RUNDLE",
 "spotify": {
 "id": "34gLicNdz493863yZTanvC",
 "url": "https://open.spotify.com/artist/34gLicNdz493863yZTanvC"
+},
+"youtube": {
+"publishedAt": "2026-12-06",
+"title": "Emma Ruth Rundle [LIVE] Exit/In Nashville, TN (12/05/2026)",
+"videoId": "2u5Tlgi_5OE"
 }
 },
 "emma swift": {
@@ -38169,12 +38413,18 @@
 },
 "checked": {
 "bandcamp": "2026-12-05",
-"spotify": "2026-12-05"
+"spotify": "2026-12-05",
+"youtube": "2026-12-14"
 },
 "name": "EN ATTENDANT ANA",
 "spotify": {
 "id": "7mKMQWOBVDivOhswm33WDL",
 "url": "https://open.spotify.com/artist/7mKMQWOBVDivOhswm33WDL"
+},
+"youtube": {
+"publishedAt": "2024-10-20",
+"title": "En Attendant Ana - Ada, Mary, Diane - Live at Left of the Dial Festival 2024",
+"videoId": "-_slNFyNumE"
 }
 },
 "en attendant noel": {
@@ -38232,8 +38482,8 @@
 "en langue brulee": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-12-05"
 },
 "name": "En Langue Brulée",
@@ -39351,8 +39601,8 @@
 "et voila concerts gratuits a l accord parfait": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-28"
 },
 "name": "Et voilà ! Concerts gratuits à l'Accord Parfait",
@@ -39570,7 +39820,7 @@
 "etrangers familiers": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-12-04"
 },
@@ -41989,10 +42239,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "Fête du piano",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "fete interceltique": {
 "bandcamp": null,
@@ -42281,10 +42533,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-25",
-"spotify": "2026-11-25"
+"spotify": "2026-11-25",
+"youtube": "2026-12-14"
 },
 "name": "FINAL FANTASY XIV ORCHESTRA CONCERT 2027",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "final girl edition": {
 "bandcamp": null,
@@ -43133,12 +43387,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-28",
-"spotify": "2026-10-29"
+"spotify": "2026-10-29",
+"youtube": "2026-12-14"
 },
 "name": "Florrie",
 "spotify": {
 "id": "2fkmfYw1KeOiDLA6MHDwU8",
 "url": "https://open.spotify.com/artist/2fkmfYw1KeOiDLA6MHDwU8"
+},
+"youtube": {
+"publishedAt": "2018-04-17",
+"title": "Florrie - Berlin Festival 2011",
+"videoId": "QiM6kxmVWIs"
 }
 },
 "floutee": {
@@ -43959,10 +44219,28 @@
 "spotify": null,
 "youtube": null
 },
+"franck lenar": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "FRANCK LENAR",
+"spotify": {
+"id": "79UBJR9SVN397OsU9S5Drm",
+"url": "https://open.spotify.com/artist/79UBJR9SVN397OsU9S5Drm"
+},
+"youtube": {
+"publishedAt": "2026-07-09",
+"title": "Franck Lenar - Un gamin un peu dérangé - Live Session",
+"videoId": "5bbxKDe4r2Y"
+}
+},
 "francois constantin": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-09-15",
 "youtube": "2026-09-17"
 },
@@ -44714,6 +44992,23 @@
 "title": "TEASER OFFICIEL | SO FLOYD - FROM POMPEII TO PULSE",
 "videoId": "k2EmO9fXRRA"
 }
+},
+"from silence": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1697305757/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://from-silence.bandcamp.com"
+},
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "FROM SILENCE",
+"spotify": {
+"id": "6NoNOnwXIudlX2EHpVIcy7",
+"url": "https://open.spotify.com/artist/6NoNOnwXIudlX2EHpVIcy7"
+},
+"youtube": null
 },
 "front line assembly": {
 "bandcamp": {
@@ -45488,12 +45783,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-19",
-"spotify": "2026-10-20"
+"spotify": "2026-10-20",
+"youtube": "2026-12-14"
 },
 "name": "GALIBOT",
 "spotify": {
 "id": "6A9zwA6WD1GK3rpkzj3dCz",
 "url": "https://open.spotify.com/artist/6A9zwA6WD1GK3rpkzj3dCz"
+},
+"youtube": {
+"publishedAt": "2026-05-18",
+"title": "GALIBOT – Live @ Le Ferrailleur, Nantes (France) | May 17, 2026 | Full Concert 4K",
+"videoId": "uIPBiqhm19M"
 }
 },
 "galliano": {
@@ -46451,8 +46752,8 @@
 "giles corey et drowse a bal chavaux": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-29"
 },
 "name": "Giles Corey et Drowse à Bal Chavaux",
@@ -47286,9 +47587,12 @@
 }
 },
 "gorod": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2357144022/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://gorod.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14"
 },
 "name": "Gorod",
@@ -47565,9 +47869,9 @@
 "grand concert de l orchestre enjeux": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-09-18",
-"spotify": "2026-09-18",
-"youtube": "2026-09-26"
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
 },
 "name": "Grand concert de l'Orchestre ENJEUX",
 "spotify": null,
@@ -47986,12 +48290,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "Greaves",
 "spotify": {
 "id": "6imwMb6uhO2OcNv1H7t8y5",
 "url": "https://open.spotify.com/artist/6imwMb6uhO2OcNv1H7t8y5"
+},
+"youtube": {
+"publishedAt": "2026-12-12",
+"title": "🎯 LIVE: James Wade vs Beau Greaves | 2027 World Darts Championship WATCHALONG",
+"videoId": "f21CSGX4OgI"
 }
 },
 "green album show": {
@@ -48825,6 +49135,27 @@
 "publishedAt": "2026-02-16",
 "title": "\"Guillaume Naud à l'orgue\" - Concert du \"14/02/2026\" - Conflans Ste Honorine",
 "videoId": "0ww4tLvYras"
+}
+},
+"guillaume perret": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2828051259/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://guillaumeperretfrenchparadox.bandcamp.com"
+},
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "GUILLAUME PERRET",
+"spotify": {
+"id": "7dUD0CbwQ1JQb1H0ovHjUZ",
+"url": "https://open.spotify.com/artist/7dUD0CbwQ1JQb1H0ovHjUZ"
+},
+"youtube": {
+"publishedAt": "2020-11-04",
+"title": "\"OUT OF TIME\" live by Guillaume Perret",
+"videoId": "CaBWxZnPldc"
 }
 },
 "guilt trip": {
@@ -51263,10 +51594,16 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-29",
-"spotify": "2026-11-29"
+"spotify": "2026-11-29",
+"youtube": "2026-12-14"
 },
 "name": "Hippolyte et Aricie",
-"spotify": null
+"spotify": null,
+"youtube": {
+"publishedAt": "2018-07-30",
+"title": "Rameau: Hippolyte et Aricie / Act III: Ritournelle (Live)",
+"videoId": "dUSc0a5NTHo"
+}
 },
 "hispanic trio": {
 "bandcamp": null,
@@ -53001,12 +53338,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-19",
-"spotify": "2026-10-20"
+"spotify": "2026-10-20",
+"youtube": "2026-12-14"
 },
 "name": "HOULE",
 "spotify": {
 "id": "6zS0YEPIRESv50RqqhIzCX",
 "url": "https://open.spotify.com/artist/6zS0YEPIRESv50RqqhIzCX"
+},
+"youtube": {
+"publishedAt": "2024-10-23",
+"title": "HOULE - Live @ HELLFEST 2024",
+"videoId": "tBOuJHYwbvA"
 }
 },
 "house archive": {
@@ -53264,7 +53607,7 @@
 "hulk exp": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-11-24"
 },
@@ -53752,12 +54095,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "Ibrahim Maalouf",
 "spotify": {
 "id": "0NSO0g40h9CTj13hKPskeb",
 "url": "https://open.spotify.com/artist/0NSO0g40h9CTj13hKPskeb"
+},
+"youtube": {
+"publishedAt": "2020-06-07",
+"title": "Ibrahim Maalouf - LIVE IN ISTANBUL - Diagnostic - 07/06/2013",
+"videoId": "le-e37ZMck8"
 }
 },
 "ice sealed eyes": {
@@ -55718,12 +56067,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-29",
-"spotify": "2026-09-30"
+"spotify": "2026-09-30",
+"youtube": "2026-12-14"
 },
 "name": "Ivo Pogorelich",
 "spotify": {
 "id": "1UvH0q6XRNl02Pfw80ib7r",
 "url": "https://open.spotify.com/artist/1UvH0q6XRNl02Pfw80ib7r"
+},
+"youtube": {
+"publishedAt": "2026-04-17",
+"title": "Ivo Pogorelich - Live At Berkelei/USA - 1992",
+"videoId": "7fX5LcUTJMk"
 }
 },
 "ivonne gonzalez en 1ere partie": {
@@ -55851,12 +56206,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-12",
-"spotify": "2026-10-13"
+"spotify": "2026-10-13",
+"youtube": "2026-12-14"
 },
 "name": "JACK KAYS",
 "spotify": {
 "id": "24qqDoA4BBXVnPOdHBjT54",
 "url": "https://open.spotify.com/artist/24qqDoA4BBXVnPOdHBjT54"
+},
+"youtube": {
+"publishedAt": "2020-12-14",
+"title": "Jack Kays - \"BOTTOM OF THE BOTTLE\" Live at Songbyrd, DC",
+"videoId": "njADaQmU_GE"
 }
 },
 "jack kinsella": {
@@ -56091,12 +56452,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "JAKE BUGG",
 "spotify": {
 "id": "4hf3caW9H8uFwwbv5pFjcg",
 "url": "https://open.spotify.com/artist/4hf3caW9H8uFwwbv5pFjcg"
+},
+"youtube": {
+"publishedAt": "2025-07-16",
+"title": "Jake Bugg - Live at TRNSMT Festival * Glasgow Green, Glasgow, Scotland (Jul 12, 2025) HDTV",
+"videoId": "NMh0QC5vYF0"
 }
 },
 "jake manzi": {
@@ -56382,8 +56749,8 @@
 "jam session blues": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-18"
 },
 "name": "Jam Session Blues",
@@ -56424,9 +56791,9 @@
 "jam session funk": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
-"youtube": "2026-11-14"
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
 },
 "name": "Jam Session Funk",
 "spotify": null,
@@ -56448,7 +56815,7 @@
 "checked": {
 "bandcamp": "2026-12-10",
 "spotify": "2026-12-12",
-"youtube": "2026-11-14"
+"youtube": "2026-12-14"
 },
 "name": "Jam session funk/néo soul à Paris",
 "spotify": null,
@@ -56468,9 +56835,9 @@
 "jam session jazz": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
-"youtube": "2026-11-14"
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
 },
 "name": "Jam Session Jazz",
 "spotify": null,
@@ -56847,21 +57214,33 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "Jardin partagé",
-"spotify": null
+"spotify": null,
+"youtube": {
+"publishedAt": "2026-11-10",
+"title": "Live Tek au Jardin 🍃partagé🔊 #tekno",
+"videoId": "oC9rXMpL25Y"
+}
 },
 "jardin secret": {
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "Jardin secret",
 "spotify": {
 "id": "5kLp3UjiMDoUfH68wkl0X9",
 "url": "https://open.spotify.com/artist/5kLp3UjiMDoUfH68wkl0X9"
+},
+"youtube": {
+"publishedAt": "2021-04-29",
+"title": "Jardin secret - Version Live 2003 (Remasterisé 2021)",
+"videoId": "tHpH4nGKfzY"
 }
 },
 "jardin21": {
@@ -58166,12 +58545,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-29",
-"spotify": "2026-09-30"
+"spotify": "2026-09-30",
+"youtube": "2026-12-14"
 },
 "name": "Jean-Philippe Rameau",
 "spotify": {
 "id": "4JSWO1Pf2zV991fq64uAce",
 "url": "https://open.spotify.com/artist/4JSWO1Pf2zV991fq64uAce"
+},
+"youtube": {
+"publishedAt": "2026-06-30",
+"title": "Tiffany Poon: La Poule - Jean-Philippe Rameau (Live from Concertgebouw)",
+"videoId": "mKkQUu50alg"
 }
 },
 "jean pierre rebillard and ronnie lynn patterson": {
@@ -60015,10 +60400,16 @@
 },
 "checked": {
 "bandcamp": "2026-11-21",
-"spotify": "2026-11-21"
+"spotify": "2026-11-21",
+"youtube": "2026-12-14"
 },
 "name": "Jonah",
-"spotify": null
+"spotify": null,
+"youtube": {
+"publishedAt": "2026-12-13",
+"title": "LIVE: Jonah: When Jonah Met Jaws | December 13, 2026 | 9:15am CT",
+"videoId": "7UfSXj19B7s"
+}
 },
 "jonah kagen": {
 "bandcamp": {
@@ -60153,12 +60544,18 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "JORDAN RAKEI",
 "spotify": {
 "id": "24icoQNJSEWNu3XvqKBR68",
 "url": "https://open.spotify.com/artist/24icoQNJSEWNu3XvqKBR68"
+},
+"youtube": {
+"publishedAt": "2020-04-23",
+"title": "Jordan Rakei (Full Live) | Montreux Jazz Festival 2019",
+"videoId": "PaVhwLb8N9E"
 }
 },
 "jordi savall": {
@@ -61316,9 +61713,12 @@
 }
 },
 "june mcdoom": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3555002539/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://junemcdoom.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-10-15",
 "youtube": "2026-12-13"
 },
@@ -64219,16 +64619,19 @@
 "kpop demon hunters": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14"
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14"
 },
 "name": "KPop Demon Hunters",
 "spotify": null
 },
 "kraus": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2022454414/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://willkraus.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-12-12"
 },
@@ -64804,10 +65207,16 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "L’Aurore",
-"spotify": null
+"spotify": null,
+"youtube": {
+"publishedAt": "2009-06-19",
+"title": "l'aurore live @ Coka Inn Guadalajara",
+"videoId": "CFfYTOEJ3tM"
+}
 },
 "l aventure continue": {
 "bandcamp": null,
@@ -66138,7 +66547,7 @@
 "checked": {
 "bandcamp": "2026-11-25",
 "spotify": "2026-11-25",
-"youtube": "2026-11-14"
+"youtube": "2026-12-14"
 },
 "name": "#LaPetiteHeure by… Le Ninon Valder Ensemble",
 "spotify": null,
@@ -66802,7 +67211,7 @@
 },
 "checked": {
 "bandcamp": "2026-09-15",
-"spotify": "2026-11-14",
+"spotify": "2026-12-14",
 "youtube": "2026-09-19"
 },
 "name": "LAZUR",
@@ -68260,12 +68669,18 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "The Lilacs",
 "spotify": {
 "id": "5HP1e8Iv1jrxdO5LcGoa60",
 "url": "https://open.spotify.com/artist/5HP1e8Iv1jrxdO5LcGoa60"
+},
+"youtube": {
+"publishedAt": "2026-06-20",
+"title": "@TheLilacsOfficial On The Waterfront Liverpool 19th June 2026 # the lilacs ",
+"videoId": "P2g-K5db9qU"
 }
 },
 "lilly wood and the prick": {
@@ -71754,7 +72169,7 @@
 "madra salach": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-10-15",
 "youtube": "2026-12-04"
 },
@@ -72898,8 +73313,8 @@
 "manudo": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-12-05"
 },
 "name": "ManudO",
@@ -74354,12 +74769,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-07",
-"spotify": "2026-12-07"
+"spotify": "2026-12-07",
+"youtube": "2026-12-14"
 },
 "name": "MARTIN GAL",
 "spotify": {
 "id": "07fDecYuCwczS0zr5RCHje",
 "url": "https://open.spotify.com/artist/07fDecYuCwczS0zr5RCHje"
+},
+"youtube": {
+"publishedAt": "2026-11-30",
+"title": "Martin Gal - J'peux faire ça (Clip officiel)",
+"videoId": "Q1xI9_XjsHw"
 }
 },
 "martin jacobsen": {
@@ -77702,12 +78123,18 @@
 },
 "checked": {
 "bandcamp": "2026-09-28",
-"spotify": "2026-09-28"
+"spotify": "2026-09-28",
+"youtube": "2026-12-14"
 },
 "name": "MINISTRY",
 "spotify": {
 "id": "1DXylZlWbVvlckNqwvjTEt",
 "url": "https://open.spotify.com/artist/1DXylZlWbVvlckNqwvjTEt"
+},
+"youtube": {
+"publishedAt": "2026-10-05",
+"title": "Ministry Live @ The Salt Shed Chicago, IL October 3, 2026",
+"videoId": "SWJG4MVJ0ZQ"
 }
 },
 "minitel": {
@@ -78729,6 +79156,17 @@
 "spotify": null,
 "youtube": null
 },
+"montreuil winter fest": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "MONTREUIL WINTER FEST",
+"spotify": null,
+"youtube": null
+},
 "montuno": {
 "bandcamp": {
 "embed": "https://bandcamp.com/EmbeddedPlayer/track=587835330/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
@@ -78948,10 +79386,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-27",
-"spotify": "2026-11-27"
+"spotify": "2026-11-27",
+"youtube": "2026-12-14"
 },
 "name": "More Trouble with Happiness",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "morgan": {
 "bandcamp": {
@@ -82687,7 +83127,7 @@
 "checked": {
 "bandcamp": "2026-09-28",
 "spotify": "2026-09-28",
-"youtube": "2026-10-26"
+"youtube": "2026-12-14"
 },
 "name": "NO SEX LAST NIGHT",
 "spotify": {
@@ -82814,6 +83254,17 @@
 "title": "Nocturne II - After Dawn (Live in Odawara)",
 "videoId": "inuTq7leSTQ"
 }
+},
+"nocturnes et polonaises concert commente": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Nocturnes et Polonaises. Concert commenté",
+"spotify": null,
+"youtube": null
 },
 "nocuts": {
 "bandcamp": {
@@ -82948,6 +83399,17 @@
 "youtube": "2026-11-30"
 },
 "name": "Le Noël du Motel à Ground Control",
+"spotify": null,
+"youtube": null
+},
+"noel en chansons a montmartre enchante": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Noël en chansons à Montmartre Enchanté",
 "spotify": null,
 "youtube": null
 },
@@ -83704,6 +84166,15 @@
 "name": "Nouvel An Latino 2027",
 "spotify": null,
 "youtube": null
+},
+"nouvelle date": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14"
+},
+"name": "NOUVELLE DATE !",
+"spotify": null
 },
 "nouvelle saison des concerts clash": {
 "bandcamp": null,
@@ -85929,9 +86400,12 @@
 "youtube": null
 },
 "orbital": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2938711997/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://orbitalofficial.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-10-15"
 },
 "name": "ORBITAL",
@@ -86002,12 +86476,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-29",
-"spotify": "2026-09-30"
+"spotify": "2026-09-30",
+"youtube": "2026-12-14"
 },
 "name": "Orchestre de chambre de Lausanne",
 "spotify": {
 "id": "0yYltyXzxr0Jqn9jM1Firq",
 "url": "https://open.spotify.com/artist/0yYltyXzxr0Jqn9jM1Firq"
+},
+"youtube": {
+"publishedAt": "2023-09-01",
+"title": "Renaud Capuçon, Orchestre de Chambre de Lausanne – Mozart: Violin Concerto No. 5: II. Adagio",
+"videoId": "yzsId7vF1eE"
 }
 },
 "orchestre de l opera national de paris": {
@@ -86594,6 +87074,17 @@
 "youtube": "2026-12-03"
 },
 "name": "OTTiLiE [B] & Dimoné",
+"spotify": null,
+"youtube": null
+},
+"oud and quatuor a cordes": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "Oud & Quatuor à Cordes",
 "spotify": null,
 "youtube": null
 },
@@ -87965,6 +88456,24 @@
 "name": "Paris Vintage Legend",
 "spotify": null,
 "youtube": null
+},
+"park slope rock school": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1352372273/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://parksloperockschool.bandcamp.com"
+},
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "PARK SLOPE ROCK SCHOOL",
+"spotify": null,
+"youtube": {
+"publishedAt": "2013-02-25",
+"title": "Park Slope Rock School PARIS Concert Teaser",
+"videoId": "nZzi65nozf8"
+}
 },
 "parkainge": {
 "bandcamp": null,
@@ -89433,6 +89942,18 @@
 "videoId": "WPXSNi1IqKQ"
 }
 },
+"peter von poehl": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14"
+},
+"name": "PETER VON POEHL",
+"spotify": {
+"id": "5KhvKrmpVAYSZBbskHd00W",
+"url": "https://open.spotify.com/artist/5KhvKrmpVAYSZBbskHd00W"
+}
+},
 "petit bain": {
 "bandcamp": null,
 "checked": {
@@ -90421,8 +90942,8 @@
 "pinera": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-12-12"
 },
 "name": "Piñera",
@@ -91551,10 +92072,16 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-19",
-"spotify": "2026-11-19"
+"spotify": "2026-11-19",
+"youtube": "2026-12-14"
 },
 "name": "POUR UNE POIGNÉE DE DOLLARS EN CINÉ-CONCERT",
-"spotify": null
+"spotify": null,
+"youtube": {
+"publishedAt": "2026-10-16",
+"title": "Pour une poignée de dollars en ciné-concert",
+"videoId": "l0QeDbVmSvc"
+}
 },
 "pouvoir de l anneau": {
 "bandcamp": null,
@@ -91922,7 +92449,7 @@
 "princesses leya": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-12-11"
 },
@@ -91974,12 +92501,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-19",
-"spotify": "2026-11-19"
+"spotify": "2026-11-19",
+"youtube": "2026-12-14"
 },
 "name": "PRIYA RAGU",
 "spotify": {
 "id": "6iZTyHbQWGzpiWoyI0zz9F",
 "url": "https://open.spotify.com/artist/6iZTyHbQWGzpiWoyI0zz9F"
+},
+"youtube": {
+"publishedAt": "2022-01-20",
+"title": "Priya Ragu - Live at 3voor12 Radio",
+"videoId": "HWaa2MCAT7c"
 }
 },
 "prize horse": {
@@ -92869,7 +93402,7 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-11",
-"spotify": "2026-11-14",
+"spotify": "2026-12-14",
 "youtube": "2026-10-27"
 },
 "name": "LE QUINT’UP",
@@ -93214,8 +93747,8 @@
 "rai sentimental": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-10-10"
 },
 "name": "Rai Sentimental",
@@ -93459,6 +93992,21 @@
 "publishedAt": "2019-05-17",
 "title": "RappeuZ - Découvrez les 10 finalistes du concours !",
 "videoId": "N7bqDwLkEeM"
+}
+},
+"rare americans": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=3671670595/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://rareamericans.bandcamp.com"
+},
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14"
+},
+"name": "RARE AMERICANS",
+"spotify": {
+"id": "0e5Rda7VQAY786739xp0Jt",
+"url": "https://open.spotify.com/artist/0e5Rda7VQAY786739xp0Jt"
 }
 },
 "rares": {
@@ -94591,12 +95139,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-29",
-"spotify": "2026-09-30"
+"spotify": "2026-09-30",
+"youtube": "2026-12-14"
 },
 "name": "Renaud Capuçon",
 "spotify": {
 "id": "6ttz1LgWFVgRiNDOjtDb2L",
 "url": "https://open.spotify.com/artist/6ttz1LgWFVgRiNDOjtDb2L"
+},
+"youtube": {
+"publishedAt": "2023-09-29",
+"title": "Renaud Capuçon, OCL - Mozart: Violin Concerto No. 5 in A Major, K. 219 \"Turkish\": I. Allegro aperto",
+"videoId": "11vETFzfYbs"
 }
 },
 "renaud capucon et talents": {
@@ -94618,6 +95172,17 @@
 "youtube": "2026-10-24"
 },
 "name": "Renaud Crols & Hugo Guezbar",
+"spotify": null,
+"youtube": null
+},
+"renaud garcia fons farangi and friends": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "RENAUD GARCIA-FONS Farangi & Friends",
 "spotify": null,
 "youtube": null
 },
@@ -95236,9 +95801,12 @@
 }
 },
 "revocation": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3702594929/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://revocation.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14"
 },
 "name": "REVOCATION",
@@ -96129,7 +96697,7 @@
 "checked": {
 "bandcamp": "2026-11-15",
 "spotify": "2026-11-15",
-"youtube": "2026-11-14"
+"youtube": "2026-12-14"
 },
 "name": "Roda de l'Ermitage",
 "spotify": null,
@@ -96660,10 +97228,12 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-29",
-"spotify": "2026-11-29"
+"spotify": "2026-11-29",
+"youtube": "2026-12-14"
 },
 "name": "Romantismes",
-"spotify": null
+"spotify": null,
+"youtube": null
 },
 "romatisme allemand": {
 "bandcamp": null,
@@ -99687,13 +100257,19 @@
 "say yes dog": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-10-15"
+"bandcamp": "2026-12-14",
+"spotify": "2026-10-15",
+"youtube": "2026-12-14"
 },
 "name": "Say Yes Dog",
 "spotify": {
 "id": "039HWymb5EJiSHhtlJctsi",
 "url": "https://open.spotify.com/artist/039HWymb5EJiSHhtlJctsi"
+},
+"youtube": {
+"publishedAt": "2024-08-17",
+"title": "Say yes dog - Focus - Live @ MS Dockville, Hamburg - 08/2024",
+"videoId": "9LaJcYks7Rs"
 }
 },
 "says z": {
@@ -104259,7 +104835,7 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-11",
-"spotify": "2026-11-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-21"
 },
 "name": "Les soirées cabaret du Bal Blomet",
@@ -104961,6 +105537,21 @@
 "videoId": "twIg-Qu5zLM"
 }
 },
+"sophro danse": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "SOPHRO-DANSE",
+"spotify": null,
+"youtube": {
+"publishedAt": "2025-09-12",
+"title": "Découvrir la sophro-danse | Présentation rapide",
+"videoId": "gWV0u1PZTMY"
+}
+},
 "soprano": {
 "bandcamp": {
 "embed": "https://bandcamp.com/EmbeddedPlayer/track=2079547920/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
@@ -105120,9 +105711,12 @@
 }
 },
 "sosa": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=1167026623/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://sosabln.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-12-12"
 },
@@ -106413,12 +107007,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-11-28",
-"spotify": "2026-10-29"
+"spotify": "2026-10-29",
+"youtube": "2026-12-14"
 },
 "name": "STARSEED’Z",
 "spotify": {
 "id": "7vnIlvJuPFsMDXaFwVm7Xm",
 "url": "https://open.spotify.com/artist/7vnIlvJuPFsMDXaFwVm7Xm"
+},
+"youtube": {
+"publishedAt": "2026-10-03",
+"title": "[4K] STARSEED'Z LIVE",
+"videoId": "uaef3hIWFE8"
 }
 },
 "start today": {
@@ -110408,12 +111008,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-17",
-"spotify": "2026-11-17"
+"spotify": "2026-11-17",
+"youtube": "2026-12-14"
 },
 "name": "Theodor",
 "spotify": {
 "id": "0oC6aXGEJhraxWOKGBm9NZ",
 "url": "https://open.spotify.com/artist/0oC6aXGEJhraxWOKGBm9NZ"
+},
+"youtube": {
+"publishedAt": "2025-01-10",
+"title": "Theodor - 9371 (Live Session) #live #theodor #german #band #psychedelic",
+"videoId": "g8gKFkf-sW0"
 }
 },
 "theodore kuzma quartet": {
@@ -110890,6 +111496,21 @@
 "publishedAt": "2026-10-07",
 "title": "thrown – \"On The Verge\" live, Vainstream l 2026 | Rockpalast",
 "videoId": "LGipKoqv0vw"
+}
+},
+"thurston moore": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2857795245/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://thurstonmooresl.bandcamp.com"
+},
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14"
+},
+"name": "THURSTON MOORE",
+"spotify": {
+"id": "1J4ACYB6yMqd79q3rjskqs",
+"url": "https://open.spotify.com/artist/1J4ACYB6yMqd79q3rjskqs"
 }
 },
 "thurston moore group": {
@@ -111982,7 +112603,7 @@
 "checked": {
 "bandcamp": "2026-12-10",
 "spotify": "2026-12-10",
-"youtube": "2026-11-14"
+"youtube": "2026-12-14"
 },
 "name": "Tony Garagist",
 "spotify": null,
@@ -113116,8 +113737,8 @@
 "trio shooze": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-28"
 },
 "name": "Trio Shooze",
@@ -115061,12 +115682,18 @@
 },
 "checked": {
 "bandcamp": "2026-11-30",
-"spotify": "2026-11-30"
+"spotify": "2026-11-30",
+"youtube": "2026-12-14"
 },
 "name": "Varnish La Piscine",
 "spotify": {
 "id": "17o6H1EQGD90TQxJ4pErIU",
 "url": "https://open.spotify.com/artist/17o6H1EQGD90TQxJ4pErIU"
+},
+"youtube": {
+"publishedAt": "2023-10-10",
+"title": "BYE BYE FOREVER - Varnish La Piscine live @ Paris La Cigale (10/10/23)",
+"videoId": "B1SED8fMYjo"
 }
 },
 "varsovie": {
@@ -115863,8 +116490,8 @@
 "vibe factor invitent gildaa": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-12-12"
 },
 "name": "Vibe Factor invitent Gildaa",
@@ -117499,7 +118126,7 @@
 "walt weiskopf quartet": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-11-28"
 },
@@ -118463,8 +119090,8 @@
 "william te chin trio": {
 "bandcamp": null,
 "checked": {
-"bandcamp": "2026-11-14",
-"spotify": "2026-11-14",
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
 "youtube": "2026-11-25"
 },
 "name": "William Te Chin Trio",
@@ -118547,9 +119174,12 @@
 }
 },
 "witchorious": {
-"bandcamp": null,
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1604996944/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://witchorious.bandcamp.com"
+},
 "checked": {
-"bandcamp": "2026-11-14",
+"bandcamp": "2026-12-14",
 "spotify": "2026-11-14",
 "youtube": "2026-11-25"
 },
@@ -119209,6 +119839,24 @@
 "name": "XEA b2b Hyperlison",
 "spotify": null,
 "youtube": null
+},
+"xixi": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "XIXI",
+"spotify": {
+"id": "6hkvnjLeIb4gSHy3GImvqw",
+"url": "https://open.spotify.com/artist/6hkvnjLeIb4gSHy3GImvqw"
+},
+"youtube": {
+"publishedAt": "2026-11-14",
+"title": "Wang Koala join Xixi's live 🥰🤭💝 #wangsheng #xixi #lovewinsall2#chinesedatingshow",
+"videoId": "oKHAhDGOQ9w"
+}
 },
 "xobo": {
 "bandcamp": null,
@@ -120556,12 +121204,18 @@
 "bandcamp": null,
 "checked": {
 "bandcamp": "2026-12-01",
-"spotify": "2026-12-01"
+"spotify": "2026-12-01",
+"youtube": "2026-12-14"
 },
 "name": "ZAKALARA",
 "spotify": {
 "id": "3pJ4UCBFhwkpCVKrLLYKZ8",
 "url": "https://open.spotify.com/artist/3pJ4UCBFhwkpCVKrLLYKZ8"
+},
+"youtube": {
+"publishedAt": "2026-07-25",
+"title": "Zakalara en concert au terrain GD LEMBA ( vidéo complète) ",
+"videoId": "kim5k3SQCe0"
 }
 },
 "zalbecino": {
@@ -121248,6 +121902,24 @@
 "name": "ZSONGO SAPEURS EDITION",
 "spotify": null,
 "youtube": null
+},
+"zukovstheworld": {
+"bandcamp": null,
+"checked": {
+"bandcamp": "2026-12-14",
+"spotify": "2026-12-14",
+"youtube": "2026-12-14"
+},
+"name": "ZUKOVSTHEWORLD",
+"spotify": {
+"id": "0ybwRrGnCsrDOglPdosrqV",
+"url": "https://open.spotify.com/artist/0ybwRrGnCsrDOglPdosrqV"
+},
+"youtube": {
+"publishedAt": "2025-12-06",
+"title": "Zukovstheworld Live Performance In Manchester (November 29th 2025)",
+"videoId": "G1iur4dZ3sM"
+}
 },
 "zuri": {
 "bandcamp": {
