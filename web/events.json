@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T00:45:31",
+"generated_at": "2026-12-16T15:38:30",
 "today": "2026-12-16",
 "new_window_days": 7,
 "tags": [
@@ -53,6 +53,7 @@
 "Café de la Danse",
 "Canal 93",
 "Cathédrale Saint Louis",
+"Centre Paris Anim' Beaujon",
 "Centre Paris Anim' Bessie Smith( ex Reuilly)",
 "Centre Paris Anim' Jacques Bravo",
 "Centre Paris Anim' Point du Jour",
@@ -1493,17 +1494,17 @@
 {
 "venue": "Paris open data (Que faire à Paris ?)",
 "ok": true,
-"count": 1409
+"count": 1428
 },
 {
 "venue": "Le Bataclan",
 "ok": true,
-"count": 49
+"count": 50
 },
 {
 "venue": "La Cigale",
 "ok": true,
-"count": 94
+"count": 95
 },
 {
 "venue": "La Boule Noire",
@@ -1523,7 +1524,7 @@
 {
 "venue": "La Maroquinerie",
 "ok": true,
-"count": 117
+"count": 118
 },
 {
 "venue": "Petit Bain",
@@ -1533,7 +1534,7 @@
 {
 "venue": "Point Éphémère",
 "ok": true,
-"count": 52
+"count": 53
 },
 {
 "venue": "Café de la Danse",
@@ -1578,59 +1579,59 @@
 {
 "venue": "Sunset / Sunside",
 "ok": true,
-"count": 157
+"count": 163
 },
 {
 "venue": "Accor Arena",
 "ok": false,
-"error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV1t3wqz7VFompTyKo, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epWE4tkkQ6fSeWFcjL, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "L'Olympia",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV3DAwe8wxVk5V5kGW, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epXYSpKriPLjuUXc98, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Zénith Paris",
 "ok": false,
-"error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV4Fvg5EatZV6rge7i, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epYfRAcmucg8Uy6F6y, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Seine Musicale",
 "ok": false,
-"error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV5N9gHUo1TnTQshj9, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epZrc3PPPhyF9C37jR, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Plenitude Arena",
 "ok": false,
-"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV6QexzT25X15Ww3be, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epaurbhxNmYuitd1YM, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Alhambra",
 "ok": false,
-"error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV7TAFv8JCwxvkb5uo, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epc15vvAGVZgoBYnEt, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Cabaret Sauvage",
 "ok": false,
-"error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV8UBK2JPCaVStqA73, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epd7ocfbqU9PojvMf3, path: /v1/messages, type: invalid_request_error)",
 "carried": 35,
 "stale_since": "2026-12-03"
 },
 {
 "venue": "La Bellevilloise",
 "ok": false,
-"error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UV9VwYxZTNyx6tiyPK, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epeAK8CifpuuwPFymN, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Marbrerie",
 "ok": false,
-"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVAYhKajSZGroKM7VR, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epfK2ER7dMXWrJa46Z, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Plan",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVBbhQMYenb5PoFqdz, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epgWwjmioBDi1KMsQJ, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "File7",
@@ -1640,215 +1641,173 @@
 {
 "venue": "Glazart",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVG36btxhXAWdyJhyp, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epmRNhujKZUxFNNz5y, path: /v1/messages, type: invalid_request_error)",
 "carried": 6,
 "stale_since": "2026-12-03"
 },
 {
 "venue": "La Machine du Moulin Rouge",
 "ok": false,
-"error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVH4MptnuWBMHZp9P6, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epnXbYHtb4eEhMeh1C, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Duc des Lombards",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVJ3tSkiuJm5vL1JBh, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epofK1JS6WM6cKNtuY, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Baiser Salé",
 "ok": false,
-"error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVK9d68GAwsSbcjGBK, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eppkYrhnXEXXB9KJ2L, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Centquatre",
 "ok": false,
-"error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVLAPpSiR7zbhSNpTD, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epqnogksndNdWdo2kR, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Petite Halle",
 "ok": false,
-"error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVM9BHESdfsySp4Ffe, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epruHJpmHaxfifUdww, path: /v1/messages, type: invalid_request_error)",
 "carried": 8,
 "stale_since": "2026-12-04"
 },
 {
 "venue": "Le Grand Rex",
 "ok": false,
-"error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVNBvni5Xy25BQFPut, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epsxn23aXTkAuf7R8V, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Mains d'Œuvres",
 "ok": false,
-"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVPEw6tKTw2ATUWaqH, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epu2H2w7zvPKq9m7aw, path: /v1/messages, type: invalid_request_error)",
 "carried": 4,
 "stale_since": "2026-12-04"
 },
 {
 "venue": "Badaboum",
 "ok": false,
-"error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVQMAKXpLuh3ZXhdUG, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epv1Jca6ErdmUZxn6i, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Philharmonie de Paris",
 "ok": false,
-"error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVRPRGLqBSuD8QkZaU, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epwAGJeS8pL67SBy2v, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Trabendo",
 "ok": false,
-"error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVSUefYstgYhVWbJfE, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epxDGBm8iv4kw6gfhW, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "FGO-Barbara",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVTkYXZhE4jzeGAVVE, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epySvcfCVDW4gvEvmo, path: /v1/messages, type: invalid_request_error)",
 "carried": 7,
 "stale_since": "2026-12-03"
 },
 {
 "venue": "La Station - Gare des Mines",
 "ok": false,
-"error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVVXwvnCEGTHoNnMdp, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5epzUSRNoYf4rTp36AW, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Cirque Electrique",
 "ok": false,
-"error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVWaD31W7cmf6TDjFU, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq1WCy7yrYmkPN5nDc, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Dame de Canton",
 "ok": false,
-"error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVXcDdZvTu1awYo5PJ, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq2bgw7nDLk18W3LJ6, path: /v1/messages, type: invalid_request_error)",
 "carried": 9,
 "stale_since": "2026-12-03"
 },
 {
 "venue": "La Java",
 "ok": false,
-"error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVYdjRvAuMzZqyuG9T, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq3hAgDu3JuijsiRfW, path: /v1/messages, type: invalid_request_error)",
 "carried": 4,
 "stale_since": "2026-12-06"
 },
 {
 "venue": "DOC",
 "ok": false,
-"error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVZiUBUFp8kbLQxVHh, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq4jRjrj9eLToVXUGD, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Bal Blomet",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVaoTX6t3znZemG5pr, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq5jwgcgtHVfzvWguf, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Studio de l'Ermitage",
 "ok": false,
-"error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVbnjirSXe2DsGEAZj, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq6qRuUDkGHbxm7aMb, path: /v1/messages, type: invalid_request_error)",
 "carried": 25,
 "stale_since": "2026-12-03"
 },
 {
 "venue": "Les Trois Baudets",
 "ok": false,
-"error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVcqVcdPHrVtDw27ZD, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq7sw4ukhoKMPMKJTa, path: /v1/messages, type: invalid_request_error)",
 "carried": 14,
 "stale_since": "2026-12-03"
 },
 {
 "venue": "Le 360 Paris Music Factory",
 "ok": false,
-"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVdvUgXN1xobMTqqi8, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq8xRLLrYaf37Xppv3, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Triton",
 "ok": false,
-"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVezDkL8yYFZvwcDVB, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eq9xwffBXBDqQnZxLC, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Dynamo de Banlieues Bleues",
 "ok": false,
-"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVhDAihGK6J31DLnnZ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqAziAFBnNB7qoNRP7, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Canal 93",
 "ok": false,
-"error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UViamWKRa1ZSQbAQ4R, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqC3DDMpLgBT8UtuHz, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Espace 1789",
 "ok": false,
-"error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVjemLv5SmUUcdNMFJ, path: /v1/messages, type: invalid_request_error)",
+"error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqD4UphJVgJmYU38BM, path: /v1/messages, type: invalid_request_error)",
 "carried": 32,
 "stale_since": "2026-12-03"
 },
 {
 "venue": "La Gaîté Lyrique",
 "ok": false,
-"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVkfY2hYkzVMpcV8Ew, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqE8izgZFizTL2JbA7, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "PopUp!",
 "ok": false,
-"error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVmpypKwMhZ5bwWpw9, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqFMPdrwLZfSMx7tpX, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Truskel",
 "ok": false,
-"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVnsjncwBTJJbvhEzA, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqGPeonHSaENoSUGLL, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Nouveau Casino",
 "ok": false,
-"error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVopHof1FydogtEVSJ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqHTeEsN9KCmCpcYnZ, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Générale",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4UVprYzsi6kveLX3oqK, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5eqJTRPKRjuWnboL3rv, path: /v1/messages, type: invalid_request_error)"
 }
 ],
 "events": [
-{
-"title": "Live POP !",
-"date": "2026-12-16",
-"venue": "Mairie du 11e arrondissement",
-"venue_slug": "mairie-du-11e-arrondissement",
-"source": "opendata",
-"time": "12:30",
-"url": "https://www.paris.fr/evenements/live-pop-127887",
-"ticket_url": null,
-"price": "Entrée libre dans la limite des places disponibles",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"pop"
-],
-"genre_source": "llm",
-"subgenres": [],
-"description": "Les midis du conservatoire : Concert à la Mairie du 11ème",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-ba021e7ebdd82bd295fa33555293a369.png",
-"address": "12 Place Léon Blum, 75011, Paris",
-"area": "11e",
-"headliner": "Live POP !",
-"support": [],
-"players": {
-"Live POP !": {
-"youtube": {
-"publishedAt": "2025-11-19",
-"title": "Hits Radio 1 Live Pop Radio' Top Hits 2026 - Pop Music 2026 - New Songs 2026 Best English Songs 2026",
-"videoId": "3MOrgUjiigE"
-}
-}
-},
-"lat": 48.858501,
-"lon": 2.379521,
-"is_music": true,
-"stale_since": null,
-"id": "129526d0b50b",
-"first_seen": "2026-11-20"
-},
 {
 "title": "Midi en musique - Les déjeuners musicaux du 10e",
 "date": "2026-12-16",
@@ -2333,9 +2292,9 @@
 "players": {
 "Alex Terrier Quintet": {
 "youtube": {
-"videoId": "-lxKXCurCo8",
+"publishedAt": "2010-09-22",
 "title": "Alex Terrier Quintet \"Live au New Morning\" - Last Minute",
-"publishedAt": "2010-09-22"
+"videoId": "-lxKXCurCo8"
 }
 }
 },
@@ -2703,7 +2662,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Florent Marchet, figure singulière de la chanson française depuis plus de vingt ans, revient sur scène avec un nouveau projet écrit entre la France et la Méditerranée, aux sonorités plus organiques et à l'écriture attentive aux trajectoires humaines.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/650x650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/650x650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FLORENT MARCHET",
@@ -2934,33 +2893,33 @@
 },
 "TANGORRA": {
 "youtube": {
-"videoId": "Xyp8ZSETJIk",
+"publishedAt": "2024-01-09",
 "title": "Tangorra live Strasbourg 15/10/2022 - Contact-Tango TangOdyssée",
-"publishedAt": "2024-01-09"
+"videoId": "Xyp8ZSETJIk"
 }
 },
 "FANFANT": {
 "youtube": {
-"videoId": "W06DX9ftl4g",
+"publishedAt": "2025-10-05",
 "title": "Thierry Fanfant bass solo (Nino Gotfunk Live) ",
-"publishedAt": "2025-10-05"
+"videoId": "W06DX9ftl4g"
 }
 },
 "LOUIS": {
 "bandcamp": {
-"url": "https://louis-music.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=3975300286/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3975300286/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://louis-music.bandcamp.com"
 },
 "youtube": {
-"videoId": "G0qCzWWO8nU",
+"publishedAt": "2026-10-13",
 "title": "LNGSHOT WEVERSE LIVE (WOOJIN & LOUIS) [13.10.2026] 롱 샷위버스라이브",
-"publishedAt": "2026-10-13"
+"videoId": "G0qCzWWO8nU"
 }
 },
 "BAGO": {
 "bandcamp": {
-"url": "https://bago9.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=753078156/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=753078156/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://bago9.bandcamp.com"
 }
 }
 },
@@ -3758,9 +3717,9 @@
 "players": {
 "Boum Boum Paris": {
 "youtube": {
-"videoId": "F0EwJmbWxds",
+"publishedAt": "2017-10-19",
 "title": "BOUM BOUM  Paris",
-"publishedAt": "2017-10-19"
+"videoId": "F0EwJmbWxds"
 }
 }
 },
@@ -4152,7 +4111,7 @@
 "source": "balchavaux",
 "time": "19:30",
 "url": "https://balchavaux.fr/agenda/jazz-lambaux-xmas-band-felicity-j-lord-yuri-umemoto",
-"ticket_url": "https://balchavaux.fr/agenda/jazz-lambaux-xmas-band-felicity-j-lord-yuri-umemoto",
+"ticket_url": "https://www.billetweb.fr/colerette-presente-jazz-lambaux-xmas-band-felicity-j-lord-yuri-umemoto",
 "price": "16–17 €",
 "free": false,
 "sold_out": true,
@@ -4477,7 +4436,7 @@
 ],
 "description": null,
 "summary": "Renan Luce célèbre les vingt ans de son premier album « Repentie » en rejouant sur scène les treize chansons du disque dans l'ordre.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/01/renan-luce_2026_bd©laurent_seroussi_650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/01/renan-luce_2026_bd©laurent_seroussi_650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RENAN LUCE",
@@ -6454,7 +6413,7 @@
 ],
 "description": null,
 "summary": "Soirée « Du single à la scène #4 » du Programme Phare : les 14 artistes émergents de la 4e promotion, aux esthétiques variées, présentent leur univers en live, accompagnés d'invités et de parrains de la promotion.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/programmephare-affiche-480x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/programmephare-affiche-480x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PROGRAMME PHARE",
@@ -6802,9 +6761,9 @@
 "players": {
 "Alessandro Bonifacio Trio": {
 "youtube": {
-"videoId": "pJbkRb0VGe4",
+"publishedAt": "2023-02-09",
 "title": "Lullaby in Rhythm - Alessandro Bonifacio Trio // Zoot Studios Live Session #17",
-"publishedAt": "2023-02-09"
+"videoId": "pJbkRb0VGe4"
 }
 }
 },
@@ -8439,9 +8398,9 @@
 "url": "https://open.spotify.com/artist/7KOjTefzguISkxxKmIJU9Z"
 },
 "youtube": {
-"videoId": "rZgDkq3LFcc",
+"publishedAt": "2025-02-21",
 "title": "Béryl Benveniste with Gnawa",
-"publishedAt": "2025-02-21"
+"videoId": "rZgDkq3LFcc"
 }
 }
 },
@@ -8811,8 +8770,8 @@
 "players": {
 "THE HYPNOTIKS": {
 "bandcamp": {
-"url": "https://thehypnotiks.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=1792047006/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=1792047006/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://thehypnotiks.bandcamp.com"
 },
 "spotify": {
 "id": "4xAoo7jaGx4zj1TINv6Tua",
@@ -8826,9 +8785,9 @@
 },
 "Memphis Soul Stew": {
 "youtube": {
-"videoId": "0Loy55z4GpA",
+"publishedAt": "2008-02-08",
 "title": "\"Memphis Soul Stew\" (live) King Curtis & The Kingpins",
-"publishedAt": "2008-02-08"
+"videoId": "0Loy55z4GpA"
 }
 }
 },
@@ -11153,9 +11112,9 @@
 "players": {
 "Jeremy Hinnekens Trio": {
 "youtube": {
-"videoId": "RCfGknHxjg8",
+"publishedAt": "2025-12-18",
 "title": "Jeremy Hinnekens Trio | Golden Earrings",
-"publishedAt": "2025-12-18"
+"videoId": "RCfGknHxjg8"
 }
 }
 },
@@ -12351,9 +12310,9 @@
 "players": {
 "Ella Wishes You a Swinging Christmas": {
 "youtube": {
-"videoId": "wYy1IDtIcEY",
+"publishedAt": "2024-11-19",
 "title": "Ella Fitzgerald – Ella Wishes You A Swinging Christmas (Deluxe Edition)",
-"publishedAt": "2024-11-19"
+"videoId": "wYy1IDtIcEY"
 }
 }
 },
@@ -14529,7 +14488,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/650x650-cigale-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/650x650-cigale-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NOAM SINSEAU",
@@ -15246,17 +15205,17 @@
 "players": {
 "NEW YEAR": {
 "bandcamp": {
-"url": "https://new-year.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2116253429/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2116253429/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://new-year.bandcamp.com"
 },
 "spotify": {
 "id": "5zRzXd4KhY82JxhLnypDWI",
 "url": "https://open.spotify.com/artist/5zRzXd4KhY82JxhLnypDWI"
 },
 "youtube": {
-"videoId": "95vkJfeJBw4",
+"publishedAt": "2009-05-17",
 "title": "04 - U2 New Years Day (Slane Castle 2001 Live) HD",
-"publishedAt": "2009-05-17"
+"videoId": "95vkJfeJBw4"
 }
 }
 },
@@ -15322,7 +15281,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/nadege_650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/nadege_650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NADÈGE 100 GÊNE",
@@ -15544,17 +15503,17 @@
 "players": {
 "NEW YEAR": {
 "bandcamp": {
-"url": "https://new-year.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2116253429/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2116253429/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://new-year.bandcamp.com"
 },
 "spotify": {
 "id": "5zRzXd4KhY82JxhLnypDWI",
 "url": "https://open.spotify.com/artist/5zRzXd4KhY82JxhLnypDWI"
 },
 "youtube": {
-"videoId": "95vkJfeJBw4",
+"publishedAt": "2009-05-17",
 "title": "04 - U2 New Years Day (Slane Castle 2001 Live) HD",
-"publishedAt": "2009-05-17"
+"videoId": "95vkJfeJBw4"
 }
 }
 },
@@ -16327,8 +16286,8 @@
 "players": {
 "“ODYSSÉE”": {
 "bandcamp": {
-"url": "https://odysseemusic.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2875783951/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2875783951/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://odysseemusic.bandcamp.com"
 },
 "youtube": {
 "publishedAt": "2025-07-03",
@@ -16543,32 +16502,32 @@
 },
 "The Wealthy Hobos": {
 "bandcamp": {
-"url": "https://thewealthyhobos.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=3079485694/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3079485694/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://thewealthyhobos.bandcamp.com"
 },
 "spotify": {
 "id": "7hbMd7D19vIWRu9Wzv96oA",
 "url": "https://open.spotify.com/artist/7hbMd7D19vIWRu9Wzv96oA"
 },
 "youtube": {
-"videoId": "4RMxZIK784w",
+"publishedAt": "2017-03-11",
 "title": "The Wealthy Hobos - Big Blue Bus (Music Live Session)",
-"publishedAt": "2017-03-11"
+"videoId": "4RMxZIK784w"
 }
 },
 "Marie Lavezzi": {
 "bandcamp": {
-"url": "https://marielavezzi.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1649502907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1649502907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://marielavezzi.bandcamp.com"
 },
 "spotify": {
 "id": "7EPSNmdb1vDBv1FKtsi7uY",
 "url": "https://open.spotify.com/artist/7EPSNmdb1vDBv1FKtsi7uY"
 },
 "youtube": {
-"videoId": "2OD8QUQM_Bw",
+"publishedAt": "2026-07-31",
 "title": "Marie Lavezzi - Dry Out | Live Acoustique",
-"publishedAt": "2026-07-31"
+"videoId": "2OD8QUQM_Bw"
 }
 }
 },
@@ -17550,7 +17509,7 @@
 "free": true,
 "sold_out": false,
 "cancelled": false,
-"raw_genre": "Festival",
+"raw_genre": null,
 "genres": [
 "electro"
 ],
@@ -18035,9 +17994,9 @@
 "players": {
 "Ahmet Gulbay trio": {
 "youtube": {
-"videoId": "HtheH0RvZtc",
+"publishedAt": "2012-07-09",
 "title": "Bossa Lova   Ahmet Gulbay Trio",
-"publishedAt": "2012-07-09"
+"videoId": "HtheH0RvZtc"
 }
 }
 },
@@ -18638,17 +18597,17 @@
 "players": {
 "CHARLEY ROSE TRIO": {
 "bandcamp": {
-"url": "https://charleyrosetrio.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=3249446535/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3249446535/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://charleyrosetrio.bandcamp.com"
 },
 "spotify": {
 "id": "5VW8lQtZn9995Dbtf7FSRL",
 "url": "https://open.spotify.com/artist/5VW8lQtZn9995Dbtf7FSRL"
 },
 "youtube": {
-"videoId": "IYnewhuZ5U0",
+"publishedAt": "2025-06-20",
 "title": "Charley Rose Trio - Live @ Le Petit Duc - Au Bout Toujours La Lumière",
-"publishedAt": "2025-06-20"
+"videoId": "IYnewhuZ5U0"
 }
 }
 },
@@ -19400,7 +19359,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DAMIEN GILLARD",
@@ -19480,9 +19439,9 @@
 "players": {
 "Inner Space Trio": {
 "youtube": {
-"videoId": "LWrG49Xm5YE",
+"publishedAt": "2023-01-12",
 "title": "\"Spartacus\" (Extrait du live au Sunset Sunside) par Inner Space Trio",
-"publishedAt": "2023-01-12"
+"videoId": "LWrG49Xm5YE"
 }
 },
 "Tribute to Bill Evans": {
@@ -19731,6 +19690,38 @@
 "first_seen": "baseline"
 },
 {
+"title": "Concert - Lipsyng",
+"date": "2027-01-08",
+"venue": "Centre Paris Anim' Beaujon",
+"venue_slug": "centre-paris-anim-beaujon",
+"source": "opendata",
+"time": "18:00",
+"url": "https://www.paris.fr/evenements/concert-lipsyng-128811",
+"ticket_url": "https://www.helloasso.com/associations/association-amicale-animation-culturel-du-8/evenements/lipsyng",
+"price": "Gratuit sur réservation",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Handicap",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Showcase immersif, chorégraphié et chansigné, pour rendre la musique visible.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-e185267a37c3d2c02c7a9325d95f1dcd.jpg",
+"address": "208, rue du Faubourg Saint-Honoré, 75008, Paris",
+"area": "8e",
+"headliner": "Lipsyng",
+"support": [],
+"players": {},
+"lat": 48.875365,
+"lon": 2.304627,
+"is_music": true,
+"stale_since": null,
+"id": "504a106495b2",
+"first_seen": "baseline"
+},
+{
 "title": "Concert Emily Haviland : Songs in the Making",
 "date": "2027-01-08",
 "venue": "Atelier 11",
@@ -19836,7 +19827,7 @@
 "first_seen": "2026-09-11"
 },
 {
-"title": "Concert : L'Orient-Express",
+"title": "Concert : Orchestre de Chambre de Paris",
 "date": "2027-01-08",
 "venue": "Médiathèque Marguerite Yourcenar",
 "venue_slug": "mediatheque-marguerite-yourcenar",
@@ -19852,23 +19843,25 @@
 "genres": [
 "classical"
 ],
-"genre_source": "llm",
-"subgenres": [
-"chamber music"
-],
+"genre_source": "rules",
+"subgenres": [],
 "description": "Un concert exceptionnel de l'Orchestre de Chambre de Paris, longeant l'itinéraire mythique de l'Orient Express",
 "summary": null,
 "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-45d54bf24edc194356d135def77de121.png",
 "address": "41, rue d'Alleray, 75015, Paris",
 "area": "15e",
-"headliner": "L'Orient-Express",
+"headliner": "Orchestre de Chambre de Paris",
 "support": [],
 "players": {
-"L'Orient-Express": {
+"Orchestre de Chambre de Paris": {
+"spotify": {
+"id": "1ziXHb2jDpxIxQqIckAZ0I",
+"url": "https://open.spotify.com/artist/1ziXHb2jDpxIxQqIckAZ0I"
+},
 "youtube": {
-"publishedAt": "2016-03-30",
-"title": "JOE ZAWINUL - Orient Express",
-"videoId": "2VZFwqerKqw"
+"videoId": "gEBgh1s_WdY",
+"title": "Orchestre de chambre de Paris - Symphonie n° 40 de Mozart | Live | La Seine Musicale",
+"publishedAt": "2026-11-02"
 }
 }
 },
@@ -19876,7 +19869,7 @@
 "lon": 2.303481,
 "is_music": true,
 "stale_since": null,
-"id": "b52a2b5ab792",
+"id": "7a0628fc13e2",
 "first_seen": "2026-11-28"
 },
 {
@@ -20075,9 +20068,9 @@
 "url": "https://open.spotify.com/artist/3JMK69UKDVTeiWh3dDMAmd"
 },
 "youtube": {
-"videoId": "o55eFhYm5s8",
+"publishedAt": "2025-05-23",
 "title": "Ninanda \"Aqui Agora\" en session TSFJAZZ !",
-"publishedAt": "2025-05-23"
+"videoId": "o55eFhYm5s8"
 }
 }
 },
@@ -20277,7 +20270,7 @@
 ],
 "description": null,
 "summary": "K-Reen, pionnière du R&B en France, donne son tout premier concert solo : après plus de 30 ans de carrière, elle y réunit ses plus grands succès, des invités surprises et des moments inédits.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/08/k-reen-cigale-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/08/k-reen-cigale-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "K-REEN",
@@ -20579,9 +20572,9 @@
 "url": "https://open.spotify.com/artist/0pT6hZmkZSV3vyvchtGVIk"
 },
 "youtube": {
-"videoId": "LeX7H9cdhKQ",
+"publishedAt": "2008-08-06",
 "title": "William Chabbey Trio à Oléron, juillet 2008 (1/3)",
-"publishedAt": "2008-08-06"
+"videoId": "LeX7H9cdhKQ"
 }
 }
 },
@@ -21608,7 +21601,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Quatrième édition de FEEL IT, soirée portée par La Faille dédiée à la scène émergente, avec un plateau 100 % féminin : YAZIDA, KINTANA, AMBRR et EULALIA, entre UK garage, reggaeton et R&B.",
-"image": "https://laboule-noire.fr/wp-content/uploads/2026/10/CARRE_FEEL-IT-4-1024x1024.jpg",
+"image": "https://laboule-noire.fr/wp-content/uploads/2026/10/Sans-titre-5-1024x1024.png",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FEEL IT",
@@ -23465,6 +23458,51 @@
 "first_seen": "2026-11-27"
 },
 {
+"title": "Flex Festival - Fade into",
+"date": "2027-01-12",
+"venue": "Le Son de la Terre",
+"venue_slug": "le-son-de-la-terre",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/flex-festival-fade-into-129769",
+"ticket_url": "https://shotgun.live/fr/events/fade-into",
+"price": "Plein tarif : 5 EUR",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"electro",
+"jazz"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "Le 12 janvier 2027, Fade into vous invite à vivre une soirée hybride où la fusion progressive des genres musicaux prend forme. Allant du jazz expérimental à l’électro, les barrières s’effacent.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/07/27/huge-93543b14d7784e7479b1b82ae880ad21.jpeg",
+"address": "2 Port de Montebello, 75005, Paris 05",
+"area": "5e",
+"headliner": "Flex Festival",
+"support": [
+"Fade into"
+],
+"players": {
+"Fade into": {
+"youtube": {
+"videoId": "o4m5jQy5A2U",
+"title": "Mazzy Star - Fade Into You | Live at Shoreline Amphitheatre (1994)",
+"publishedAt": "2020-11-14"
+}
+}
+},
+"lat": 48.851503,
+"lon": 2.351091,
+"is_music": true,
+"stale_since": null,
+"id": "85c6640a04fe",
+"first_seen": "2026-12-16"
+},
+{
 "title": "Gaëlle & Juan invitent Carla Zambrano",
 "date": "2027-01-12",
 "venue": "Sunset / Sunside",
@@ -23656,6 +23694,40 @@
 "stale_since": null,
 "id": "e3fefd29ebd3",
 "first_seen": "2026-12-04"
+},
+{
+"title": "Screen Queens : SHREK IS A DRAG QUEEN !",
+"date": "2027-01-12",
+"venue": "Point Éphémère",
+"venue_slug": "point-ephemere",
+"source": "pointephemere",
+"time": "19:30",
+"url": "https://www.pointephemere.org/event/screen-queens--shrek-is-a-drag-queen-22",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://images.prismic.io/pointf/nY3W8RVzVMi_JnXO_COMPLETAUSSI!%F0%9F%92%9ASCREENQUEENS-ShrekisADRAGQUEEN!%F0%9F%8F%B0Victimedenotresucc%C3%A8s%2Conrevienten.webp?auto=format&w=200&q=25&fm=webp",
+"address": "200 quai de Valmy, 75010 Paris",
+"area": "Canal Saint-Martin",
+"headliner": "Screen Queens",
+"support": [
+"SHREK IS A DRAG QUEEN !"
+],
+"players": {},
+"lat": 48.8797,
+"lon": 2.3693,
+"is_music": false,
+"stale_since": null,
+"id": "92b3c5b32bd6",
+"first_seen": "2026-12-16"
 },
 {
 "title": "BoxBoxBox",
@@ -24361,38 +24433,6 @@
 "first_seen": "2026-11-18"
 },
 {
-"title": "Milhaud… Scaramouche et Music-Hall",
-"date": "2027-01-13",
-"venue": "Théâtre du Châtelet",
-"venue_slug": "theatre-du-chatelet",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/milhaud-scaramouche-et-music-hall-128643",
-"ticket_url": "https://www.chatelet.com/programmation/26-27/scaramouche-et-music-hall/",
-"price": "payant",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "Concert des élèves de musique ancienne et pratiques historiques dans le cadre des stages d’insertion professionnelle « La pépinière du Concert Spirituel »",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-19d6c3e52bb5369f0127fd29fb595be1.jpg",
-"address": "1 place du Châtelet, 75001, Paris",
-"area": "1er",
-"headliner": "Milhaud… Scaramouche et Music-Hall",
-"support": [],
-"players": {},
-"lat": 48.8576140063152,
-"lon": 2.3467579588046,
-"is_music": true,
-"stale_since": null,
-"id": "ce21583dd8f0",
-"first_seen": "2026-12-04"
-},
-{
 "title": "Scaramouche et Music-Hall",
 "date": "2027-01-13",
 "venue": "Théâtre du Châtelet",
@@ -24428,6 +24468,38 @@
 "stale_since": null,
 "id": "62f87917928b",
 "first_seen": "2026-09-15"
+},
+{
+"title": "Milhaud… Scaramouche et Music-Hall",
+"date": "2027-01-13",
+"venue": "Théâtre du Châtelet",
+"venue_slug": "theatre-du-chatelet",
+"source": "opendata",
+"time": "20:00",
+"url": "https://www.paris.fr/evenements/milhaud-scaramouche-et-music-hall-128643",
+"ticket_url": "https://www.chatelet.com/programmation/26-27/scaramouche-et-music-hall/",
+"price": "payant",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Concert des élèves de musique ancienne et pratiques historiques dans le cadre des stages d’insertion professionnelle « La pépinière du Concert Spirituel »",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-19d6c3e52bb5369f0127fd29fb595be1.jpg",
+"address": "1 place du Châtelet, 75001, Paris",
+"area": "1er",
+"headliner": "Milhaud… Scaramouche et Music-Hall",
+"support": [],
+"players": {},
+"lat": 48.8576140063152,
+"lon": 2.3467579588046,
+"is_music": true,
+"stale_since": null,
+"id": "ce21583dd8f0",
+"first_seen": "2026-12-04"
 },
 {
 "title": "Si me ves ir con todo, es porque a la noche lloro • Performance de Baby Volcano",
@@ -25131,43 +25203,43 @@
 "players": {
 "Slow Mass": {
 "bandcamp": {
-"url": "https://slowmassmusic.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2428015099/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2428015099/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://slowmassmusic.bandcamp.com"
 },
 "spotify": {
 "id": "3KNu5LgTN5wduuxasC2w8R",
 "url": "https://open.spotify.com/artist/3KNu5LgTN5wduuxasC2w8R"
 },
 "youtube": {
-"videoId": "JfpmS7fdACs",
+"publishedAt": "2026-07-14",
 "title": "Slow Mass - Thirsty - Live At The Bookhouse - Session 87",
-"publishedAt": "2026-07-14"
+"videoId": "JfpmS7fdACs"
 }
 },
 "Outlander": {
 "bandcamp": {
-"url": "https://outlandertheband.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=319883937/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=319883937/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://outlandertheband.bandcamp.com"
 },
 "spotify": {
 "id": "4r22k308CVAgR9G7Vj47lz",
 "url": "https://open.spotify.com/artist/4r22k308CVAgR9G7Vj47lz"
 },
 "youtube": {
-"videoId": "u-03uzgP7_s",
+"publishedAt": "2025-11-18",
 "title": "Outlander in Concert: Echoes Through the Highlands | Official Trailer",
-"publishedAt": "2025-11-18"
+"videoId": "u-03uzgP7_s"
 }
 },
 "Hint": {
 "bandcamp": {
-"url": "https://hint.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1039561385/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1039561385/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://hint.bandcamp.com"
 },
 "youtube": {
-"videoId": "j_4s2-WvXs4",
+"publishedAt": "2019-11-03",
 "title": "Karan Aujla live | Song Hint |",
-"publishedAt": "2019-11-03"
+"videoId": "j_4s2-WvXs4"
 }
 }
 },
@@ -25358,7 +25430,7 @@
 ],
 "description": null,
 "summary": "Heaven Sam, DJ et artiste-performer de la scène afro, architecte du mouvement Afro Disco et créateur du phénomène SKALALA, investit La Cigale pour son show « The Afrodisco Experience », présenté comme une expérience sensorielle totale.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/650x650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/650x650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "HEAVEN SAM",
@@ -25625,9 +25697,9 @@
 "players": {
 "Azarine 6": {
 "youtube": {
-"videoId": "SGzP5M-okg8",
+"publishedAt": "2011-07-05",
 "title": "Azarine 6 Concert july 2011, wild jazz, Le Mariage d'Esther (by raminpariscope)",
-"publishedAt": "2011-07-05"
+"videoId": "SGzP5M-okg8"
 }
 }
 },
@@ -26165,9 +26237,9 @@
 "players": {
 "Vik & The Vibe Tribe": {
 "youtube": {
-"videoId": "CDu7JZ0nI_g",
+"publishedAt": "2023-02-10",
 "title": "Vik & The Vibe Tribe - Heavy Cloud No Rain (Sting cover) (Live @ Marijampolė Music Park, 2022 08 27)",
-"publishedAt": "2023-02-10"
+"videoId": "CDu7JZ0nI_g"
 }
 },
 "Album Release!": {
@@ -26360,7 +26432,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Après plus de 100 dates sur les routes de France, la jeune artiste Dinaa présente un show sublimé à La Cigale, où sa voix soul raconte ses expériences personnelles entre mélancolie et résilience.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/01/650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/01/650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DINAA",
@@ -26774,9 +26846,9 @@
 "players": {
 "4 voix pour une Légende": {
 "youtube": {
-"videoId": "SpWcMya8Ics",
+"publishedAt": "2026-01-11",
 "title": "Spectacle « Génération Céline, 4 voix pour une légende », présenté samedi soir au Capitole",
-"publishedAt": "2026-01-11"
+"videoId": "SpWcMya8Ics"
 }
 }
 },
@@ -26817,17 +26889,17 @@
 "players": {
 "Palinka": {
 "bandcamp": {
-"url": "https://palinka.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=994380811/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=994380811/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://palinka.bandcamp.com"
 },
 "spotify": {
 "id": "0fKb4YbgzuLmDntvD1tMBU",
 "url": "https://open.spotify.com/artist/0fKb4YbgzuLmDntvD1tMBU"
 },
 "youtube": {
-"videoId": "VyQTynyZZQ0",
+"publishedAt": "2024-03-02",
 "title": "Malah Palinka - Gimme Sugar - Live at Soul Sessions at The Night Owl 23rd February 2024",
-"publishedAt": "2024-03-02"
+"videoId": "VyQTynyZZQ0"
 }
 }
 },
@@ -27854,7 +27926,7 @@
 "subgenres": [
 "singer-songwriter"
 ],
-"description": "« La musique est ma mère et mon père ; elle est mon travail et mon repos… mon sang… ma boussole… mon amour. » Jeff Buckley 30 ans après sa noyade tragique, à seulement 30 ans, Jeff Buckley demeure l’une des figures les plus poétiques et insaisissables du rock. Doté d’une voix capable de soulever une salle entière, d’un toucher de guitariste à la fois virtuose et intime, et de textes qui ressemblai",
+"description": "« La musique est ma mère et mon père; elle est mon travail et mon repos… mon sang… ma boussole… mon amour. » Jeff Buckley Trente ans après sa noyade tragique, Jeff Buckley demeure l’une des figures les plus poétiques et insaisissables du rock. Tout son héritage tient en une voix hors du commun et un seul album studio achevé ‘Grace’. Un répertoire sublime, et une façon unique de s’approprier les ch",
 "summary": null,
 "image": "https://www.sunset-sunside.com/app/uploads/2026/11/IMG_1589.webp",
 "address": "60 rue des Lombards, 75001 Paris",
@@ -28044,32 +28116,32 @@
 "players": {
 "Olivier Laisney": {
 "bandcamp": {
-"url": "https://olivierlaisney.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=3673486887/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3673486887/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://olivierlaisney.bandcamp.com"
 },
 "spotify": {
 "id": "31tY9MQ5GfPjTXncyiAkP2",
 "url": "https://open.spotify.com/artist/31tY9MQ5GfPjTXncyiAkP2"
 },
 "youtube": {
-"videoId": "3chYJsLEVE0",
+"publishedAt": "2018-02-21",
 "title": "Olivier Laisney - YANTRAS (w/ Magic Malik) live @ Studio de l'Ermitage",
-"publishedAt": "2018-02-21"
+"videoId": "3chYJsLEVE0"
 }
 },
 "Magic Malik": {
 "bandcamp": {
-"url": "https://magicmalik.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2144662029/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2144662029/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://magicmalik.bandcamp.com"
 },
 "spotify": {
 "id": "7mzj5bmHv7oFibvvj0hEzv",
 "url": "https://open.spotify.com/artist/7mzj5bmHv7oFibvvj0hEzv"
 },
 "youtube": {
-"videoId": "SbKPBi1if-4",
+"publishedAt": "2024-11-13",
 "title": "MAGIC MALIK (Live at Le Baiser Salé 21/09/2024)",
-"publishedAt": "2024-11-13"
+"videoId": "SbKPBi1if-4"
 }
 }
 },
@@ -28316,7 +28388,7 @@
 ],
 "description": null,
 "summary": "Concert du rappeur et auteur-interprète parisien DMA, entre rap introspectif et mélodie, qui défend son album CŒUR DE LION dans un live intense et habité.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-affiche-vierge-dma-la-cigale-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-affiche-vierge-dma-la-cigale-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DMA",
@@ -30083,9 +30155,9 @@
 "url": "https://open.spotify.com/artist/4szjnhRO2SmWGdPBVnZMPW"
 },
 "youtube": {
-"videoId": "ect4gHBdd6s",
+"publishedAt": "2025-06-30",
 "title": "Outcycle - ABOVE THE CLOUDS (Live) Paris, Solidays 2025",
-"publishedAt": "2025-06-30"
+"videoId": "ect4gHBdd6s"
 }
 },
 "Dora Surleau": {
@@ -30094,9 +30166,9 @@
 "url": "https://open.spotify.com/artist/24Tw1dagPHMQHOoo6QYFqV"
 },
 "youtube": {
-"videoId": "PUN05yrHIsY",
+"publishedAt": "2024-04-27",
 "title": "Dora Surleau -  Morning Sex - Live at Supersonic Records - Paris 2024",
-"publishedAt": "2024-04-27"
+"videoId": "PUN05yrHIsY"
 }
 }
 },
@@ -30294,6 +30366,40 @@
 "first_seen": "2026-12-04"
 },
 {
+"title": "Ciné-concert à la bibliothèque du cinéma François Truffaut",
+"date": "2027-01-19",
+"venue": "Bibliothèque du cinéma François Truffaut",
+"venue_slug": "bibliotheque-du-cinema-francois-truffaut",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/cine-concert-a-la-bibliotheque-du-cinema-francois-truffaut-128762",
+"ticket_url": null,
+"price": "Sur inscription au 01 40 26 29 33",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [
+"jazz"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "Les étudiant·es du département Jazz créent une programmation autour du fond des films de la Bibliothèque de cinéma François Truffaut",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/10/huge-9515af4b812ee41082f0018e8f243098.jpg",
+"address": "Forum des Halles, niveau -3, 4 rue du cinéma, 75001, Paris",
+"area": "1er",
+"headliner": "Ciné-concert à la bibliothèque du cinéma François Truffaut",
+"support": [],
+"players": {},
+"lat": 48.862006,
+"lon": 2.34524,
+"is_music": true,
+"stale_since": null,
+"id": "1023c331266b",
+"first_seen": "baseline"
+},
+{
 "title": "Jazz et cinéma | Par les étudiants en jazz du CRR de Paris",
 "date": "2027-01-19",
 "venue": "Bibliothèque du cinéma François Truffaut",
@@ -30336,40 +30442,6 @@
 "stale_since": null,
 "id": "c204f486c9b7",
 "first_seen": "2026-12-13"
-},
-{
-"title": "Ciné-concert à la bibliothèque du cinéma François Truffaut",
-"date": "2027-01-19",
-"venue": "Bibliothèque du cinéma François Truffaut",
-"venue_slug": "bibliotheque-du-cinema-francois-truffaut",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/cine-concert-a-la-bibliotheque-du-cinema-francois-truffaut-128762",
-"ticket_url": null,
-"price": "Sur inscription au 01 40 26 29 33",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"jazz"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Les étudiant·es du département Jazz créent une programmation autour du fond des films de la Bibliothèque de cinéma François Truffaut",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/10/huge-9515af4b812ee41082f0018e8f243098.jpg",
-"address": "Forum des Halles, niveau -3, 4 rue du cinéma, 75001, Paris",
-"area": "1er",
-"headliner": "Ciné-concert à la bibliothèque du cinéma François Truffaut",
-"support": [],
-"players": {},
-"lat": 48.862006,
-"lon": 2.34524,
-"is_music": true,
-"stale_since": null,
-"id": "1023c331266b",
-"first_seen": "baseline"
 },
 {
 "title": "Le piano de Margot",
@@ -30601,7 +30673,7 @@
 ],
 "description": null,
 "summary": "Le saxophoniste Léon Phal, figure de la nouvelle scène jazz européenne, défend son quatrième album Bodies & Ideas, entre jazz, groove et électronique, accompagné de Gauthier Toux, Zacharie Ksyk, Rémi Bouyssière et Arthur Alard pour un live dansant et intense.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/format-site-phal-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/format-site-phal-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LÉON PHAL",
@@ -31018,6 +31090,38 @@
 "first_seen": "2026-11-24"
 },
 {
+"title": "Il fait noir, enfant, voleur d'étincelles",
+"date": "2027-01-20",
+"venue": "Bibliothèque Valeyre",
+"venue_slug": "bibliotheque-valeyre",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/enfant-voleur-d-etincelles-126555",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "À l’occasion des Nuits de la lecture, les jeunes élèves du Conservatoire Nadia et Lili Boulanger invitent petits et grands à un voyage sensible au cœur de l’imaginaire. Entre récits, poésie et musique, les mots et les sons se répondent pour faire naître des paysages intérieurs et réveiller les souvenirs de l’enfance.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-d1bb92c0cf36ce456a451d3683dbc933.png",
+"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
+"area": "9e",
+"headliner": "Il fait noir",
+"support": [],
+"players": {},
+"lat": 48.877975,
+"lon": 2.34501,
+"is_music": false,
+"stale_since": null,
+"id": "63840df72d0f",
+"first_seen": "2026-10-27"
+},
+{
 "title": "Nuit de la lecture : Il fait noir, enfant, voleur d'étincelles",
 "date": "2027-01-20",
 "venue": "Bibliothèque Valeyre",
@@ -31052,38 +31156,6 @@
 "stale_since": null,
 "id": "d7184d132dcf",
 "first_seen": "2026-11-25"
-},
-{
-"title": "Il fait noir, enfant, voleur d'étincelles",
-"date": "2027-01-20",
-"venue": "Bibliothèque Valeyre",
-"venue_slug": "bibliotheque-valeyre",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/enfant-voleur-d-etincelles-126555",
-"ticket_url": null,
-"price": "gratuit",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "À l’occasion des Nuits de la lecture, les jeunes élèves du Conservatoire Nadia et Lili Boulanger invitent petits et grands à un voyage sensible au cœur de l’imaginaire. Entre récits, poésie et musique, les mots et les sons se répondent pour faire naître des paysages intérieurs et réveiller les souvenirs de l’enfance.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-d1bb92c0cf36ce456a451d3683dbc933.png",
-"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
-"area": "9e",
-"headliner": "Il fait noir",
-"support": [],
-"players": {},
-"lat": 48.877975,
-"lon": 2.34501,
-"is_music": false,
-"stale_since": null,
-"id": "63840df72d0f",
-"first_seen": "2026-10-27"
 },
 {
 "title": "Concert de musiques actuelles",
@@ -31370,7 +31442,15 @@
 "area": "13e",
 "headliner": "Mohamed Abozekry Quintet",
 "support": [],
-"players": {},
+"players": {
+"Mohamed Abozekry Quintet": {
+"youtube": {
+"videoId": "ClhuX-D24Zk",
+"title": "Mohamed Abozekry Quintet ( extrait 8 novembre 2024 )",
+"publishedAt": "2024-11-09"
+}
+}
+},
 "lat": 48.8259553,
 "lon": 2.3592185,
 "is_music": true,
@@ -31607,7 +31687,7 @@
 ],
 "description": null,
 "summary": "MICO, artiste alt-pop-rock philippino-canadien révélé par l'EP Internet hometown hero puis l'album When the lights turn on, est de passage à Paris dans le cadre de sa tournée IN:BETWEEN, entre nostalgie pop-punk, alt-pop moderne et hyperpop.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/mico-milwaukee-9.28-40-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/mico-milwaukee-9.28-40-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MICO",
@@ -31749,10 +31829,22 @@
 "Blast"
 ],
 "players": {
+"Daily Issue": {
+"youtube": {
+"videoId": "7apcGdbfjp0",
+"title": "Live বেকারীতে ভোক্তা অধিকারের অভিযান | Daily Issues | Vokta odhikar | ভোক্তা অধিকার",
+"publishedAt": "2026-11-30"
+}
+},
 "Blast": {
 "bandcamp": {
-"url": "https://blast.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1688836340/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1688836340/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://blast.bandcamp.com"
+},
+"youtube": {
+"videoId": "Z_JfO83Uo1k",
+"title": "Asansol Mine Blast LIVE: 18 Workers Dead, 40 Still Trapped, Rescue operation Continues | West Bengal",
+"publishedAt": "2026-12-16"
 }
 }
 },
@@ -32227,7 +32319,15 @@
 "support": [
 "Création Originale"
 ],
-"players": {},
+"players": {
+"Création Originale": {
+"youtube": {
+"videoId": "Oi7n5ljrDdI",
+"title": "NOZICAÄ – Création originale live | Redadeg 2024 Morlaix – Creignou, Barbier & Sterenn Diridollou",
+"publishedAt": "2024-10-06"
+}
+}
+},
 "lat": 48.8598354,
 "lon": 2.3478728,
 "is_music": true,
@@ -32383,32 +32483,47 @@
 "players": {
 "Kuntessa": {
 "bandcamp": {
-"url": "https://kuntessa.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=2505682948/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=2505682948/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://kuntessa.bandcamp.com"
 },
 "spotify": {
 "id": "3vJiNTj6tI54H1wa61rDlU",
 "url": "https://open.spotify.com/artist/3vJiNTj6tI54H1wa61rDlU"
+},
+"youtube": {
+"videoId": "r9bjJno4LWc",
+"title": "NICKY + KUNTESSA / i wanna be evil (live)",
+"publishedAt": "2021-09-21"
 }
 },
 "Devah": {
 "bandcamp": {
-"url": "https://devahhc.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=3629373252/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=3629373252/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://devahhc.bandcamp.com"
 },
 "spotify": {
 "id": "4eFJMFyMLCEgpriFNeSVhr",
 "url": "https://open.spotify.com/artist/4eFJMFyMLCEgpriFNeSVhr"
+},
+"youtube": {
+"videoId": "Zx8St8GOzkM",
+"title": "Devah - Nihil Live @Muyahidin - Aguascalientes,MEX",
+"publishedAt": "2015-09-15"
 }
 },
 "Spaghetti Kiss": {
 "bandcamp": {
-"url": "https://spaghettikiss.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1179338971/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1179338971/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://spaghettikiss.bandcamp.com"
 },
 "spotify": {
 "id": "76iWpAAo4QvB0kI1ipQ4qe",
 "url": "https://open.spotify.com/artist/76iWpAAo4QvB0kI1ipQ4qe"
+},
+"youtube": {
+"videoId": "RTMNtlomcMo",
+"title": "Lady and the Tramp (2019) | A Spaghetti Kiss to Remember 🍝🐾💋✨",
+"publishedAt": "2025-04-11"
 }
 }
 },
@@ -32813,7 +32928,7 @@
 ],
 "description": null,
 "summary": "Brothers in Band rend hommage à Dire Straits avec The Very Best of Dire Straits, un spectacle qui parcourt les grandes périodes du groupe de Mark Knopfler et ses titres emblématiques comme « Sultans of Swing », « Money for Nothing » ou « Brothers in Arms », dans le respect des arrangements d'origine.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/dire-straits-bib-la-cigale-650x650px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/dire-straits-bib-la-cigale-650x650px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "bROTHERS iN bAND",
@@ -32876,12 +32991,17 @@
 "players": {
 "Jérémy BRUGER Trio": {
 "bandcamp": {
-"url": "https://jeremybrugertrio.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1382715002/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1382715002/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://jeremybrugertrio.bandcamp.com"
 },
 "spotify": {
 "id": "0o6WLDjb5U9OF2nquEqlSO",
 "url": "https://open.spotify.com/artist/0o6WLDjb5U9OF2nquEqlSO"
+},
+"youtube": {
+"videoId": "Vt9_WJsBC_s",
+"title": "\"Warm Canto\" // Jérémy Bruger Trio (feat. Yoni Zelnik & Antoine Paganotti)",
+"publishedAt": "2025-11-14"
 }
 }
 },
@@ -33986,7 +34106,7 @@
 ],
 "description": "LOGICALTRAMP ravive avec éclat l’esprit de Supertramp : un hommage authentique, soutenu par les membres historiques, pour replonger dans des titres légendaires au charme intact. Un voyage musical fidèle, brillant & intensément Supertramp.",
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/logicaltramp-la-cigale-650x650px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/logicaltramp-la-cigale-650x650px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LOGICALTRAMP",
@@ -35076,12 +35196,17 @@
 "players": {
 "Madmadmad": {
 "bandcamp": {
-"url": "https://madmadmad.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2251557/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2251557/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://madmadmad.bandcamp.com"
 },
 "spotify": {
 "id": "7y4JZjyr1HUM5b4mvtk1fJ",
 "url": "https://open.spotify.com/artist/7y4JZjyr1HUM5b4mvtk1fJ"
+},
+"youtube": {
+"videoId": "Mv2yQwVKohg",
+"title": "MADMADMAD - Full Performance (Live on KEXP)",
+"publishedAt": "2019-02-16"
 }
 },
 "Mercure Chrome": {
@@ -35509,7 +35634,7 @@
 ],
 "description": "Après le succès sans précédent de leurs spectacles à travers toute l'Europe, \"LeNoise\" arrive enfin en France grâce au CONCERT EXTRAORDINAIRE, afin de combler les fans de Neil Young qui pourront revivre sur scène les versions originales plus vraies que nature, de ses plus grands classiques.",
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/le-noise-la-cigale-650x650px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/le-noise-la-cigale-650x650px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LENOISE",
@@ -36288,20 +36413,20 @@
 "source": "llm",
 "time": "15:00",
 "url": "https://lestroisbaudets.com/l-agenda",
-"ticket_url": null,
-"price": null,
+"ticket_url": "https://lestroisbaudets.com/l-agenda/la-jeune-fille-l-oiseau-et-prevert-jp-les-p-tits-baudets",
+"price": "7 euros.",
 "free": false,
 "sold_out": false,
 "cancelled": false,
-"raw_genre": null,
+"raw_genre": "Enfants, Spectacle musical",
 "genres": [
 "chanson"
 ],
 "genre_source": "venue",
 "subgenres": [],
-"description": null,
+"description": "Ce concert a lieu dans le cadre de la programmation des P'tits Baudets !",
 "summary": null,
-"image": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-8d060a0f57963897ac596ae3132015c0.jpg",
 "address": "64 boulevard de Clichy, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LA JEUNE FILLE",
@@ -36313,7 +36438,7 @@
 "lat": 48.8836,
 "lon": 2.3332,
 "is_music": false,
-"stale_since": "2026-12-03",
+"stale_since": null,
 "id": "c437550aafc2",
 "first_seen": "2026-11-25"
 },
@@ -36561,7 +36686,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/hl-tour-press-pic-scaled-e1782220099550-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/hl-tour-press-pic-scaled-e1782220099550-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DAN & PHIL",
@@ -36768,6 +36893,40 @@
 "stale_since": "2026-12-03",
 "id": "e86f670f29b6",
 "first_seen": "2026-11-25"
+},
+{
+"title": "Les P'tits Baudets, la prog famille des Trois Baudets !",
+"date": "2027-01-24",
+"venue": "Les Trois Baudets",
+"venue_slug": "les-trois-baudets",
+"source": "opendata",
+"time": null,
+"url": "https://www.paris.fr/evenements/les-p-tits-baudets-la-prog-famille-des-trois-baudets-129705",
+"ticket_url": "https://lestroisbaudets.com/l-agenda?filtre%5Bltb_liste_evenements%5D%5Btype%5D=161",
+"price": "7 euros.",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Enfants, Spectacle musical",
+"genres": [
+"chanson"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Les Trois Baudets propose, du 24 janvier au 25 avril 2027, une programmation musicale familiale pour les enfants de 3 ans à 7 ans et +, selon les spectacles.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-71a50ba91eb121748fe83241e47af523.jpg",
+"address": "64 Boulevard de Clichy, 75018, Paris",
+"area": "Pigalle",
+"headliner": "Les P'tits Baudets",
+"support": [],
+"players": {},
+"lat": 48.8834498,
+"lon": 2.33446309999999,
+"is_music": false,
+"stale_since": null,
+"id": "07f64105ec1d",
+"first_seen": "2026-12-16"
 },
 {
 "title": "Mother’s Cake",
@@ -37780,7 +37939,7 @@
 ],
 "description": null,
 "summary": "Concert pop de Pi Ja Ma, alias Pauline de Tarragon, autour de son nouvel album « Magnetofille », pour une « Pi Ja Ma party » mêlant douceur, humour et poésie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/01/visuel_pi-ja-ma-la-cigale-2-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/01/visuel_pi-ja-ma-la-cigale-2-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PI JA MA",
@@ -38491,28 +38650,43 @@
 "players": {
 "Johnny Dynamite": {
 "bandcamp": {
-"url": "https://johnnydynamite.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=250177561/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=250177561/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://johnnydynamite.bandcamp.com"
 },
 "spotify": {
 "id": "0HvUV5FFd0Z9zrhPH3Q4Lf",
 "url": "https://open.spotify.com/artist/0HvUV5FFd0Z9zrhPH3Q4Lf"
+},
+"youtube": {
+"videoId": "5Y6QpuwQ3Fw",
+"title": "Johnny Dynamite (Bats in the Woods) live at the Soda Bar San Diego. July 31st 2026.",
+"publishedAt": "2026-08-01"
 }
 },
 "François Club": {
 "bandcamp": {
-"url": "https://francoisclub.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=2618634860/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=2618634860/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://francoisclub.bandcamp.com"
 },
 "spotify": {
 "id": "4Cne9Laq4N0FoEfQtgzDnZ",
 "url": "https://open.spotify.com/artist/4Cne9Laq4N0FoEfQtgzDnZ"
+},
+"youtube": {
+"videoId": "4HdhCC9YMOg",
+"title": "François Club - Cité d or- Live 2025",
+"publishedAt": "2025-03-04"
 }
 },
 "Alexandra Datman": {
 "spotify": {
 "id": "599EH2iNWc47EKgNMpFqvw",
 "url": "https://open.spotify.com/artist/599EH2iNWc47EKgNMpFqvw"
+},
+"youtube": {
+"videoId": "c_T-QUb4Xdk",
+"title": "Teacher Teach Me live",
+"publishedAt": "2026-04-17"
 }
 }
 },
@@ -38770,14 +38944,22 @@
 "genres": [],
 "genre_source": null,
 "subgenres": [],
-"description": "Ne manquez pas votre dose d’Endorphine !",
+"description": "Venez prendre votre dose d'Endorphine avec \"Un jour, Ce soir\" !",
 "summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-2e2144fb550f16bf87c2509b8fac9751.jpeg",
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-a7ffb82ad81dde5652a84ca0c76389c5.jpeg",
 "address": "4 rue Félibien, 75006, Paris",
 "area": "6e",
 "headliner": "Un jour",
 "support": [],
-"players": {},
+"players": {
+"Un jour": {
+"youtube": {
+"videoId": "P-AFhLZYrgY",
+"title": "Hindi Zahra   Un Jour   Live @ Les Contes du Paris Perché",
+"publishedAt": "2020-04-11"
+}
+}
+},
 "lat": 48.852123,
 "lon": 2.336519,
 "is_music": true,
@@ -38870,7 +39052,7 @@
 ],
 "description": null,
 "summary": "Le groupe rock britannique Editors est en tournée après son single « Call It In », premier morceau depuis l'album EBM, qui annonce un nouveau chapitre pour la formation menée par Tom Smith.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/editors-2026by-rahi-rezvani-first-press-shot-600x399.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/editors-2026by-rahi-rezvani-first-press-shot-600x399.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "EDITORS",
@@ -39514,6 +39696,48 @@
 "stale_since": null,
 "id": "26c863acca12",
 "first_seen": "baseline"
+},
+{
+"title": "Louis Beaudoin Quartet",
+"date": "2027-01-28",
+"venue": "Sunset / Sunside",
+"venue_slug": "sunset-sunside",
+"source": "tribe",
+"time": "19:00",
+"url": "https://www.sunset-sunside.com/concert/louis-beaudoin-quartet-2/",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Coming Soon",
+"genres": [
+"jazz"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "Ce projet est le fruit d’une volonté de restituer une session acoustique spontanée mêlant standards iconiques et compositions originales. LIGHT ON, titre éponyme de l’album est une composition qui rend hommage à New York et son énergie unique. Il y a dans cette ville ou j’ai pu faire mes armes une pulsation, une spontanéité dans les performances, et des musiciens, qu’ils soient légendaires ou émer",
+"summary": null,
+"image": "https://www.sunset-sunside.com/app/uploads/2026/12/LIGHT-ON-Front-Cover-e1797430607189.png",
+"address": "60 rue des Lombards, 75001 Paris",
+"area": "Châtelet",
+"headliner": "Louis Beaudoin Quartet",
+"support": [],
+"players": {
+"Louis Beaudoin Quartet": {
+"youtube": {
+"videoId": "wak8FUjlk0Y",
+"title": "Louis Beaudoin quartet \"goodbye\" mars 2016",
+"publishedAt": "2016-05-14"
+}
+}
+},
+"lat": 48.8595,
+"lon": 2.3474,
+"is_music": true,
+"stale_since": null,
+"id": "7e4a7c4c4613",
+"first_seen": "2026-12-16"
 },
 {
 "title": "Silk",
@@ -40676,7 +40900,7 @@
 ],
 "description": null,
 "summary": "Concert de rap du artiste Sean, dans le cadre de sa tournée « tfkpourlafindumonde? ».",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/©erwan-blaszka-1038304-600x600.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/©erwan-blaszka-1038304-600x600.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "SEAN",
@@ -41647,12 +41871,17 @@
 "players": {
 "GARETH DONKIN": {
 "bandcamp": {
-"url": "https://garethdonkin.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=161860513/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=161860513/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://garethdonkin.bandcamp.com"
 },
 "spotify": {
 "id": "05G52WX5mk1SgWBoMJDKbN",
 "url": "https://open.spotify.com/artist/05G52WX5mk1SgWBoMJDKbN"
+},
+"youtube": {
+"videoId": "PDcxscOowB0",
+"title": "Gareth Donkin - ‘Whenever’ live at Colours, Hoxton.",
+"publishedAt": "2023-08-31"
 }
 }
 },
@@ -42088,7 +42317,7 @@
 ],
 "description": null,
 "summary": "Resolve donne son plus gros concert parisien en tête d'affiche, dans un registre metal puissant mêlant mélodies accrocheuses et intensité émotionnelle, avec Spleen en première partie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/resolve-2026-aurelien-mariat-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/resolve-2026-aurelien-mariat-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RESOLVE",
@@ -42952,6 +43181,52 @@
 "first_seen": "baseline"
 },
 {
+"title": "Cheveux",
+"date": "2027-01-31",
+"venue": "Les Trois Baudets",
+"venue_slug": "les-trois-baudets",
+"source": "opendata",
+"time": "16:00",
+"url": "https://www.paris.fr/evenements/cheveux-129722",
+"ticket_url": "https://lestroisbaudets.com/l-agenda/cheveux-jp-les-ptits-baudets",
+"price": "7 euros.",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Enfants, Spectacle musical",
+"genres": [
+"chanson"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Ce concert a lieu dans le cadre de la programmation des P'tits Baudets !",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-7bd2cd53d87bcd6386746e112a3ef6fe.jpg",
+"address": "64 Boulevard de Clichy, 75018, Paris",
+"area": "Pigalle",
+"headliner": "Cheveux",
+"support": [],
+"players": {
+"Cheveux": {
+"bandcamp": {
+"url": "https://cheveux.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2857335473/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"youtube": {
+"videoId": "-ow6SWpx7k4",
+"title": "Camille - La Jeune Fille Aux Cheveux Blancs (Live 2008)",
+"publishedAt": "2013-01-30"
+}
+}
+},
+"lat": 48.8834498,
+"lon": 2.33446309999999,
+"is_music": true,
+"stale_since": null,
+"id": "64d71209d608",
+"first_seen": "2026-12-16"
+},
+{
 "title": "Jacques Offenbach, La Belle Hélène",
 "date": "2027-01-31",
 "venue": "Salle Colonne",
@@ -43592,8 +43867,8 @@
 "players": {
 "Night Nail": {
 "bandcamp": {
-"url": "https://music.nightnail.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2618397685/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2618397685/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://music.nightnail.com"
 },
 "spotify": {
 "id": "3XOiizFFVe204bgibV5Yqm",
@@ -44032,8 +44307,8 @@
 },
 "Paris": {
 "bandcamp": {
-"url": "https://paris-music.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=4246132458/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=4246132458/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://paris-music.bandcamp.com"
 },
 "youtube": {
 "publishedAt": "2026-08-31",
@@ -44113,12 +44388,17 @@
 "players": {
 "Aqualine": {
 "bandcamp": {
-"url": "https://aqualineofficial.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=169826092/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=169826092/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://aqualineofficial.bandcamp.com"
 },
 "spotify": {
 "id": "4Iqegr9oOQYejGiVFPldFZ",
 "url": "https://open.spotify.com/artist/4Iqegr9oOQYejGiVFPldFZ"
+},
+"youtube": {
+"videoId": "nECLIMy-kSM",
+"title": "Aqualine - Stupid Brain (BBC Introducing Live Session)",
+"publishedAt": "2025-03-10"
 }
 }
 },
@@ -44810,6 +45090,11 @@
 "spotify": {
 "id": "4fOuim8RgJ4BZooUlXc6Bu",
 "url": "https://open.spotify.com/artist/4fOuim8RgJ4BZooUlXc6Bu"
+},
+"youtube": {
+"videoId": "l_YHME2hK44",
+"title": "ANDERS BERGCRANTZ QUARTET LIVE IN HK",
+"publishedAt": "2013-12-16"
 }
 }
 },
@@ -45371,6 +45656,63 @@
 "first_seen": "2026-11-14"
 },
 {
+"title": "ANALOG AI / Jure Pukl",
+"date": "2027-02-04",
+"venue": "JASS CLUB PARIS",
+"venue_slug": "jass-club-paris",
+"source": "opendata",
+"time": "19:30",
+"url": "https://www.paris.fr/evenements/analog-ai-jure-pukl-129718",
+"ticket_url": "https://billetterie.jassclub.paris/agenda/848-ANALOG-AI-Jure-Pukl",
+"price": "Offre limitée : 12 EUR Tarif standard : 19 EUR Tarif réduit ",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Des rythmes brisés, des lignes de basse lyriques et modernes, une harmonie étendue et un son de saxophone puissant forment le langage d' ANALOG AI.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-45599a4c9de712b8a3e30bfa6ba92f9b.jpeg",
+"address": "141 Rue de Tolbiac, 75013, Paris",
+"area": "13e",
+"headliner": "ANALOG AI",
+"support": [
+"Jure Pukl"
+],
+"players": {
+"ANALOG AI": {
+"youtube": {
+"videoId": "aWpYK8ZGV1E",
+"title": "BIMHUIS TV Presents: Jure Pukl Analog AI",
+"publishedAt": "2026-02-07"
+}
+},
+"Jure Pukl": {
+"bandcamp": {
+"url": "https://jurepukl-whirlwind.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3040907823/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "09gtLpcX1ocgQcgFzdOYWc",
+"url": "https://open.spotify.com/artist/09gtLpcX1ocgQcgFzdOYWc"
+},
+"youtube": {
+"videoId": "IPLIYcIuJtY",
+"title": "JURE PUKL – Analog AI | live az Winter JazzFest Trnava 2024",
+"publishedAt": "2026-03-01"
+}
+}
+},
+"lat": 48.8259553,
+"lon": 2.3592185,
+"is_music": true,
+"stale_since": null,
+"id": "ed0741ba8ae4",
+"first_seen": "2026-12-16"
+},
+{
 "title": "Xavier Belin Trio – PLEONASME 5",
 "date": "2027-02-04",
 "venue": "Le Baiser Salé",
@@ -45440,6 +45782,11 @@
 "spotify": {
 "id": "5yUtzFVpUdN8UtyZzDD9o9",
 "url": "https://open.spotify.com/artist/5yUtzFVpUdN8UtyZzDD9o9"
+},
+"youtube": {
+"videoId": "d8TjRGVYOTs",
+"title": "HibOO d'Scene : Cascadeur \"Meaning\" (Live @ Théâtre Verdière, La Rochelle | 15 juillet 2010)",
+"publishedAt": "2010-07-31"
 }
 }
 },
@@ -46041,6 +46388,84 @@
 "first_seen": "baseline"
 },
 {
+"title": "Andayoma",
+"date": "2027-02-05",
+"venue": "Sunset / Sunside",
+"venue_slug": "sunset-sunside",
+"source": "tribe",
+"time": "19:30",
+"url": "https://www.sunset-sunside.com/concert/andayoma-5/",
+"ticket_url": null,
+"price": "20,00€ à 25,00€",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Albums du mois, Coming Soon",
+"genres": [
+"jazz"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Andayoma, Gilles Sonnois à la basse, Tommy Scott au piano et arrangements, David Mirandon à la batterie reprendront et ré-interpréteront de célèbres mélodies de Claude Nougaro. Vous reconnaîtrez des thèmes connus de Sergio Mendes, Jacques Brel…",
+"summary": null,
+"image": "https://www.sunset-sunside.com/app/uploads/2026/01/2025-Andayoma-2-e1745503711281.webp",
+"address": "60 rue des Lombards, 75001 Paris",
+"area": "Châtelet",
+"headliner": "Andayoma",
+"support": [],
+"players": {
+"Andayoma": {
+"spotify": {
+"id": "7DzpN6dBZJABkFDoO4XjgS",
+"url": "https://open.spotify.com/artist/7DzpN6dBZJABkFDoO4XjgS"
+},
+"youtube": {
+"videoId": "0cr6AUTB7Ls",
+"title": "Extraits du #concert au @sunsetsunsidejazzclub avec #chanteuse Andayoma 🤩 #jazz #music #shorts",
+"publishedAt": "2025-06-29"
+}
+}
+},
+"lat": 48.8595,
+"lon": 2.3474,
+"is_music": true,
+"stale_since": null,
+"id": "a08457ecb545",
+"first_seen": "2026-12-16"
+},
+{
+"title": "Concert Tempo ! Scène musicale ouverte aux amateurs",
+"date": "2027-02-05",
+"venue": "Le Pavillon de la Sirène",
+"venue_slug": "le-pavillon-de-la-sirene",
+"source": "opendata",
+"time": "20:00",
+"url": "https://www.paris.fr/evenements/concert-tempo-scene-musicale-ouverte-aux-amateurs-115883",
+"ticket_url": "https://www.helloasso.com/associations/la-sirene-de-paris/evenements/tempo-scene-ouverte-musicale",
+"price": "Libre participation",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Pour la 4e édition, le Pavillon de la Sirène et la MPAA s’associent pour proposer une nouvelle scène ouverte aux amateurs.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/07/07/huge-da1aff7e72c9c95ab1963ac53541412a.jpg",
+"address": "20 rue Dareau, 75014, Paris",
+"area": "14e",
+"headliner": "Concert Tempo ! Scène musicale ouverte aux amateurs",
+"support": [],
+"players": {},
+"lat": 48.856578,
+"lon": 2.351828,
+"is_music": true,
+"stale_since": null,
+"id": "788bb88ee662",
+"first_seen": "baseline"
+},
+{
 "title": "Tempo ! #2",
 "date": "2027-02-05",
 "venue": "Le Pavillon de la Sirène",
@@ -46081,38 +46506,6 @@
 "stale_since": null,
 "id": "6faf44fc35bd",
 "first_seen": "2026-10-01"
-},
-{
-"title": "Concert Tempo ! Scène musicale ouverte aux amateurs",
-"date": "2027-02-05",
-"venue": "Le Pavillon de la Sirène",
-"venue_slug": "le-pavillon-de-la-sirene",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/concert-tempo-scene-musicale-ouverte-aux-amateurs-115883",
-"ticket_url": "https://www.helloasso.com/associations/la-sirene-de-paris/evenements/tempo-scene-ouverte-musicale",
-"price": "Libre participation",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "Pour la 4e édition, le Pavillon de la Sirène et la MPAA s’associent pour proposer une nouvelle scène ouverte aux amateurs.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/07/07/huge-da1aff7e72c9c95ab1963ac53541412a.jpg",
-"address": "20 rue Dareau, 75014, Paris",
-"area": "14e",
-"headliner": "Concert Tempo ! Scène musicale ouverte aux amateurs",
-"support": [],
-"players": {},
-"lat": 48.856578,
-"lon": 2.351828,
-"is_music": true,
-"stale_since": null,
-"id": "788bb88ee662",
-"first_seen": "baseline"
 },
 {
 "title": "THE LAST INTERNATIONALE",
@@ -46196,7 +46589,15 @@
 "support": [
 "«About Love»"
 ],
-"players": {},
+"players": {
+"«About Love»": {
+"youtube": {
+"videoId": "TowwU1eqxTc",
+"title": "Red Velvet - About Love / Live in LA",
+"publishedAt": "2019-09-14"
+}
+}
+},
 "lat": 48.8842040015777,
 "lon": 2.30925900037832,
 "is_music": true,
@@ -46861,7 +47262,15 @@
 "6 & 7 Fév. 2027",
 "Montreuil"
 ],
-"players": {},
+"players": {
+"Montreuil": {
+"youtube": {
+"videoId": "bB8G9PiK6M8",
+"title": "Qual live at La Marbrerie Montreuil 2026",
+"publishedAt": "2026-10-17"
+}
+}
+},
 "lat": 48.8641953,
 "lon": 2.44037849999995,
 "is_music": true,
@@ -46966,6 +47375,65 @@
 "stale_since": null,
 "id": "87a6bcb44979",
 "first_seen": "2026-11-17"
+},
+{
+"title": "Macondo Trio Feat. Wajdi Riahi",
+"date": "2027-02-06",
+"venue": "JASS CLUB PARIS",
+"venue_slug": "jass-club-paris",
+"source": "opendata",
+"time": "19:30",
+"url": "https://www.paris.fr/evenements/macondo-trio-feat-wajdi-riahi-129714",
+"ticket_url": "https://billetterie.jassclub.paris/agenda/850-Macondo-Trio-Feat-Wajdi-Riahi",
+"price": "Offre limitée : 12 EUR Tarif standard : 19 EUR Tarif réduit ",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"jazz"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "Macondo infuse le jazz, les rythmes africains et les mélodies de l’enfance. Le groupe sort un nouvel album en janvier 2027 et organise pour l'occasion une tournée avec le pianiste Wajdi Riahi !",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-76a5ef043078250f414df38f54ef5f5f.jpeg",
+"address": "141 Rue de Tolbiac, 75013, Paris",
+"area": "13e",
+"headliner": "Macondo Trio",
+"support": [
+"Wajdi Riahi"
+],
+"players": {
+"Macondo Trio": {
+"spotify": {
+"id": "6tB8LCkF9wZpZzemSbC5wZ",
+"url": "https://open.spotify.com/artist/6tB8LCkF9wZpZzemSbC5wZ"
+},
+"youtube": {
+"videoId": "U2LZHIiXsNk",
+"title": "Macondo Trio - La Parfumerie (live)",
+"publishedAt": "2025-01-27"
+}
+},
+"Wajdi Riahi": {
+"spotify": {
+"id": "4KNhFrO2B7kgoeS1taeGVS",
+"url": "https://open.spotify.com/artist/4KNhFrO2B7kgoeS1taeGVS"
+},
+"youtube": {
+"videoId": "Ak0BVTsk6lU",
+"title": "Wajdi Riahi Trio - Road To - Brussels Jazz Festival - Flagey",
+"publishedAt": "2024-08-20"
+}
+}
+},
+"lat": 48.8259553,
+"lon": 2.3592185,
+"is_music": true,
+"stale_since": null,
+"id": "6a9a11111c37",
+"first_seen": "2026-12-16"
 },
 {
 "title": "D2R + ELYAQUIM",
@@ -47145,7 +47613,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/pinpon-cigale2-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/pinpon-cigale2-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RÊVES",
@@ -47847,7 +48315,15 @@
 "6 & 7 Fév. 2027",
 "Montreuil"
 ],
-"players": {},
+"players": {
+"Montreuil": {
+"youtube": {
+"videoId": "bB8G9PiK6M8",
+"title": "Qual live at La Marbrerie Montreuil 2026",
+"publishedAt": "2026-10-17"
+}
+}
+},
 "lat": 48.8641953,
 "lon": 2.44037849999995,
 "is_music": true,
@@ -48369,33 +48845,31 @@
 "first_seen": "2026-12-10"
 },
 {
-"title": "SOFIA CAMARA",
+"title": "SOFIA CAMARA - ANNULATION",
 "date": "2027-02-08",
 "venue": "La Maroquinerie",
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2393/sofia-camara/?of=27",
-"ticket_url": "https://www.ticketmaster.fr/fr/manifestation/sofia-camara-billet/idmanif/674164",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2393/sofia-camara-annulation/?of=27",
+"ticket_url": null,
 "price": null,
 "free": false,
 "sold_out": false,
 "cancelled": false,
 "raw_genre": null,
-"genres": [
-"pop"
-],
-"genre_source": "llm",
-"subgenres": [
-"bedroom pop"
-],
+"genres": [],
+"genre_source": null,
+"subgenres": [],
 "description": null,
-"summary": "Live Nation présente Sofia Camara, chanteuse née au Portugal et élevée à Toronto, qui mêle voix puissante et écriture intime dans une pop cinématographique. Elle défend son nouvel EP Still Somewhere Here dans le cadre de sa tournée Sincerely Yours.",
+"summary": null,
 "image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2393.png",
 "address": "23 rue Boyer, 75020 Paris",
 "area": "Ménilmontant",
 "headliner": "SOFIA CAMARA",
-"support": [],
+"support": [
+"ANNULATION"
+],
 "players": {
 "SOFIA CAMARA": {
 "spotify": {
@@ -48407,13 +48881,20 @@
 "title": "Sofia Camara LIVE at Calgary Stampede July 6, 2026 | Full Concert",
 "videoId": "Gz22qya8QkM"
 }
+},
+"ANNULATION": {
+"youtube": {
+"publishedAt": "2019-11-18",
+"title": "Annulation live",
+"videoId": "373oosnGoKs"
+}
 }
 },
 "lat": 48.8686,
 "lon": 2.3906,
 "is_music": true,
 "stale_since": null,
-"id": "61f1d5c82bde",
+"id": "71b9e0b3fd21",
 "first_seen": "2026-10-05"
 },
 {
@@ -48462,24 +48943,39 @@
 },
 "Samrattama": {
 "bandcamp": {
-"url": "https://samrattama.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1397412575/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1397412575/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://samrattama.bandcamp.com"
 },
 "spotify": {
 "id": "5wkX4CaEusARoVMc3cVZX1",
 "url": "https://open.spotify.com/artist/5wkX4CaEusARoVMc3cVZX1"
+},
+"youtube": {
+"videoId": "SpYPnw-xE4I",
+"title": "SAMRATTAMA / live performance 2024",
+"publishedAt": "2025-03-12"
 }
 },
 "Dudeontheguitar": {
 "spotify": {
 "id": "1dX7LIPbE3HHEngNNtY0Wa",
 "url": "https://open.spotify.com/artist/1dX7LIPbE3HHEngNNtY0Wa"
+},
+"youtube": {
+"videoId": "nP2dy2tCB3Y",
+"title": "dudeontheguitar - live concert in Almaty (2025)",
+"publishedAt": "2025-12-31"
 }
 },
 "Zere": {
 "bandcamp": {
-"url": "https://zere.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=877656346/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=877656346/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://zere.bandcamp.com"
+},
+"youtube": {
+"videoId": "lFMxYVKFJzk",
+"title": "Zere - Jogolgon Tumar Live",
+"publishedAt": "2026-04-01"
 }
 }
 },
@@ -48711,8 +49207,8 @@
 },
 "Paris": {
 "bandcamp": {
-"url": "https://paris-music.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=4246132458/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=4246132458/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://paris-music.bandcamp.com"
 },
 "youtube": {
 "publishedAt": "2026-08-31",
@@ -48727,6 +49223,82 @@
 "stale_since": null,
 "id": "f52e365f80f9",
 "first_seen": "2026-11-25"
+},
+{
+"title": "Sweet Blossom Sabotage • Penny Was Right • Les Caballeros",
+"date": "2027-02-09",
+"venue": "Supersonic",
+"venue_slug": "supersonic",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/sweet-blossom-sabotage-penny-was-right-les-caballeros-129712",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"rock",
+"indie"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Cette soirée plaira aux fans de… The Runaways, The Breeders & Hole.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2025/04/01/huge-1a36116a70371f334ef1ec169ac72a13.png",
+"address": "9 Rue Biscornet, 75012, Paris",
+"area": "Bastille",
+"headliner": "Sweet Blossom Sabotage",
+"support": [
+"Penny Was Right",
+"Les Caballeros"
+],
+"players": {
+"Sweet Blossom Sabotage": {
+"bandcamp": {
+"url": "https://sweetblossomsabotage.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=133552101/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "0777C1NbA0lfhdNY4M35cY",
+"url": "https://open.spotify.com/artist/0777C1NbA0lfhdNY4M35cY"
+},
+"youtube": {
+"videoId": "sEfSmjMiIXg",
+"title": "Slow Motion Live - Sweet Blossom Sabotage",
+"publishedAt": "2026-10-18"
+}
+},
+"Penny Was Right": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2328038978/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://pennywasright.bandcamp.com"
+},
+"spotify": {
+"id": "7ww1yB4Fs6JEr5enPNgYbd",
+"url": "https://open.spotify.com/artist/7ww1yB4Fs6JEr5enPNgYbd"
+},
+"youtube": {
+"publishedAt": "2016-04-25",
+"title": "Penny Was Right - We Were Kids (Acoustic version)",
+"videoId": "kVd5tbTfxsY"
+}
+},
+"Les Caballeros": {
+"youtube": {
+"publishedAt": "2025-04-07",
+"title": "Los Caballeros - Kontesa Zagreb 2025  #loscaballeros #mariachi",
+"videoId": "g9-0513QhIk"
+}
+}
+},
+"lat": 48.8502469839762,
+"lon": 2.36970702296574,
+"is_music": true,
+"stale_since": null,
+"id": "dd11d9e988c4",
+"first_seen": "2026-12-16"
 },
 {
 "title": "FRANCK LENAR",
@@ -49278,7 +49850,15 @@
 "area": "8e",
 "headliner": "Jonathan Bauer Quartet",
 "support": [],
-"players": {},
+"players": {
+"Jonathan Bauer Quartet": {
+"youtube": {
+"videoId": "cijx9V2bK9w",
+"title": "Jonathan Bauer Quartet ~ Smooth Joint [live]",
+"publishedAt": "2019-11-07"
+}
+}
+},
 "lat": 48.8713718,
 "lon": 2.3121803,
 "is_music": true,
@@ -49445,6 +50025,86 @@
 "stale_since": null,
 "id": "29de619d74c5",
 "first_seen": "baseline"
+},
+{
+"title": "Revolution Above Disorder • SIZ • Marée haute",
+"date": "2027-02-11",
+"venue": "Supersonic",
+"venue_slug": "supersonic",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/revolution-above-disorder-siz-maree-haute-129719",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"rock",
+"indie"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Cette soirée plaira aux fans de… The Jesus & Mary Chain, A Place To Bury Strangers & The KVB.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2025/02/04/huge-2fb11f9594db58b02b7d4dff222b428e.jpg",
+"address": "9 Rue Biscornet, 75012, Paris",
+"area": "Bastille",
+"headliner": "Revolution Above Disorder",
+"support": [
+"SIZ",
+"Marée haute"
+],
+"players": {
+"Revolution Above Disorder": {
+"bandcamp": {
+"url": "https://revolutionabovedisorder.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3104524040/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "76zgiuNJeawhJtdjX3yRPw",
+"url": "https://open.spotify.com/artist/76zgiuNJeawhJtdjX3yRPw"
+},
+"youtube": {
+"videoId": "jRg_F3alXFU",
+"title": "Revolution Above  Disorder Live@The Cobalt / Vancouver 03/2023",
+"publishedAt": "2023-03-04"
+}
+},
+"SIZ": {
+"bandcamp": {
+"url": "https://sizzis.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=613134633/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"youtube": {
+"videoId": "WvQopar_ru8",
+"title": "Siz (Live)",
+"publishedAt": "2026-04-02"
+}
+},
+"Marée haute": {
+"bandcamp": {
+"url": "https://mareehaute.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=342063792/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "1bsdyVr7v5O7m2sc3HG3Ch",
+"url": "https://open.spotify.com/artist/1bsdyVr7v5O7m2sc3HG3Ch"
+},
+"youtube": {
+"videoId": "75JuY4Iyq28",
+"title": "Matmatah - Marée haute LIVE @ Fête du bruit 2017",
+"publishedAt": "2017-11-17"
+}
+}
+},
+"lat": 48.8502469839762,
+"lon": 2.36970702296574,
+"is_music": true,
+"stale_since": null,
+"id": "b07b7f41cefa",
+"first_seen": "2026-12-16"
 },
 {
 "title": "Carte blanche à Malou Oheix en concert au 38Riv Jazz Club",
@@ -49651,12 +50311,17 @@
 },
 "Ghost Cop": {
 "bandcamp": {
-"url": "https://ghostcopnyc.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=924861983/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=924861983/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://ghostcopnyc.bandcamp.com"
 },
 "spotify": {
 "id": "7iEbbArmMhTBPk0YA3oI6b",
 "url": "https://open.spotify.com/artist/7iEbbArmMhTBPk0YA3oI6b"
+},
+"youtube": {
+"videoId": "8NqWlv86Lj4",
+"title": "Ghost Cop - A Shot In The Dark (Live @ Hootenany, April 2026) - 4k",
+"publishedAt": "2026-04-10"
 }
 }
 },
@@ -50057,22 +50722,32 @@
 "players": {
 "Skazz": {
 "bandcamp": {
-"url": "https://skazz.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2001728175/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2001728175/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://skazz.bandcamp.com"
 },
 "spotify": {
 "id": "3st45uQJjSWj5aS9p8qMky",
 "url": "https://open.spotify.com/artist/3st45uQJjSWj5aS9p8qMky"
+},
+"youtube": {
+"videoId": "fCs6JapySJ0",
+"title": "SKAZZ - KHRIKI live (Stockton Invites)",
+"publishedAt": "2024-10-18"
 }
 },
 "Saba Surmanidze": {
 "bandcamp": {
-"url": "https://sabasurmanidze.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=1461503901/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=1461503901/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://sabasurmanidze.bandcamp.com"
 },
 "spotify": {
 "id": "31wImuYuh6arYfNYvQKvMt",
 "url": "https://open.spotify.com/artist/31wImuYuh6arYfNYvQKvMt"
+},
+"youtube": {
+"videoId": "k6kV36nSjQM",
+"title": "Betting on Architecture | Saba Surmanidze | GTWT 2026",
+"publishedAt": "2026-10-27"
 }
 }
 },
@@ -50420,6 +51095,40 @@
 "first_seen": "baseline"
 },
 {
+"title": "Olga Amelchenko Quartet « Touching the Invisible »",
+"date": "2027-02-12",
+"venue": "Sunset / Sunside",
+"venue_slug": "sunset-sunside",
+"source": "tribe",
+"time": "21:30",
+"url": "https://www.sunset-sunside.com/concert/olga-amelchenko-quartet-touching-the-invisible-2/",
+"ticket_url": null,
+"price": "20,00€ à 30,00€",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Albums du mois, Coming Soon",
+"genres": [
+"jazz"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "La saxophoniste et compositrice Olga Amelchenko présente avec son nouveau quartet Touching the Invisible, son dernier album paru en octobre 2026 sur le label Edition Records. Composé et enregistré en grande partie pendant sa grossesse, cet album explore les notions d’espoir, de transformation et d’incertitude, ainsi que l’idée d’un avenir encore à écrire, de quelque chose d’invisible qui prend pro",
+"summary": null,
+"image": "https://www.sunset-sunside.com/app/uploads/2026/12/Format-carre-7.webp",
+"address": "60 rue des Lombards, 75001 Paris",
+"area": "Châtelet",
+"headliner": "Olga Amelchenko Quartet « Touching the Invisible »",
+"support": [],
+"players": {},
+"lat": 48.8595,
+"lon": 2.3474,
+"is_music": true,
+"stale_since": null,
+"id": "d2d921fedcd2",
+"first_seen": "2026-12-16"
+},
+{
 "title": "AMORPHIS",
 "date": "2027-02-12",
 "venue": "Élysée Montmartre",
@@ -50675,6 +51384,89 @@
 "first_seen": "2026-10-27"
 },
 {
+"title": "Oscar Lindsey • paō",
+"date": "2027-02-13",
+"venue": "Supersonic",
+"venue_slug": "supersonic",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/oscar-lindsey-pao-129708",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"rock",
+"indie"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Cette soirée plaira aux fans de… Alex G, Elliot Smith & The Shins",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2025/03/31/huge-a857a49cc4e62de16c6ec61ef632350d.jpg",
+"address": "9 Rue Biscornet, 75012, Paris",
+"area": "Bastille",
+"headliner": "Oscar Lindsey",
+"support": [],
+"players": {
+"Oscar Lindsey": {
+"bandcamp": {
+"url": "https://oscarlindsey.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3041163360/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "1RdYQoGzWZyCfHplLYffvB",
+"url": "https://open.spotify.com/artist/1RdYQoGzWZyCfHplLYffvB"
+},
+"youtube": {
+"videoId": "cTLR7GNJff4",
+"title": "Oscar Lindsey - Full Performance || goodnoise live",
+"publishedAt": "2026-10-22"
+}
+}
+},
+"lat": 48.8502469839762,
+"lon": 2.36970702296574,
+"is_music": true,
+"stale_since": null,
+"id": "40cc4de5298e",
+"first_seen": "2026-12-16"
+},
+{
+"title": "Théo Moutou sings Barry White",
+"date": "2027-02-13",
+"venue": "JASS CLUB PARIS",
+"venue_slug": "jass-club-paris",
+"source": "opendata",
+"time": "19:30",
+"url": "https://www.paris.fr/evenements/theo-moutou-sings-barry-white-129710",
+"ticket_url": "https://billetterie.jassclub.paris/agenda/855-Theo-Moutou-sings-Barry-White",
+"price": "Tarif réduit : 19 EUR Tarif standard : 22 EUR Offre limitée ",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Théo Moutou revient au JASS Club pour une soirée de Saint-Valentin, rendant hommage à Barry White ! Une soirée placée sous le signe du Love, à partager en couple ou simplement pour l’amour du groove.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-34c77eaccd099fa3c59da28a69da2211.jpeg",
+"address": "141 Rue de Tolbiac, 75013, Paris",
+"area": "13e",
+"headliner": "Théo Moutou sings Barry White",
+"support": [],
+"players": {},
+"lat": 48.8259553,
+"lon": 2.3592185,
+"is_music": true,
+"stale_since": null,
+"id": "63341e11b1bc",
+"first_seen": "2026-12-16"
+},
+{
 "title": "UNPEOPLE",
 "date": "2027-02-13",
 "venue": "La Boule Noire",
@@ -50829,7 +51621,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-17-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-17-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FOREVER MUSIC",
@@ -50882,7 +51674,15 @@
 "area": "Oberkampf",
 "headliner": "LA QUEERALE",
 "support": [],
-"players": {},
+"players": {
+"LA QUEERALE": {
+"youtube": {
+"videoId": "q-CxdwWLnso",
+"title": "Marguerite & La Queerale - Les filles, les meufs (Live @ La Cérémonie des têtu· 2025, Le Trianon)",
+"publishedAt": "2026-01-07"
+}
+}
+},
 "lat": 48.8631,
 "lon": 2.3708,
 "is_music": true,
@@ -51193,6 +51993,11 @@
 "spotify": {
 "id": "12IHM2ppR26NmIUesKOGZQ",
 "url": "https://open.spotify.com/artist/12IHM2ppR26NmIUesKOGZQ"
+},
+"youtube": {
+"videoId": "T9XUQ59RpUY",
+"title": "OG & WANTCHÉ AU CONCERT DE TRK 🤩🔥 #225 #fyp",
+"publishedAt": "2026-07-19"
 }
 }
 },
@@ -51519,7 +52324,7 @@
 ],
 "description": null,
 "summary": "Le trio britannique The Molotovs, mené par Matt et Issey Cartlidge avec le batteur Noah Riley, défend son premier album Wasted On Youth. Un rock live et énergique mêlant new wave, punk et indie, avec une esthétique inspirée de la culture mod.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/the-molotovs-photo-promo-credit_-rankin-480x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/the-molotovs-photo-promo-credit_-rankin-480x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THE MOLOTOVS",
@@ -51758,6 +52563,74 @@
 "first_seen": "baseline"
 },
 {
+"title": "Book/Spirit • The Reefs",
+"date": "2027-02-15",
+"venue": "Supersonic",
+"venue_slug": "supersonic",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/book-spirit-the-reefs-129711",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"rock",
+"indie"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Cette soirée plaira aux fans de… Geese, Pavement & Build To Spill.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2025/03/31/huge-a857a49cc4e62de16c6ec61ef632350d.jpg",
+"address": "9 Rue Biscornet, 75012, Paris",
+"area": "Bastille",
+"headliner": "Book/Spirit",
+"support": [
+"The Reefs"
+],
+"players": {
+"Book/Spirit": {
+"bandcamp": {
+"url": "https://bookspirit.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1230949478/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "3U1SoINAr9TAupsrZTdRq5",
+"url": "https://open.spotify.com/artist/3U1SoINAr9TAupsrZTdRq5"
+},
+"youtube": {
+"videoId": "8p8Kr56zZRU",
+"title": "Book/Spirit - Hammock - Live at For The Record - Brooklyn, NY - 3/20/26",
+"publishedAt": "2026-03-25"
+}
+},
+"The Reefs": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2240908823/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://thereefsbeachpunk.bandcamp.com"
+},
+"spotify": {
+"id": "1ElDuLJ7brCohHaRlOyrIU",
+"url": "https://open.spotify.com/artist/1ElDuLJ7brCohHaRlOyrIU"
+},
+"youtube": {
+"publishedAt": "2024-10-15",
+"title": "The Best 4K Aquarium - Dive Into The Mesmerizing Underwater Realm, Sea Jellyfish, Coral Reefs",
+"videoId": "xCLTpcx9aO8"
+}
+}
+},
+"lat": 48.8502469839762,
+"lon": 2.36970702296574,
+"is_music": true,
+"stale_since": null,
+"id": "ece3d3e089dc",
+"first_seen": "2026-12-16"
+},
+{
 "title": "Je reviens te chanter",
 "date": "2027-02-15",
 "venue": "Théâtre Comédie Bastille",
@@ -51870,7 +52743,7 @@
 ],
 "description": null,
 "summary": "Le quatuor canadien de hard rock Theory of a Deadman revient à La Cigale avec « The Barricade Tour », en défense de son EP « Funeral Songs Vol. 1 » qui renoue avec un heavy rock brut, énergique et accrocheur.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THEORY OF A DEADMAN",
@@ -52006,8 +52879,8 @@
 },
 "Paris": {
 "bandcamp": {
-"url": "https://paris-music.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=4246132458/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=4246132458/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://paris-music.bandcamp.com"
 },
 "youtube": {
 "publishedAt": "2026-08-31",
@@ -52305,6 +53178,41 @@
 "stale_since": null,
 "id": "2e7146682eb4",
 "first_seen": "2026-10-06"
+},
+{
+"title": "Tango Jazz Quartet with Marcelo « Gillespi » Rodriguez",
+"date": "2027-02-16",
+"venue": "Sunset / Sunside",
+"venue_slug": "sunset-sunside",
+"source": "tribe",
+"time": "21:00",
+"url": "https://www.sunset-sunside.com/concert/tango-jazz-quartet-with-marcelo-gillespi-rodriguez/",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Coming Soon",
+"genres": [
+"jazz",
+"latin"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "Le Tango Jazz Quartet d’Argentine (TJQ) est un pionnier dans la création d’un nouveau son au sein du tango, alliant ses mélodies et son rythme à l’harmonie et à l’improvisation du jazz. Après 33 tournées internationales, le TJQ s’est imposé sur la scène musicale internationale. Le groupe s’est produit en Europe (19 tournées), aux États-Unis (3 tournées), en Chine (Hong Kong) (1 tournée), en Russie",
+"summary": null,
+"image": "https://www.sunset-sunside.com/app/uploads/2026/12/Format-carre-6.webp",
+"address": "60 rue des Lombards, 75001 Paris",
+"area": "Châtelet",
+"headliner": "Tango Jazz Quartet with Marcelo « Gillespi » Rodriguez",
+"support": [],
+"players": {},
+"lat": 48.8595,
+"lon": 2.3474,
+"is_music": true,
+"stale_since": null,
+"id": "f6631133647b",
+"first_seen": "2026-12-16"
 },
 {
 "title": "Montmartre enchanté, créée par Veronica Antonelli, la seule voix féminine autorisée à Montmartre",
@@ -53059,6 +53967,11 @@
 "spotify": {
 "id": "2zXCOz9oviPfIsPcvtKP7m",
 "url": "https://open.spotify.com/artist/2zXCOz9oviPfIsPcvtKP7m"
+},
+"youtube": {
+"videoId": "LAp80cyagGU",
+"title": "NYMES - MA VIE FAIT QU'EMPIRER (LIVE SESSION)",
+"publishedAt": "2026-12-10"
 }
 }
 },
@@ -54640,7 +55553,7 @@
 ],
 "description": null,
 "summary": "Le trio berlinois d'électro Klangphonics défend son nouvel album « Zest », écrit par Maxl Walmsley-Pledl, avec des collaborations (Anna Metko, BRØR, LUCIE, The Bros. Landreth) et une production entre house et techno. Leur nouveau spectacle est conçu comme une rencontre entre l'expérience du concert et celle du club.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/1_1_klang_press-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/1_1_klang_press-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "KLANGPHONICS",
@@ -54680,7 +55593,7 @@
 "ticket_url": null,
 "price": null,
 "free": false,
-"sold_out": false,
+"sold_out": true,
 "cancelled": false,
 "raw_genre": null,
 "genres": [
@@ -57177,8 +58090,8 @@
 "players": {
 "Crossed Feelings": {
 "bandcamp": {
-"url": "https://crossedfeelings.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=3540627370/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=3540627370/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://crossedfeelings.bandcamp.com"
 },
 "spotify": {
 "id": "41SBUamiG1F4SnKvl04iDQ",
@@ -58515,7 +59428,15 @@
 "area": "8e",
 "headliner": "Zoot Daniels & the Zooters",
 "support": [],
-"players": {},
+"players": {
+"Zoot Daniels & the Zooters": {
+"youtube": {
+"videoId": "OVFTK9vDrr4",
+"title": "ZOOT DANIELS & The ZOOTERS Live at \"The Paris Follies de La Bâronne de Paname\" at La Coupole, Paris.",
+"publishedAt": "2020-04-17"
+}
+}
+},
 "lat": 48.8713718,
 "lon": 2.3121803,
 "is_music": true,
@@ -58830,6 +59751,48 @@
 "first_seen": "2026-11-20"
 },
 {
+"title": "La tête dans les nuages",
+"date": "2027-02-28",
+"venue": "Les Trois Baudets",
+"venue_slug": "les-trois-baudets",
+"source": "opendata",
+"time": "15:30",
+"url": "https://www.paris.fr/evenements/la-tete-dans-les-nuages-129725",
+"ticket_url": "https://lestroisbaudets.com/l-agenda/la-tete-dans-les-nuages-jp-les-p-tits-baudets",
+"price": "7 euros.",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Enfants, Spectacle musical",
+"genres": [
+"chanson"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Ce concert a lieu dans le cadre de la programmation des P'tits Baudets !",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-8ad224c1fab135e11d4eac15910c8f6d.jpg",
+"address": "64 Boulevard de Clichy, 75018, Paris",
+"area": "Pigalle",
+"headliner": "La tête dans les nuages",
+"support": [],
+"players": {
+"La tête dans les nuages": {
+"youtube": {
+"videoId": "Y72mPfv7_dY",
+"title": "Monsieur Nicolas - La tête dans les nuages (Live Viva For Life)",
+"publishedAt": "2022-12-27"
+}
+}
+},
+"lat": 48.8834498,
+"lon": 2.33446309999999,
+"is_music": true,
+"stale_since": null,
+"id": "d69a4f10e6e2",
+"first_seen": "2026-12-16"
+},
+{
 "title": "Nitcho Reinhardt trio",
 "date": "2027-02-28",
 "venue": "Le Son de la Terre",
@@ -58904,6 +59867,48 @@
 "stale_since": null,
 "id": "18f7d88a5eba",
 "first_seen": "baseline"
+},
+{
+"title": "Hommage à Cole Porter – concert thématique",
+"date": "2027-02-28",
+"venue": "Sunset / Sunside",
+"venue_slug": "sunset-sunside",
+"source": "tribe",
+"time": "19:00",
+"url": "https://www.sunset-sunside.com/concert/hommage-a-cole-porter-concert-thematique/",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Albums du mois, Coming Soon",
+"genres": [
+"jazz"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Le contrebassiste Jacques Vidal, entouré de talentueux musiciens, vous joueront les morceaux les plus emblématiques de cet artiste pendant que Lionel Eskenazi vous racontera sa vie et sa carrière. Les concerts thématiques de Jacques Vidal présentés par Lionel Eskenazi : le rendez-vous mensuel incontournable au Sunside.",
+"summary": null,
+"image": "https://www.sunset-sunside.com/app/uploads/2026/12/Capture-decran-2026-12-16-a-14.30.55.webp",
+"address": "60 rue des Lombards, 75001 Paris",
+"area": "Châtelet",
+"headliner": "Hommage à Cole Porter",
+"support": [],
+"players": {
+"Hommage à Cole Porter": {
+"youtube": {
+"videoId": "vxVTR3yQwec",
+"title": "Concert - hommage à Cole Porter",
+"publishedAt": "2020-12-14"
+}
+}
+},
+"lat": 48.8595,
+"lon": 2.3474,
+"is_music": true,
+"stale_since": null,
+"id": "37c312da6bdf",
+"first_seen": "2026-12-16"
 },
 {
 "title": "Sunday Tribute - Queen",
@@ -59283,7 +60288,7 @@
 ],
 "description": null,
 "summary": "La chanteuse portugaise Cristina Branco célèbre 30 ans de carrière, entre fado traditionnel, poésie et influences jazz, accompagnée de Bernardo Couto à la guitare portugaise, Bernardo Moreira à la contrebasse et Luís Figueiredo au piano.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/cristina_brancofado1_@augusto_brazio-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/cristina_brancofado1_@augusto_brazio-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "CRISTINA BRANCO",
@@ -59669,7 +60674,7 @@
 ],
 "description": null,
 "summary": "Le compositeur et producteur danois Anders Trentemøller livre un live en groupe mêlant post-rock, électronica, shoegaze et dark wave, entre atmosphères cinématographiques et climax sonores.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/trente_2026_credit_jj-345x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/trente_2026_credit_jj-345x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "TRENTEMØLLER",
@@ -60725,7 +61730,7 @@
 ],
 "description": null,
 "summary": "Le groupe britannique Palace revient à Paris pour défendre Ox, son cinquième album enregistré à Deptford avec Adam Jaffrey, aux couleurs organiques et americana inspirées de The Band ou Townes Van Zandt.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/credit-adrian-lee-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/credit-adrian-lee-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PALACE",
@@ -61510,7 +62515,7 @@
 ],
 "description": "Delco music présente Loa Mercury à La Cigale (Paris), le 6 mars 2027 à 20 h.",
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/01/loa@lacigale_650x650.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/01/loa@lacigale_650x650.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LOA MERCURY",
@@ -62162,7 +63167,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Philippe Manoeuvre, figure du journalisme rock, monte sur scène pour la première fois avec « Un enfant du rock », un spectacle mêlant musique, nostalgie, émotion et humour autour d'une époque révolue.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/manoeuvre-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/manoeuvre-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PHILIPPE MANOEUVRE",
@@ -62566,7 +63571,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-10-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-10-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "Match d’Impro Pro",
@@ -62953,7 +63958,7 @@
 ],
 "description": null,
 "summary": "Le chanteur bruxellois Noé Preszow, auteur-compositeur de chanson française, vient présenter sur scène les titres de son troisième album.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650_cigale-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650_cigale-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NOÉ PRESZOW",
@@ -63460,6 +64465,49 @@
 "first_seen": "2026-12-01"
 },
 {
+"title": "PRETTY SICK",
+"date": "2027-03-10",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2460/pretty-sick/?of=0",
+"ticket_url": "https://link.dice.fm/p4f44061834e",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2460.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "PRETTY SICK",
+"support": [],
+"players": {
+"PRETTY SICK": {
+"bandcamp": {
+"url": "https://prettysick.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3227810346/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "5JUGL6ec4eULQ5eVEbOC7e",
+"url": "https://open.spotify.com/artist/5JUGL6ec4eULQ5eVEbOC7e"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "13758d5885d9",
+"first_seen": "2026-12-16"
+},
+{
 "title": "LANCELOT",
 "date": "2027-03-10",
 "venue": "La Cigale",
@@ -63483,7 +64531,7 @@
 ],
 "description": null,
 "summary": "Lancelot revient sur scène après son EP Curriculum Vitae, son single Madame et son dernier morceau Guéri, une pop française nostalgique et teintée d'humour sur les tourments amoureux.",
-"image": "https://lacigale.fr/wp-content/uploads/2025/04/lancelot_1000x1000_chugolardenet-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2025/04/lancelot_1000x1000_chugolardenet-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LANCELOT",
@@ -63646,8 +64694,8 @@
 "players": {
 "SOL": {
 "bandcamp": {
-"url": "https://sol9.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=3366589392/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=3366589392/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://sol9.bandcamp.com"
 }
 }
 },
@@ -63902,7 +64950,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2388/dressed-like-boys/?of=0",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2388/dressed-like-boys/?of=1",
 "ticket_url": "https://link.dice.fm/T9982109f8a9",
 "price": null,
 "free": false,
@@ -64508,7 +65556,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2368/medium-build/?of=1",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2368/medium-build/?of=2",
 "ticket_url": "https://link.dice.fm/Q43274d6ec16",
 "price": null,
 "free": false,
@@ -64607,8 +65655,8 @@
 },
 "Matt Holubowski": {
 "bandcamp": {
-"url": "https://matt-holubowski.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=812980821/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=812980821/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://matt-holubowski.bandcamp.com"
 },
 "spotify": {
 "id": "384YLF1kNQk9Ccl8pn7BSO",
@@ -64646,7 +65694,7 @@
 ],
 "description": null,
 "summary": "Blanco White, projet solo du Londonien Josh Edwards, mêle guitare flamenco, charango et musique andalouse et latino à ses influences folk anglo-saxonnes, dans le sillage de son album Tarifa.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/blanco-white-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/blanco-white-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "BLANCO WHITE",
@@ -65596,7 +66644,7 @@
 ],
 "description": null,
 "summary": "Retour sur scène d'Assassin, groupe mythique du hip-hop français mené par Rockin' Squat, pionnier d'un rap conscient et engagé produit en indépendance.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/03/2_1080x1350-assassin-la-cigale-c-sixtine-raider-480x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/03/2_1080x1350-assassin-la-cigale-c-sixtine-raider-480x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ASSASSIN",
@@ -65937,6 +66985,65 @@
 "stale_since": null,
 "id": "527ec10bbd4a",
 "first_seen": "2026-11-27"
+},
+{
+"title": "Take Me Out : María Escarmiento en concert à Paris !",
+"date": "2027-03-13",
+"venue": "Le Hasard Ludique",
+"venue_slug": "le-hasard-ludique",
+"source": "opendata",
+"time": "19:30",
+"url": "https://www.paris.fr/evenements/take-me-out-maria-escarmiento-en-concert-a-paris-129770",
+"ticket_url": "https://shotgun.live/events/johnny-delaware",
+"price": "Plein tarif : 18.89 EUR",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"electro",
+"pop"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "María Escarmiento s’impose comme l’une des voix les plus singulières de la nouvelle scène pop espagnole, avec un son qui mêle hyperpop, pop électronique et influences urbaines.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-ba021e7ebdd82bd295fa33555293a369.png",
+"address": "128 Avenue de Saint-Ouen, 75018, Paris",
+"area": "Porte de Saint-Ouen",
+"headliner": "Take Me Out",
+"support": [
+"María Escarmiento"
+],
+"players": {
+"Take Me Out": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3410140362/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://takemeout.bandcamp.com"
+},
+"spotify": {
+"id": "2NwRSlIIMaTj2AyKFzt7QG",
+"url": "https://open.spotify.com/artist/2NwRSlIIMaTj2AyKFzt7QG"
+},
+"youtube": {
+"publishedAt": "2026-01-22",
+"title": "Franz Ferdinand - 'Take Me Out' (live for Like A Version)",
+"videoId": "609Sm2qUb1o"
+}
+},
+"María Escarmiento": {
+"spotify": {
+"id": "7sRtI3bMrrgSFkNs2jFHrl",
+"url": "https://open.spotify.com/artist/7sRtI3bMrrgSFkNs2jFHrl"
+}
+}
+},
+"lat": 48.8957040146439,
+"lon": 2.32851600382872,
+"is_music": true,
+"stale_since": null,
+"id": "b205b593ca97",
+"first_seen": "2026-12-16"
 },
 {
 "title": "LAEL NEALE",
@@ -66299,6 +67406,41 @@
 "first_seen": "baseline"
 },
 {
+"title": "Jazz & Goûter fête la musique Brésilienne « Samba & Bossa Nova »",
+"date": "2027-03-14",
+"venue": "Sunset / Sunside",
+"venue_slug": "sunset-sunside",
+"source": "tribe",
+"time": "11:00",
+"url": "https://www.sunset-sunside.com/concert/jazz-gouter-fete-la-musique-bresilienne-samba-bossa-nova/",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Albums du mois, Coming Soon",
+"genres": [
+"jazz",
+"latin"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "Tarif unique à 16€ par personne (adulte et enfant, chaque participant doit être muni d’un billet). 10€ pour les enfants de moins de 2 ans. Jazz & Goûter, le concept qui cartonne chaque dimanche à l’heure du goûter est de retour pour une 19ème saison. Vous avez le choix entre deux séances : 15h ou 17h et même 11h pour certaines dates ! Retrouvez nos hommages : Walt Disney, Ella Fitzgerald & Billie ",
+"summary": null,
+"image": "https://www.sunset-sunside.com/app/uploads/2026/12/Format-carre-2.webp",
+"address": "60 rue des Lombards, 75001 Paris",
+"area": "Châtelet",
+"headliner": "Jazz & Goûter fête la musique Brésilienne « Samba & Bossa Nova »",
+"support": [],
+"players": {},
+"lat": 48.8595,
+"lon": 2.3474,
+"is_music": true,
+"stale_since": null,
+"id": "220267b89100",
+"first_seen": "2026-12-16"
+},
+{
 "title": "Concert immersif « Les Quatre saisons comme à Venise »",
 "date": "2027-03-14",
 "venue": "Salle Colonne",
@@ -66372,6 +67514,40 @@
 "stale_since": null,
 "id": "06fccd0421fd",
 "first_seen": "baseline"
+},
+{
+"title": "J'ai vu maman pleurer",
+"date": "2027-03-14",
+"venue": "Les Trois Baudets",
+"venue_slug": "les-trois-baudets",
+"source": "opendata",
+"time": "16:00",
+"url": "https://www.paris.fr/evenements/j-ai-vu-maman-pleurer-129729",
+"ticket_url": "https://lestroisbaudets.com/l-agenda/j-ai-vu-maman-pleurer-jp-les-p-tits-baudets",
+"price": "7 euros.",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Enfants, Spectacle musical",
+"genres": [
+"chanson"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Ce concert a lieu dans le cadre de la programmation des P'tits Baudets et du Festival Babel Mômes !",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-a0cef18f3792a3ecb002775153293bef.jpg",
+"address": "64 Boulevard de Clichy, 75018, Paris",
+"area": "Pigalle",
+"headliner": "J'ai vu maman pleurer",
+"support": [],
+"players": {},
+"lat": 48.8834498,
+"lon": 2.33446309999999,
+"is_music": true,
+"stale_since": null,
+"id": "267f69ea0ee0",
+"first_seen": "2026-12-16"
 },
 {
 "title": "#LaJamDuDimanche DE MAXENCE LEROY",
@@ -66573,7 +67749,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2381/dirty-honey/?of=2",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2381/dirty-honey/?of=3",
 "ticket_url": "https://www.ticketmaster.fr/fr/manifestation/dirty-honey-billet/idmanif/671790/idtier/38743526",
 "price": null,
 "free": false,
@@ -66883,7 +68059,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2361/stella-lefty-complet/?of=3",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2361/stella-lefty-complet/?of=4",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -66990,7 +68166,7 @@
 ],
 "description": null,
 "summary": "Cali présente « Caliciuri », nouvel album et nouveau spectacle de chanson française, dans un concert placé sous le signe de la proximité et du partage avec le public.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/cali_cigale_site-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/cali_cigale_site-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "CALI",
@@ -67475,7 +68651,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2380/barkanan/?of=4",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2380/barkanan/?of=5",
 "ticket_url": "https://shotgun.live/fr/events/barkanan-a-la-maroquinerie?utm_source=la-maroquinerie",
 "price": null,
 "free": false,
@@ -67576,7 +68752,7 @@
 ],
 "description": null,
 "summary": "Joyce Jonathan présente sur scène « De justesse », son sixième album personnel qu'elle a produit elle-même, évoquant amour, séparation, maternité et reconstruction, en alternant nouvelles chansons et titres emblématiques.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/1080x1080-neutre-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/1080x1080-neutre-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JOYCE JONATHAN",
@@ -68061,8 +69237,8 @@
 "players": {
 "Bluai": {
 "bandcamp": {
-"url": "https://bluai.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=4179292482/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=4179292482/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://bluai.bandcamp.com"
 },
 "spotify": {
 "id": "5CJhBRBaE9MaWfPwcg2WbF",
@@ -68071,8 +69247,8 @@
 },
 "Pink Teeth": {
 "bandcamp": {
-"url": "https://lysergicangel.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=74600335/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=74600335/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://lysergicangel.bandcamp.com"
 },
 "spotify": {
 "id": "4WKIweVJy47HdwqpnSXZCk",
@@ -68081,8 +69257,8 @@
 },
 "Belle Initiative": {
 "bandcamp": {
-"url": "https://belleinitiative.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=4246065802/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=4246065802/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://belleinitiative.bandcamp.com"
 },
 "spotify": {
 "id": "7hG75Mdu2nSVVUR9mOhb3r",
@@ -68198,6 +69374,66 @@
 "first_seen": "2026-10-28"
 },
 {
+"title": "Take Me Out : AJJ en concert !",
+"date": "2027-03-18",
+"venue": "Le Chinois",
+"venue_slug": "le-chinois",
+"source": "opendata",
+"time": "19:30",
+"url": "https://www.paris.fr/evenements/take-me-out-ajj-en-concert-129715",
+"ticket_url": "https://shotgun.live/events/ajj",
+"price": "Plein tarif : 17 EUR",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Le groupe d'Arizona AJJ revient avec un nouvel album, à découvrir en live au Chinois de Montreuil !",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2025/03/14/huge-2ca3306133af377537a284ffd4d88a0b.jpg",
+"address": "6 Place du Marché, 93100, Montreuil",
+"area": "Montreuil",
+"headliner": "Take Me Out",
+"support": [
+"AJJ"
+],
+"players": {
+"Take Me Out": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3410140362/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://takemeout.bandcamp.com"
+},
+"spotify": {
+"id": "2NwRSlIIMaTj2AyKFzt7QG",
+"url": "https://open.spotify.com/artist/2NwRSlIIMaTj2AyKFzt7QG"
+},
+"youtube": {
+"publishedAt": "2026-01-22",
+"title": "Franz Ferdinand - 'Take Me Out' (live for Like A Version)",
+"videoId": "609Sm2qUb1o"
+}
+},
+"AJJ": {
+"bandcamp": {
+"url": "https://ajjtheband.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3313108451/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "4IDpDJIDfK96HMLD4Tphyl",
+"url": "https://open.spotify.com/artist/4IDpDJIDfK96HMLD4Tphyl"
+}
+}
+},
+"lat": 48.858369,
+"lon": 2.43408699999998,
+"is_music": true,
+"stale_since": null,
+"id": "9fb8b470ed38",
+"first_seen": "2026-12-16"
+},
+{
 "title": "ASFAR SHAMSI",
 "date": "2027-03-18",
 "venue": "La Cigale",
@@ -68220,7 +69456,7 @@
 ],
 "description": null,
 "summary": "Le rappeur Asfar Shamsi est en concert, après des dates complètes à La Boule Noire et à La Maroquinerie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/02/cigale4-480x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/02/cigale4-480x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ASFAR SHAMSI",
@@ -68661,7 +69897,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2415/kid-wise/?of=5",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2415/kid-wise/?of=6",
 "ticket_url": "https://r.shotgun.live/fr/events/kid-wise-a-la-maroquinerie",
 "price": null,
 "free": false,
@@ -68783,7 +70019,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/madam-credit-boby-1-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/madam-credit-boby-1-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MADAM",
@@ -69026,8 +70262,8 @@
 "players": {
 "Howard Alden": {
 "bandcamp": {
-"url": "https://howardalden.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2812765818/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2812765818/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://howardalden.bandcamp.com"
 },
 "spotify": {
 "id": "7sgBK9xjqtnAFTfm2SvWMR",
@@ -69301,8 +70537,8 @@
 "players": {
 "MACKWOOD": {
 "bandcamp": {
-"url": "https://mackwood.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2591954080/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2591954080/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://mackwood.bandcamp.com"
 },
 "spotify": {
 "id": "30wolDXX2isw1IdyMGvGBD",
@@ -69375,7 +70611,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2327/burning-heads/?of=6",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2327/burning-heads/?of=7",
 "ticket_url": "https://www.ticketmaster.fr/fr/manifestation/burning-heads-billet/idmanif/682326/idtier/38743526",
 "price": null,
 "free": false,
@@ -69445,7 +70681,7 @@
 ],
 "description": null,
 "summary": "Auteur-compositeur-interprète et producteur inclassable, CHATON revient à La Cigale avec son univers à la croisée de la chanson, du dub et de l'électro, dans des concerts intimes où il se livre seul sur scène, parfois accompagné de ses enfants.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/650-x-650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/650-x-650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "CHATON",
@@ -69521,8 +70757,8 @@
 },
 "SMILE": {
 "bandcamp": {
-"url": "https://thesmile.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2425829138/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2425829138/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://thesmile.bandcamp.com"
 },
 "spotify": {
 "id": "6styCzc1Ej4NxISL0LiigM",
@@ -70510,7 +71746,7 @@
 ],
 "description": null,
 "summary": "Jäde, autrice-compositrice-productrice à la croisée du R'n'B, de la pop et du rap, prolonge son album « Les Malheurs de Jäde » et son EP « Sexe & the City » avec une nouvelle ère plus pop et électronique ouverte par le single « Mon Sac ».",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/sans-titre-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/sans-titre-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JÄDE",
@@ -70867,7 +72103,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2395/paolo/?of=7",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2395/paolo/?of=8",
 "ticket_url": "https://billetterie.seetickets.fr/index-css5-paolo-pg1.html",
 "price": null,
 "free": false,
@@ -70928,7 +72164,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Dominique A défend sur scène « Spirales », son quinzième album studio, à l'esthétique plus brute et plus rock, aux textes autobiographiques et universels.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/650x650-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/650x650-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DOMINIQUE A",
@@ -71264,40 +72500,6 @@
 "first_seen": "2026-11-25"
 },
 {
-"title": "Printemps des poètes : Poésie en mouvement",
-"date": "2027-03-25",
-"venue": "Bibliothèque Valeyre",
-"venue_slug": "bibliotheque-valeyre",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/printemps-des-poetes-poesie-en-mouvement-128268",
-"ticket_url": null,
-"price": "Réservation conseillée par téléphone, courriel ou sur place.",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Littérature, Théâtre",
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "Dans le cadre du Printemps des Poètes, élèves musiciens et comédiens unissent leurs talents autour d’un programme où les vers, les sonorités et les émotions se croisent. Une célébration de la poésie comme espace de création, et de partage.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-70c6bfb6613bf7359db42c10410c288a.jpg",
-"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
-"area": "9e",
-"headliner": "Printemps des poètes",
-"support": [
-"Poésie en mouvement"
-],
-"players": {},
-"lat": 48.877975,
-"lon": 2.34501,
-"is_music": false,
-"stale_since": null,
-"id": "e35d79da5984",
-"first_seen": "2026-11-26"
-},
-{
 "title": "Poésie en mouvement",
 "date": "2027-03-25",
 "venue": "Bibliothèque Valeyre",
@@ -71332,6 +72534,40 @@
 "stale_since": null,
 "id": "139b2da1719f",
 "first_seen": "2026-10-29"
+},
+{
+"title": "Printemps des poètes : Poésie en mouvement",
+"date": "2027-03-25",
+"venue": "Bibliothèque Valeyre",
+"venue_slug": "bibliotheque-valeyre",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/printemps-des-poetes-poesie-en-mouvement-128268",
+"ticket_url": null,
+"price": "Réservation conseillée par téléphone, courriel ou sur place.",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Littérature, Théâtre",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Dans le cadre du Printemps des Poètes, élèves musiciens et comédiens unissent leurs talents autour d’un programme où les vers, les sonorités et les émotions se croisent. Une célébration de la poésie comme espace de création, et de partage.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-70c6bfb6613bf7359db42c10410c288a.jpg",
+"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
+"area": "9e",
+"headliner": "Printemps des poètes",
+"support": [
+"Poésie en mouvement"
+],
+"players": {},
+"lat": 48.877975,
+"lon": 2.34501,
+"is_music": false,
+"stale_since": null,
+"id": "e35d79da5984",
+"first_seen": "2026-11-26"
 },
 {
 "title": "Concert intimiste Paris 17",
@@ -71374,7 +72610,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2309/cheri/?of=8",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2309/cheri/?of=9",
 "ticket_url": "https://www.ticketmaster.fr/fr/manifestation/cheri-billet/idmanif/665042/idtier/38743526",
 "price": null,
 "free": false,
@@ -72011,7 +73247,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2412/le-talu-complet/?of=9",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2412/le-talu-complet/?of=10",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -72500,7 +73736,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2269/heroe/?of=10",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2269/heroe/?of=11",
 "ticket_url": "https://www.ticketmaster.fr/fr/manifestation/heroe-billet/idmanif/659210",
 "price": null,
 "free": false,
@@ -72854,7 +74090,7 @@
 ],
 "description": null,
 "summary": "Colonel Reyel célèbre les 16 ans de son album « Au rapport », qui a marqué la pop urbaine française, en reprenant ses titres emblématiques comme « Celui », « Aurélie » ou « Toutes les nuits ».",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/colonel-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/colonel-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "COLONEL REYEL",
@@ -72886,7 +74122,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2385/arca-m/?of=11",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2385/arca-m/?of=12",
 "ticket_url": "https://shotgun.live/events/arca-m-maroquinerie",
 "price": null,
 "free": false,
@@ -73030,7 +74266,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2386/bey/?of=12",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2386/bey/?of=13",
 "ticket_url": "https://caramba.trium.fr/fr/t/-/event/70060",
 "price": null,
 "free": false,
@@ -73175,7 +74411,7 @@
 ],
 "description": null,
 "summary": "Hervé Salters, alias General Elektriks, présente sa soul funk nourrie de musiques afro-américaines (funk, soul, hip-hop, jazz) et portée par son jeu de claviers, à l'occasion d'un septième album. Entouré de Jessie Chaton, Guillaume Lantonnet, Toma Milteau et Eric Starczan, il réarrange ses morceaux pour un show live sans laptop.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/ge-600x600-1.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/ge-600x600-1.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "General Elektriks",
@@ -73367,7 +74603,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2284/charlotte-fever/?of=13",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2284/charlotte-fever/?of=14",
 "ticket_url": "https://shotgun.live/fr/events/charlotte-fever-la-maroquinerie?utm_source=mrqnr",
 "price": null,
 "free": false,
@@ -73801,7 +75037,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2406/hotei/?of=14",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2406/hotei/?of=15",
 "ticket_url": "https://www.livenation.fr/hotei-tickets-adp1057609",
 "price": null,
 "free": false,
@@ -74264,7 +75500,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2394/keo/?of=15",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2394/keo/?of=16",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -74331,7 +75567,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/oria650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/oria650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ORIA",
@@ -74712,7 +75948,7 @@
 ],
 "description": null,
 "summary": "Le trio réunionnais PLL (Power Love Life), composé de Lil King, S.G et Luidgi, mêle dancehall, shatta, afro-caribéen et musiques urbaines. Le groupe, connu pour les titres Shattiment, Maya ou Roulman, joue pour la première fois à La Cigale.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/07/p.l.l-hd-©tony-600x400.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/07/p.l.l-hd-©tony-600x400.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "P.L.L",
@@ -74739,7 +75975,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2398/after-berlin/?of=16",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2398/after-berlin/?of=17",
 "ticket_url": "https://shotgun.live/fr/events/after-berlin-la-maroquinerie",
 "price": null,
 "free": false,
@@ -75119,7 +76355,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2455/funky-district/?of=17",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2455/funky-district/?of=18",
 "ticket_url": "https://shotgun.live/fr/events/funky-district-la-maroquinerie?sg-share=cover&sg-channel=copyLink&uhandle=eloisep681&utm_campaign=share_event&utm_term=eloisep681",
 "price": null,
 "free": false,
@@ -75139,8 +76375,8 @@
 "players": {
 "FUNKY DISTRICT": {
 "bandcamp": {
-"url": "https://funkydistrict.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=2092535132/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=2092535132/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://funkydistrict.bandcamp.com"
 },
 "spotify": {
 "id": "105tTlEHGOphCbxzvS168H",
@@ -75321,7 +76557,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2426/agriculture/?of=18",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2426/agriculture/?of=19",
 "ticket_url": "https://dice.fm/event/8v3xbv-agriculture-6th-apr-la-maroquinerie-paris-tickets?lng=fr",
 "price": null,
 "free": false,
@@ -75622,7 +76858,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2402/the-academic/?of=19",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2402/the-academic/?of=20",
 "ticket_url": "https://www.ticketmaster.fr/fr/manifestation/the-academic-billet/idmanif/675925/idtier/38743526",
 "price": null,
 "free": false,
@@ -76048,7 +77284,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2425/flower-face/?of=20",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2425/flower-face/?of=21",
 "ticket_url": "https://shotgun.live/fr/events/flower-face-la-maroquinerie",
 "price": null,
 "free": false,
@@ -76216,7 +77452,7 @@
 ],
 "description": null,
 "summary": "STARSEED'Z, girl group français formé de Léa, Kalee, Kanya et Nana, présente son ECLIPSE TOUR : des compositions originales aux influences K-pop portées par des performances vocales et des chorégraphies millimétrées.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/sublime_groupe-1800x1800px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/sublime_groupe-1800x1800px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "STARSEED’Z",
@@ -76584,7 +77820,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2404/balik/?of=21",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2404/balik/?of=22",
 "ticket_url": "https://shotgun.live/fr/events/balik-la-maroquinerie",
 "price": null,
 "free": false,
@@ -76940,7 +78176,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2383/jack-kays/?of=22",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2383/jack-kays/?of=23",
 "ticket_url": "https://www.livenation.fr/jack-kays-tickets-adp1515774",
 "price": null,
 "free": false,
@@ -77171,7 +78407,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2403/charlotte-sands/?of=23",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2403/charlotte-sands/?of=24",
 "ticket_url": "https://billetterie.seetickets.fr/charlotte-sands-la-maroquinerie-paris-12-avril-2027-css5-opuslive-pg101-ri11990123.html",
 "price": null,
 "free": false,
@@ -77511,8 +78747,8 @@
 },
 "Alice Faye": {
 "bandcamp": {
-"url": "https://alicefaye.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2694746715/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2694746715/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://alicefaye.bandcamp.com"
 },
 "spotify": {
 "id": "4uN4a982EJeWrUNDgXfeJv",
@@ -77778,7 +79014,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2442/martin-gal/?of=24",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2442/martin-gal/?of=25",
 "ticket_url": "https://shotgun.live/events/martin-gal-a-la-maroquinerie",
 "price": null,
 "free": false,
@@ -77890,7 +79126,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/ranelle_lacigale_650x650_fond-noir_credit-@sonianayass-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/ranelle_lacigale_650x650_fond-noir_credit-@sonianayass-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RANELLE BROWN",
@@ -78046,7 +79282,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2419/underground-canopy/?of=25",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2419/underground-canopy/?of=26",
 "ticket_url": "https://shotgun.live/events/underground-canopy-la-maroquinerie",
 "price": null,
 "free": false,
@@ -78142,7 +79378,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/visu-cigale-650x650-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/visu-cigale-650x650-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LUSHE",
@@ -78221,7 +79457,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2336/frizzy-p-mr-cole/?of=26",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2336/frizzy-p-mr-cole/?of=27",
 "ticket_url": "https://shotgun.live/fr/events/frizzy-p-mr-cole-la-maroquinerie?utm_source=artist-147629",
 "price": null,
 "free": false,
@@ -78283,7 +79519,7 @@
 ],
 "description": null,
 "summary": "Premier concert parisien de Ntaba 2 London, artiste afro-urbaine et danseuse de formation incarnant une nouvelle génération féminine du ndombolo moderne, entre tradition congolaise et sonorités afro contemporaines.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-8-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-8-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NTABA 2 LONDON",
@@ -78600,7 +79836,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2396/shovel-dance-collective/?of=27",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2396/shovel-dance-collective/?of=28",
 "ticket_url": "https://link.dice.fm/Nebbb6469df1",
 "price": null,
 "free": false,
@@ -78703,7 +79939,7 @@
 ],
 "description": null,
 "summary": "Le Duo Jatekok (Adélaïde Panaget et Naïri Badal) présente « Rammstein on the beach », un concert hybride mis en scène par David Gauchard qui fait dialoguer l'univers rock de Rammstein, avec lequel les pianistes ont tourné, et la musique minimaliste de Monk, Adams et Glass.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-ctina-dubrovsky-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-ctina-dubrovsky-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DUO JATEKOK",
@@ -78957,7 +80193,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2376/robin-annulation/?of=28",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2376/robin-annulation/?of=29",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -79021,7 +80257,7 @@
 ],
 "description": null,
 "summary": "Le rappeur Django défend son album LAZAR, prolongeant un univers introspectif et mélancolique entre emo-rap, noirceur de la drill et mélodies autotunées.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/django-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/django-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DJANGO",
@@ -79192,7 +80428,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2437/polyphone/?of=29",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2437/polyphone/?of=30",
 "ticket_url": "https://shotgun.live/fr/events/polyphone-la-maroquinerie",
 "price": null,
 "free": false,
@@ -79565,7 +80801,7 @@
 ],
 "description": null,
 "summary": "Juste Shani, voix montante du rap français révélée par son EP « Diamant Noir » et ses vidéos virales, monte sur la scène de La Cigale après avoir rempli la Gaîté Lyrique.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-justeshani-cigale-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-justeshani-cigale-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JUSTE SHANI",
@@ -79810,7 +81046,7 @@
 ],
 "description": null,
 "summary": "Nouvelle Vague présente son septième album, entièrement consacré aux reprises de Depeche Mode : treize titres emblématiques réinterprétés par de nouvelles voix et enregistrés à Rio avec des musiciens brésiliens.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/nouvelle-vague-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/nouvelle-vague-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NOUVELLE VAGUE",
@@ -80170,7 +81406,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2413/copycat/?of=30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2413/copycat/?of=31",
 "ticket_url": "https://copycat.francebillet.com/event/copycat-la-maroquinerie-paris-20-22339241/",
 "price": null,
 "free": false,
@@ -80346,7 +81582,7 @@
 ],
 "description": null,
 "summary": "La Yegros, figure de la nu-cumbia et des musiques globales, défend son album « HAZ » mêlant folklore latino-américain, reggae, ska et électro, dans un show live survolté.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/1080x1080_sansecri-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/1080x1080_sansecri-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LA YEGROS",
@@ -80875,7 +82111,7 @@
 ],
 "description": null,
 "summary": "The Odds, groupe français de pop-rock formé en 2021 et révélé par les EP « Danse Animale » et « Kids » ainsi que le titre « Gabriella », présente son pop-rock moderne et dansant sur scène.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THE ODDS",
@@ -81061,13 +82297,54 @@
 "first_seen": "baseline"
 },
 {
+"title": "Autruches*",
+"date": "2027-04-25",
+"venue": "Les Trois Baudets",
+"venue_slug": "les-trois-baudets",
+"source": "opendata",
+"time": "16:00",
+"url": "https://www.paris.fr/evenements/autruches-129731",
+"ticket_url": "https://lestroisbaudets.com/l-agenda/autruches-jp-les-p-tits-baudets",
+"price": "7 euros.",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Enfants, Spectacle musical",
+"genres": [
+"chanson"
+],
+"genre_source": "venue",
+"subgenres": [],
+"description": "Ce concert a lieu dans le cadre de la programmation des P'tits Baudets !",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-2a1b0e0c408ec1f6d60eb0ac085c171d.jpeg",
+"address": "64 Boulevard de Clichy, 75018, Paris",
+"area": "Pigalle",
+"headliner": "Autruches*",
+"support": [],
+"players": {
+"Autruches*": {
+"spotify": {
+"id": "0HK5fRArwVSKwNWMmLzh14",
+"url": "https://open.spotify.com/artist/0HK5fRArwVSKwNWMmLzh14"
+}
+}
+},
+"lat": 48.8834498,
+"lon": 2.33446309999999,
+"is_music": true,
+"stale_since": null,
+"id": "78183991a5c7",
+"first_seen": "2026-12-16"
+},
+{
 "title": "JAYLER",
 "date": "2027-04-25",
 "venue": "La Maroquinerie",
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2410/jayler/?of=31",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2410/jayler/?of=32",
 "ticket_url": "https://www.gdp.fr/fr/artistes/jayler",
 "price": null,
 "free": false,
@@ -81563,7 +82840,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2454/peter-von-poehl/?of=32",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2454/peter-von-poehl/?of=33",
 "ticket_url": "https://lule.trium.fr/fr/s/petervonpoehlmaro/event/71736",
 "price": null,
 "free": false,
@@ -81759,8 +83036,8 @@
 "players": {
 "UNDEROATH": {
 "bandcamp": {
-"url": "https://underoath.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=614652129/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=614652129/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://underoath.bandcamp.com"
 },
 "spotify": {
 "id": "3GzWhE2xadJiW8MqRKIVSK",
@@ -82026,7 +83303,7 @@
 ],
 "description": null,
 "summary": "Le trio strasbourgeois Emile Londonien — Nils Boyny (claviers), Théodore Eristoff (basse) et Matthieu Drago (batterie) — issu du collectif Omezis, propose un jazz nourri de la scène britannique et de culture clubbing. Après les albums Legacy et Inwards, le groupe élargit son univers vers le R&B et la house moderne.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/c-ambre-savagnac-1-338x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/c-ambre-savagnac-1-338x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "EMILE LONDONIEN",
@@ -82271,7 +83548,7 @@
 ],
 "description": null,
 "summary": "Mélissa Laveaux présente en live son album « At my softest, I am most dangerous », une pop indé aux guitares électriques en fingerpicking psychédélique, avec un travail marqué sur la voix et les chœurs.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/melissa-laveaux-cigale-650x650-v2-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/melissa-laveaux-cigale-650x650-v2-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MÉLISSA LAVEAUX",
@@ -82302,7 +83579,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2331/ozzy-complet/?of=33",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2331/ozzy-complet/?of=34",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -82533,7 +83810,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2302/paerish/?of=34",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2302/paerish/?of=35",
 "ticket_url": "https://billetterie.seetickets.fr/paerish-paris-30-04-26-la-maroquinerie-30-avril-2027-css5-preventevvd-pg101-ri11794495.html",
 "price": null,
 "free": false,
@@ -82869,7 +84146,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2407/this-is-the-kit/?of=35",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2407/this-is-the-kit/?of=36",
 "ticket_url": "https://link.dice.fm/Ub86cbe8daa8",
 "price": null,
 "free": false,
@@ -82932,7 +84209,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-px-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-px-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PHILIPPINE LAVREY",
@@ -83069,7 +84346,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2434/kaeles/?of=36",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2434/kaeles/?of=37",
 "ticket_url": "https://linktr.ee/kaeles",
 "price": null,
 "free": false,
@@ -83229,7 +84506,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2453/supersobre/?of=37",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2453/supersobre/?of=38",
 "ticket_url": "https://billetterie.seetickets.fr/supersobre-la-maroquinerie-paris-06-mai-2027-css5-baseproductions-pg101-ri12106389.html",
 "price": null,
 "free": false,
@@ -83469,7 +84746,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2458/rare-americans/?of=38",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2458/rare-americans/?of=39",
 "ticket_url": "https://shotgun.live/fr/events/rare-americans",
 "price": null,
 "free": false,
@@ -83701,7 +84978,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2432/the-rumpled/?of=39",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2432/the-rumpled/?of=40",
 "ticket_url": "https://shotgun.live/fr/events/the-rumpled-paris",
 "price": null,
 "free": false,
@@ -83852,7 +85129,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2337/odezenne-complet/?of=40",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2337/odezenne-complet/?of=41",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -83917,7 +85194,7 @@
 ],
 "description": null,
 "summary": "Le chanteur Séverin défend sur scène son nouvel album « Tout est vrai », enregistré sur l'île de Wight, entouré de ses musiciens complices et d'invités surprises.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/07/visuel-neutre-severin-650x650px-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/07/visuel-neutre-severin-650x650px-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "SEVERIN",
@@ -84021,7 +85298,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2338/odezenne/?of=41",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2338/odezenne/?of=42",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -84083,7 +85360,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Révélée par la Star Academy, Anouk, 21 ans, lance sa première tournée après son premier titre Ta peau. Elle défend une pop intime et contrastée, dans la lignée d'Olivia Rodrigo ou Gracie Abrams.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/anouk-©ghalia-kriaa-1080x1350-1-e1793724305808-600x449.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/anouk-©ghalia-kriaa-1080x1350-1-e1793724305808-600x449.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ANOUK",
@@ -84227,7 +85504,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2339/odezenne/?of=42",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2339/odezenne/?of=43",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -84499,7 +85776,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2340/odezenne-complet/?of=43",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2340/odezenne-complet/?of=44",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -84670,7 +85947,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2341/odezenne-complet/?of=44",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2341/odezenne-complet/?of=45",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -84921,8 +86198,8 @@
 },
 "The White Buffalo": {
 "bandcamp": {
-"url": "https://thewhitebuffalo.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=149978467/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=149978467/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://thewhitebuffalo.bandcamp.com"
 },
 "spotify": {
 "id": "3ohcHMuUq1717s8AH17hfT",
@@ -84944,7 +86221,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2342/odezenne/?of=45",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2342/odezenne/?of=46",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -85107,8 +86384,8 @@
 "players": {
 "SIIGA": {
 "bandcamp": {
-"url": "https://siiga.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1594875514/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1594875514/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://siiga.bandcamp.com"
 },
 "spotify": {
 "id": "0clzNEJT9mlytQHxiXV1AH",
@@ -85174,7 +86451,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2343/odezenne/?of=46",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2343/odezenne/?of=47",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -85297,8 +86574,8 @@
 },
 "Johnny Delaware": {
 "bandcamp": {
-"url": "https://johnnydelaware.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2273053578/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2273053578/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://johnnydelaware.bandcamp.com"
 },
 "spotify": {
 "id": "2oLEomSWOUxlSiYXoQQlJW",
@@ -85442,7 +86719,7 @@
 ],
 "description": null,
 "summary": "Manon Lisa, révélée sur les réseaux pour ses textes engagés et son flow percutant après les titres « Le Petit Pêcheur » et « Jeune Demoiselle », se produit avec ses trois musiciennes. Un concert de chanson/pop française annoncé comme émouvant, puissant et intense.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/051126©elodiedaguin_manonlisa__534_cmjn_fogra39-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/051126©elodiedaguin_manonlisa__534_cmjn_fogra39-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MANON LISA",
@@ -85474,7 +86751,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2344/odezenne/?of=47",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2344/odezenne/?of=48",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -85675,7 +86952,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2345/odezenne/?of=48",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2345/odezenne/?of=49",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -85739,7 +87016,7 @@
 ],
 "description": null,
 "summary": "Le rappeur Hippocampe Fou vient présenter un tout nouveau projet, après sa trilogie consacrée au cycle de l'eau, son spectacle musical immersif et son album de famille.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/page-artiste-cigale-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/page-artiste-cigale-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "HIPPOCAMPE FOU",
@@ -86033,7 +87310,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2346/odezenne/?of=49",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2346/odezenne/?of=0",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -86251,8 +87528,8 @@
 "players": {
 "Napoléon Dynamite": {
 "bandcamp": {
-"url": "https://napoleondynamitesoundtrack.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=4095939101/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=4095939101/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://napoleondynamitesoundtrack.bandcamp.com"
 },
 "spotify": {
 "id": "5rw78Ji6q5wp2BK8xFQJ1D",
@@ -86445,7 +87722,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2347/odezenne-complet/?of=0",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2347/odezenne-complet/?of=1",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -86733,7 +88010,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2348/odezenne/?of=1",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2348/odezenne/?of=2",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -86799,7 +88076,7 @@
 ],
 "description": null,
 "summary": "Brakence revient à Paris avec son mélange d'hyperpop, d'émo et d'électronique et ses textes très personnels, après les albums punk2, hypochondriac et son nouvel opus MarroW.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-brakence-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-brakence-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "BRAKENCE",
@@ -86971,7 +88248,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2349/odezenne/?of=2",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2349/odezenne/?of=3",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -87216,7 +88493,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2350/odezenne/?of=3",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2350/odezenne/?of=4",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -87280,7 +88557,7 @@
 ],
 "description": null,
 "summary": "Stanislas, jeune auteur-compositeur-interprète de Colombes révélé avec l'EP « Topless », défend son rap indie teinté de pop alternative.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/07/1080-x-1440-450x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/07/1080-x-1440-450x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "STANISLAS",
@@ -87427,7 +88704,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2351/odezenne/?of=4",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2351/odezenne/?of=5",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -87703,7 +88980,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2352/odezenne-complet/?of=5",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2352/odezenne-complet/?of=6",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -88089,7 +89366,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2353/odezenne-complet/?of=6",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2353/odezenne-complet/?of=7",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -88219,7 +89496,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2354/odezenne/?of=7",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2354/odezenne/?of=8",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -88307,8 +89584,8 @@
 },
 "Oakwood": {
 "bandcamp": {
-"url": "https://oakwood.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1513588493/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=1513588493/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://oakwood.bandcamp.com"
 },
 "spotify": {
 "id": "26QUnNKXoLwA4M7EPXMVCf",
@@ -88317,8 +89594,8 @@
 },
 "Kerosene Heights": {
 "bandcamp": {
-"url": "https://keroseneheights.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=425414154/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=425414154/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://keroseneheights.bandcamp.com"
 },
 "spotify": {
 "id": "0D4NkuZAkjfdm5clMtYYrz",
@@ -88380,8 +89657,8 @@
 },
 "The Grogans": {
 "bandcamp": {
-"url": "https://thegrogans1.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=4102918456/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=4102918456/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://thegrogans1.bandcamp.com"
 },
 "spotify": {
 "id": "3LiQA7CeDBEpoWI0TNBJgv",
@@ -88545,7 +89822,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2355/odezenne/?of=8",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2355/odezenne/?of=9",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -88758,7 +90035,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2356/odezenne/?of=9",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2356/odezenne/?of=10",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -88919,7 +90196,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2357/odezenne/?of=10",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2357/odezenne/?of=11",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -89062,7 +90339,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2358/odezenne-complet/?of=11",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2358/odezenne-complet/?of=12",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -89305,7 +90582,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2359/odezenne-complet/?of=12",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2359/odezenne-complet/?of=13",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -89585,7 +90862,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2360/odezenne/?of=13",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2360/odezenne/?of=14",
 "ticket_url": "https://www.seetickets.com/fr/tg/tour/odezenne/429",
 "price": null,
 "free": false,
@@ -89765,7 +91042,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2285/john-vincent-iii/?of=14",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2285/john-vincent-iii/?of=15",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -89924,7 +91201,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2399/michel-hubert/?of=15",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2399/michel-hubert/?of=16",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -90074,7 +91351,7 @@
 "venue_slug": "la-maroquinerie",
 "source": "maroquinerie",
 "time": "19:30",
-"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2400/chapelier-fou/?of=16",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2400/chapelier-fou/?of=17",
 "ticket_url": "https://www.fnacspectacles.com/event/chapelier-fou-la-maroquinerie-paris-20-22360553/?srsltid=AYCX9vJ32Bl4oVilCBaLp90nut1hF0LLo5zihJbJCe5XjpznEDrydcKN",
 "price": null,
 "free": false,
@@ -90721,7 +91998,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-13-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-13-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PIT BACCARDI",
@@ -90835,7 +92112,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/nataly-aukar-bio-photo-600x400.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/nataly-aukar-bio-photo-600x400.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NATALY AUKAR",
@@ -90919,8 +92196,8 @@
 "players": {
 "Netherwilds": {
 "bandcamp": {
-"url": "https://netherwilds.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=3671359142/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3671359142/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://netherwilds.bandcamp.com"
 },
 "spotify": {
 "id": "2e6T7U7RcG9IXadiJxNH4j",
@@ -91034,7 +92311,7 @@
 ],
 "description": null,
 "summary": "Les Californiens de The Interrupters, figures du ska punk produites par Tim Armstrong, reviennent à Paris avec The Suicide Machines en première partie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-2-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-2-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THE INTERRUPTERS",
@@ -91311,7 +92588,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/dz_cigale_1800x1800-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/dz_cigale_1800x1800-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DWEEZIL ZAPPA",
@@ -92394,6 +93671,48 @@
 "stale_since": null,
 "id": "52e7b4e3336f",
 "first_seen": "2026-11-25"
+},
+{
+"title": "MILO J",
+"date": "2027-06-25",
+"venue": "Le Bataclan",
+"venue_slug": "bataclan",
+"source": "bataclan",
+"time": null,
+"url": "https://www.bataclan.fr/programmation",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "CONCERT & FESTIVAL",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://bataclan-medias.s3.eu-west-3.amazonaws.com/list_1080x1080_7_4cd6c567c4.jpg",
+"address": "50 boulevard Voltaire, 75011 Paris",
+"area": "Oberkampf",
+"headliner": "MILO J",
+"support": [],
+"players": {
+"MILO J": {
+"bandcamp": {
+"url": "https://spdocidsjjs.bandcamp.com"
+},
+"spotify": {
+"id": "19HM5j0ULGSmEoRcrSe5x3",
+"url": "https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3"
+}
+}
+},
+"lat": 48.8631,
+"lon": 2.3708,
+"is_music": true,
+"stale_since": null,
+"id": "c2290c1ca017",
+"first_seen": "2026-12-16"
 },
 {
 "title": "Tec-tec",
@@ -94229,7 +95548,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/fr_paris_650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/fr_paris_650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FRANCIS ROSSI",
@@ -94319,7 +95638,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/bleu_nuage_normandie_2_photo_seule_1080x1080-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/bleu_nuage_normandie_2_photo_seule_1080x1080-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "BLEU NUAGE",
@@ -94363,7 +95682,7 @@
 ],
 "description": null,
 "summary": "Figure du rock métal français, No One Is Innocent, fort de dix albums et d'une solide réputation scénique, poursuit son combat rock sans concession. Le groupe revient avec le single Folamour, qui vise le duo Trump/Poutine.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/nooneisinnocent-bikini-creditphotoericcanto_10-600x400.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/nooneisinnocent-bikini-creditphotoericcanto_10-600x400.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NO ONE IS INNOCENT",
@@ -94502,7 +95821,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/makoto_cigale_650x650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/makoto_cigale_650x650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MAKOTO SAN",
@@ -94720,8 +96039,8 @@
 "players": {
 "SKÁLD": {
 "bandcamp": {
-"url": "https://skald-official.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=615017186/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=615017186/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://skald-official.bandcamp.com"
 },
 "spotify": {
 "id": "3uliAYf4KyTkBpVf3BiWVv",
@@ -94847,7 +96166,7 @@
 ],
 "description": null,
 "summary": "Le duo Felhur x Andro présente un nouveau show après une tournée indépendante : un rap doux et acide nourri de chanson, de rock et de techno, où Felhur écrit les textes et Andro signe les compositions. Après l'album-roman Liaisons & Ruptures et l'EP Pousser sur des cendres, porté par le titre viral Bébou.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/affiche-felhuretandro-7794-scaled-e1789656496947-535x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/affiche-felhuretandro-7794-scaled-e1789656496947-535x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FELHUR",
@@ -94900,7 +96219,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/2-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/2-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FANTASTIC NEGRITO",
@@ -94947,7 +96266,7 @@
 ],
 "description": null,
 "summary": "La rappeuse Mona Guba, après le Solo Théâtre, la Boule Noire et la Maroquinerie, monte sur la scène de La Cigale avec des textes piquants et sincères, mêlant les genres, les messages engagés et l'humour.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MONA GUBA",
@@ -94996,7 +96315,7 @@
 ],
 "description": null,
 "summary": "La Chica présente son nouvel album dans un live entièrement repensé : fini le piano-voix, elle joue en trio pour un set électronique et physique mêlant synthés, beats et voix.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-4-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-4-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LA CHICA",
@@ -95095,7 +96414,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/satine-©️shoot-me-alberto-format-650x650-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/satine-©️shoot-me-alberto-format-650x650-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "SATINE",
@@ -95227,7 +96546,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RANDJESS",
@@ -95384,8 +96703,8 @@
 },
 "Newton Faulkner": {
 "bandcamp": {
-"url": "https://newtonfaulkner.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=3893344536/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3893344536/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://newtonfaulkner.bandcamp.com"
 },
 "spotify": {
 "id": "0pf1lcBxh6HiiHQAIzhTI5",
@@ -95423,7 +96742,7 @@
 ],
 "description": null,
 "summary": "Le groupe punk Public Image Ltd (PiL), mené par John Lydon, passe par La Cigale dans le cadre de son « Actual Intelligence Tour », qui accompagne la sortie de son nouvel album studio Actual Intelligence enregistré à Porto et à Londres.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/pil_2027_visuelweb_salle_650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/pil_2027_visuelweb_salle_650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PUBLIC IMAGE LTD",
@@ -95685,7 +97004,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/jessecook-lacigale-v1-photo-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/jessecook-lacigale-v1-photo-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JESSE COOK",
@@ -95708,6 +97027,50 @@
 "stale_since": null,
 "id": "8b18a744a245",
 "first_seen": "2026-12-09"
+},
+{
+"title": "ESTL",
+"date": "2027-12-06",
+"venue": "La Cigale",
+"venue_slug": "la-cigale",
+"source": "cigale",
+"time": "19:30",
+"url": "https://lacigale.fr/evenements/estl/",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Variété / Chanson / Pop française",
+"genres": [
+"chanson",
+"pop"
+],
+"genre_source": "site",
+"subgenres": [
+"pop française"
+],
+"description": null,
+"summary": null,
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/4_preview-e1797353422315-537x600.jpg.webp",
+"address": "120 boulevard de Rochechouart, 75018 Paris",
+"area": "Pigalle",
+"headliner": "ESTL",
+"support": [],
+"players": {
+"ESTL": {
+"spotify": {
+"id": "06iezeOUHGb86SaoYTyexg",
+"url": "https://open.spotify.com/artist/06iezeOUHGb86SaoYTyexg"
+}
+}
+},
+"lat": 48.8823,
+"lon": 2.34,
+"is_music": true,
+"stale_since": null,
+"id": "239da55bcc56",
+"first_seen": "2026-12-16"
 },
 {
 "title": "Noël en chansons à Montmartre Enchanté",
@@ -95861,7 +97224,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-15-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-15-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LENAÏG",
@@ -96163,7 +97526,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/650x650ensemble-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/650x650ensemble-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "COLLECTIF ENSEMBLE !!!",
