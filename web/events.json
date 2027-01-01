@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-31T12:42:12",
-"today": "2026-12-31",
+"generated_at": "2027-01-01T13:07:46",
+"today": "2027-01-01",
 "new_window_days": 7,
 "tags": [
 "rock",
@@ -89,6 +89,7 @@
 "Eglise Saint-Marcel",
 "Eglise Saint-Vincent de Paul",
 "Eglise de la Madeleine",
+"Eglise de la Trinité",
 "Eglise protestante Passy Annonciation",
 "Eglise réformée Port Royal",
 "Espace 1789",
@@ -131,7 +132,6 @@
 "La Place Paris",
 "La Pointe Lafayette",
 "La Péniche Anako",
-"La Recylerie",
 "La Scène du Canal",
 "La Seine Musicale",
 "La Station - Gare des Mines",
@@ -236,7 +236,6 @@
 "Église Saint-Étienne-du-Mont",
 "Église Sainte-Anne de la Butte-aux-Cailles",
 "Église Sainte-Elizabeth",
-"Église de la Sainte-Trinité",
 "Élysée Montmartre",
 "église Notre Dame de la Salette",
 "église St André de l'Europe",
@@ -1477,7 +1476,7 @@
 {
 "venue": "Paris open data (Que faire à Paris ?)",
 "ok": true,
-"count": 1427
+"count": 1414
 },
 {
 "venue": "Le Bataclan",
@@ -1487,7 +1486,7 @@
 {
 "venue": "La Cigale",
 "ok": true,
-"count": 93
+"count": 92
 },
 {
 "venue": "La Boule Noire",
@@ -1497,7 +1496,7 @@
 {
 "venue": "Le Trianon",
 "ok": true,
-"count": 34
+"count": 35
 },
 {
 "venue": "Élysée Montmartre",
@@ -1507,12 +1506,12 @@
 {
 "venue": "La Maroquinerie",
 "ok": true,
-"count": 120
+"count": 128
 },
 {
 "venue": "Petit Bain",
 "ok": true,
-"count": 43
+"count": 42
 },
 {
 "venue": "Point Éphémère",
@@ -1542,12 +1541,12 @@
 {
 "venue": "Bal Chavaux",
 "ok": true,
-"count": 46
+"count": 45
 },
 {
 "venue": "Supersonic",
 "ok": false,
-"error": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-31&page=1"
+"error": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-01&page=1"
 },
 {
 "venue": "Dernier Bar avant la Fin du Monde",
@@ -1562,57 +1561,57 @@
 {
 "venue": "Sunset / Sunside",
 "ok": true,
-"count": 151
+"count": 148
 },
 {
 "venue": "Accor Arena",
 "ok": false,
-"error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpXtDChWnnqc2VAAco5, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMH4s8hu83FgZ9uGKi, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "L'Olympia",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpXucYHicNtft4x5Vt9, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMHrzSwVoQzE73Q8fJ, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Zénith Paris",
 "ok": false,
-"error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpXvgXmEjAFg1RQCSFZ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMJXvVaYMwFntf83Ty, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Seine Musicale",
 "ok": false,
-"error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpXwjXyyoBHYU3dn2wa, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMKA8K6cPyAfZquQBQ, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Plenitude Arena",
 "ok": false,
-"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpXxtjXJwtyGH8ghchH, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMLHqTdESFxU1dnBhT, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Alhambra",
 "ok": false,
-"error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpXysX8brkNa4z7RYLX, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMLzW7ZEEY3C2SpWcf, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Cabaret Sauvage",
 "ok": false,
-"error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpY1P4DuLyp6U3GExk3, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMMcxV2SJhrtGdabTN, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Bellevilloise",
 "ok": false,
-"error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpY31HXceUo16tXCgs9, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMNHthKqSoVjrYV4GY, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Marbrerie",
 "ok": false,
-"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpY452oaPyfrL4brSPz, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMNyZs3CBMwGr2JwUu, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Plan",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpY58XhPQsbpRjoPgkn, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMPdW6YVemivUNCzge, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "File7",
@@ -1622,1076 +1621,155 @@
 {
 "venue": "Glazart",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpY9kqapLMq8VM8EqQ1, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMSarVGZYUgVgtfgh8, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Machine du Moulin Rouge",
 "ok": false,
-"error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYAp6TwVPyJYuDAA9c, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMTEJLHz3y8P3LPCwi, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Duc des Lombards",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYBod6mYvj5qvC6xdJ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMTs116suveLjvGzhM, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Baiser Salé",
 "ok": false,
-"error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYCpPf4yM8ff7iR1LJ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMUUxGSUf9udvysfzS, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Centquatre",
 "ok": false,
-"error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYDqQtJ8mWmCzct457, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMV8QQWMrVZbS27av6, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Petite Halle",
 "ok": false,
-"error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYEvtrecEDkK3fTuDH, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMVoaXPSCVoX52ZMjv, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Grand Rex",
 "ok": false,
-"error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYG6LZr3hpqxsxGDTQ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMWSXUSHWHeySENRQz, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Mains d'Œuvres",
 "ok": false,
-"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYH6s12hA4Wr1vAdt5, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMXABpZb62SvNSupWY, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Badaboum",
 "ok": false,
-"error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYJ9cc24JsCfF3J4AM, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMXneDanP8owhrDEJe, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Philharmonie de Paris",
 "ok": false,
-"error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYK6fiMf8kfJKTRwj8, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMYRb7md2U5fP1PWZB, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Trabendo",
 "ok": false,
-"error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYLDe5JKDamtaM4pSk, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMZ4nmFKmhRgRwCHWN, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "FGO-Barbara",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYMGPjAKZ9bsJ2GegE, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMZhyjcLGp93MrPJAe, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Station - Gare des Mines",
 "ok": false,
-"error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYNKtdU87YxBFCGr66, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMaLSL7gdLWkh5rAm6, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Cirque Electrique",
 "ok": false,
-"error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYPMtzoRXacpoGqt7g, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMavQbqVEH7Si69DA4, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Dame de Canton",
 "ok": false,
-"error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYQQ9wt3FpMFyNxtrH, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMbZMRN4aHGQ9ZDYGi, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Java",
 "ok": false,
-"error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYRU9TFvjvXyJZw8SH, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMcBosEgLvT6zQrvZg, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "DOC",
 "ok": false,
-"error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYSXeeUmuEXLws235C, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMcomRpg5o4zbsR5g4, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Bal Blomet",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYTVwWPawt6D5P3TqW, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMdSDN3Bjhc9gZszpi, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Studio de l'Ermitage",
 "ok": false,
-"error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYUdtth8YtUwGUbtVm, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMe7eDpAFoGVjH6zdq, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Les Trois Baudets",
 "ok": false,
-"error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYVhPpHUc2NrtYox7f, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMer3kSGWTPsg5ZUMk, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le 360 Paris Music Factory",
 "ok": false,
-"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYWmtH6diAEh4xqkma, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMfWV7ehLCCLHnPsuN, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Triton",
 "ok": false,
-"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYXsNMwkaX2743H4rR, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMgBfgRQXWBnb8c86T, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Dynamo de Banlieues Bleues",
 "ok": false,
-"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYYx71k6rvkpnzhhMz, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMgrbPCgPdrVwA3BxA, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Canal 93",
 "ok": false,
-"error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYZw94dtkhX5658ZZt, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMhVJQaV1taesctukp, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Espace 1789",
 "ok": false,
-"error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYayeGfE7KcD468LFR, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMi8Vc7g79pkLXMNvc, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Gaîté Lyrique",
 "ok": false,
-"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYbyBDefJAjKpiBeKW, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMimwPBVRGStuVnqZ4, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "PopUp!",
 "ok": false,
-"error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYczSiixj4ZGZwzsze, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMjScr4etmi2GvqR4u, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Truskel",
 "ok": false,
-"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYe5g9dG4DVbS7P9zR, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMk74LiJkVEuvGtkYC, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Nouveau Casino",
 "ok": false,
-"error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYf6CCnjyJsiBPNjwY, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMkimVPjbwfKBqoTHX, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Générale",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZpYg9wUVet99opsVPhL, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMmLin2dR1p5kUs7vV, path: /v1/messages, type: invalid_request_error)"
 }
 ],
 "events": [
-{
-"title": "La Nuit Fauve : Réveillon 2027 au Cirque Electrique !",
-"date": "2026-12-31",
-"venue": "Cirque Electrique",
-"venue_slug": "cirque-electrique",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/la-nuit-fauve-reveillon-2027-au-cirque-electrique-128440",
-"ticket_url": "https://cirqueelectrique.placeminute.com/event/nouvel-an/la-nuit-fauve-reveillon-2027-au-cirque-electrique,49798.html?_locale=fr",
-"price": "Tarif unique : 35 € Réservation obligatoire via la billetter",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Nuit, Spectacle musical",
-"genres": [
-"electro",
-"punk",
-"rock"
-],
-"genre_source": "llm",
-"subgenres": [],
-"description": "La Nuit Fauve, ce sera un spectacle de cirque sous notre grand chapiteau, des lives et DJ sets dans tous nos espaces pour le passage en 2027 !",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-759acf70e8078559ea2425206884a83b.png",
-"address": "Place du Maquis du Vercors, 75020, Paris",
-"area": "Porte des Lilas",
-"headliner": "La Nuit Fauve",
-"support": [
-"Réveillon 2027"
-],
-"players": {
-"Réveillon 2027": {
-"youtube": {
-"publishedAt": "2026-09-03",
-"title": "Réveillon 2027 em Família em São Paulo | Palácio Tangará",
-"videoId": "4YIXmExVHxI"
-}
-}
-},
-"lat": 48.8777194,
-"lon": 2.408857,
-"is_music": true,
-"stale_since": null,
-"id": "db2fdaafae7e",
-"first_seen": "2026-11-27"
-},
-{
-"title": "Concert intimiste Paris 17",
-"date": "2026-12-31",
-"venue": "Feuille Blanche, Café Noir",
-"venue_slug": "feuille-blanche-cafe-noir",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/concert-intimiste-paris-17-116184",
-"ticket_url": "https://feuilleblanchecafenoir.com/concert-paris-17/",
-"price": "1 consommation minimum par personne Participation libre au c",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Loisirs",
-"genres": [
-"chanson"
-],
-"genre_source": "llm",
-"subgenres": [],
-"description": "Vous cherchez un concert aux Batignolles, une sortie culturelle à Paris 17 ou simplement un lieu chaleureux pour écouter de la musique live ? Feuille Blanche Café Noir propose toute l’année une programmation culturelle intimiste au cœur du quartier des Batignolles.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/07/11/huge-ea071b8b8cb1d6502a5b7d7c525a94f0.jpeg",
-"address": "102, rue Truffaut, 75017, Paris",
-"area": "17e",
-"headliner": "Concert intimiste Paris 17",
-"support": [],
-"players": {},
-"lat": 48.8882400136852,
-"lon": 2.31771298792106,
-"is_music": true,
-"stale_since": null,
-"id": "f2a496e8013f",
-"first_seen": "baseline"
-},
-{
-"title": "Jam session funk/néo soul à Paris",
-"date": "2026-12-31",
-"venue": "Restaurant Marilou",
-"venue_slug": "restaurant-marilou",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/jam-session-funk-neo-soul-a-paris-106759",
-"ticket_url": "https://marilou-lerestau.fr/event-list",
-"price": "gratuit",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Danse, Nuit",
-"genres": [
-"funk",
-"soul-rnb"
-],
-"genre_source": "llm",
-"subgenres": [
-"neo-soul"
-],
-"description": "Le restaurant Marilou organise une jam session funk et néo-soul tous les jeudis. Venez découvrir de jeunes artistes qui viennent s’amuser sur des reprises ou faire de l’improvisation.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/03/30/huge-c953d91699d26341d793c16d221ac9db.jpg",
-"address": "46 rue de la victoire, 75009, Paris",
-"area": "9e",
-"headliner": "Jam session funk/néo soul à Paris",
-"support": [],
-"players": {},
-"lat": 48.8752320124187,
-"lon": 2.33604898785057,
-"is_music": true,
-"stale_since": null,
-"id": "fcfc7ebc2187",
-"first_seen": "baseline"
-},
-{
-"title": "Hommage à Ray Charles avec Ronald Baker Soul Jazz Quintet",
-"date": "2026-12-31",
-"venue": "Sunset / Sunside",
-"venue_slug": "sunset-sunside",
-"source": "tribe",
-"time": "19:00",
-"url": "https://www.sunset-sunside.com/concert/hommage-a-ray-charles-avec-ronald-baker-soul-jazz-quintet/",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Albums du mois, Coming Soon, Marathon du jazz",
-"genres": [
-"jazz"
-],
-"genre_source": "site",
-"subgenres": [
-"marathon du jazz"
-],
-"description": "",
-"summary": "Le Ronald Baker Soul Jazz Quintet rend hommage à Ray Charles, avec Ronald Baker à la trompette, Jeff Hoffman à la guitare, Patrick Cabon au piano, Nicola Sabato à la contrebasse et Jean-Philippe O'Neill à la batterie, dans le cadre du Marathon du jazz.",
-"image": "https://www.sunset-sunside.com/app/uploads/2026/10/ronald-baker-quartet-lg.webp",
-"address": "60 rue des Lombards, 75001 Paris",
-"area": "Châtelet",
-"headliner": "Hommage à Ray Charles",
-"support": [
-"Ronald Baker Soul Jazz Quintet"
-],
-"players": {
-"Hommage à Ray Charles": {
-"youtube": {
-"publishedAt": "2018-10-21",
-"title": "Ray Concert hommage à Ray Charles avec Elton John",
-"videoId": "hx7o3xacJYI"
-}
-}
-},
-"lat": 48.8595,
-"lon": 2.3474,
-"is_music": true,
-"stale_since": null,
-"id": "66ac1ac7b398",
-"first_seen": "2026-10-23"
-},
-{
-"title": "Saint-Paul par Victor Hugo",
-"date": "2026-12-31",
-"venue": "Église Saint-Paul-Saint-Louis",
-"venue_slug": "eglise-saint-paul-saint-louis",
-"source": "opendata",
-"time": "19:30",
-"url": "https://www.paris.fr/evenements/saint-paul-par-victor-hugo-127758",
-"ticket_url": "https://luminiscence.com/paris/",
-"price": "Billet simple : 29€ Tarifs réduits : 23€ Étudiants et - de 2",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Spectacle musical",
-"genres": [
-"classical"
-],
-"genre_source": "llm",
-"subgenres": [
-"lecture musicale",
-"sacred music"
-],
-"description": "Pour Noël, Victor Hugo renaît sous les arches illuminées de l'église Saint-Paul-Saint-Louis.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/18/huge-19126da3837fef4e188801d46071d80c.jpg",
-"address": "99, rue Saint-Antoine, 75004, Paris",
-"area": "4e",
-"headliner": "Saint-Paul par Victor Hugo",
-"support": [],
-"players": {},
-"lat": 48.854759,
-"lon": 2.361743,
-"is_music": true,
-"stale_since": null,
-"id": "94250c78e735",
-"first_seen": "2026-11-24"
-},
-{
-"title": "Boléro de Ravel / 9ème Symphonie de Beethoven",
-"date": "2026-12-31",
-"venue": "Eglise de la Madeleine",
-"venue_slug": "eglise-de-la-madeleine",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/bolero-de-ravel-9eme-symphonie-de-beethoven-36815",
-"ticket_url": "https://www.orchestrehelios.com/concerts",
-"price": "Prestige : 60 euros Catégorie 1 : 50 euros, Catégorie 2 : 40",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"classical"
-],
-"genre_source": "llm",
-"subgenres": [
-"symphony",
-"orchestral"
-],
-"description": "Retrouvez la magie de la musique classique à travers ce concert réunissant les œuvres les plus célèbres du répertoire.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2024/11/22/huge-1cafd826c281a1e4ccc120abdaea9036.jpg",
-"address": "Place de la Madeleine, 75008, Paris",
-"area": "8e",
-"headliner": "Boléro de Ravel",
-"support": [
-"9ème Symphonie de Beethoven"
-],
-"players": {},
-"lat": 48.8701055,
-"lon": 2.3236819,
-"is_music": true,
-"stale_since": null,
-"id": "1b9b10bf7f82",
-"first_seen": "baseline"
-},
-{
-"title": "NEW YEAR, TIMELESS GROOVE! Early Party",
-"date": "2026-12-31",
-"venue": "JASS CLUB PARIS",
-"venue_slug": "jass-club-paris",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/new-year-timeless-groove-early-party-129540",
-"ticket_url": "https://billetterie.jassclub.paris/agenda/786-NEW-YEAR-TIMELESS-GROOVE-Early-Party",
-"price": "Tarif réduit : 25 EUR Tarif standard : 29 EUR Tarif limité !",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"soul-rnb",
-"funk"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Pour le dernier rendez-vous de l’année, place au groove sous toutes ses formes : funk, disco, soul & house !",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/15/huge-e962cd0cb4424283b746ab4caadf529d.jpeg",
-"address": "141 Rue de Tolbiac, 75013, Paris",
-"area": "13e",
-"headliner": "NEW YEAR",
-"support": [
-"TIMELESS GROOVE! Early Party"
-],
-"players": {
-"NEW YEAR": {
-"bandcamp": {
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2116253429/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
-"url": "https://new-year.bandcamp.com"
-},
-"spotify": {
-"id": "5zRzXd4KhY82JxhLnypDWI",
-"url": "https://open.spotify.com/artist/5zRzXd4KhY82JxhLnypDWI"
-},
-"youtube": {
-"publishedAt": "2009-05-17",
-"title": "04 - U2 New Years Day (Slane Castle 2001 Live) HD",
-"videoId": "95vkJfeJBw4"
-}
-}
-},
-"lat": 48.8259553,
-"lon": 2.3592185,
-"is_music": true,
-"stale_since": null,
-"id": "380db514424a",
-"first_seen": "2026-12-16"
-},
-{
-"title": "New Year with Ellen Birath, Grandes voix du jazz au 38Riv Jazz",
-"date": "2026-12-31",
-"venue": "38Riv Jazz Club",
-"venue_slug": "38riv-jazz-club",
-"source": "opendata",
-"time": "20:30",
-"url": "https://www.paris.fr/evenements/new-year-with-melina-tobiana-grandes-voix-du-jazz-au-38riv-126707",
-"ticket_url": "https://38riv.com/concerts/new-year-melina-tobiana",
-"price": "Tarif en ligne : 45€ à 48€ Tarif sur place : 48€ à 51€",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"jazz"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Jazz - Mélina Tobiana, voix envoûtante et talentueuse, vous entraîne dans un voyage musical entre classiques intemporels et sonorités modernes pour célébrer la nouvelle année en beauté.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-e37f9146d8a1f8c06e8c60041a4c6395.jpg",
-"address": "38, rue de Rivoli, 75004, Paris",
-"area": "4e",
-"headliner": "New Year with Ellen Birath",
-"support": [
-"Grandes voix du jazz"
-],
-"players": {},
-"lat": 48.856427003097,
-"lon": 2.3564829781449,
-"is_music": true,
-"stale_since": null,
-"id": "667a3e717429",
-"first_seen": "2026-11-11"
-},
-{
-"title": "NADÈGE 100 GÊNE",
-"date": "2026-12-31",
-"venue": "La Cigale",
-"venue_slug": "la-cigale",
-"source": "cigale",
-"time": "20:30",
-"url": "https://lacigale.fr/evenements/nadege-100-gene/",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Humour, sketchs, One man show",
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": null,
-"summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/nadege_650x650-600x600.jpg",
-"address": "120 boulevard de Rochechouart, 75018 Paris",
-"area": "Pigalle",
-"headliner": "NADÈGE 100 GÊNE",
-"support": [],
-"players": {},
-"lat": 48.8823,
-"lon": 2.34,
-"is_music": false,
-"stale_since": null,
-"id": "fbf71edc9adc",
-"first_seen": "baseline"
-},
-{
-"title": "DROP SIX",
-"date": "2026-12-31",
-"venue": "Le Melville",
-"venue_slug": "le-melville",
-"source": "opendata",
-"time": "20:30",
-"url": "https://www.paris.fr/evenements/drop-six-126681",
-"ticket_url": null,
-"price": "10 euros.",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"jazz"
-],
-"genre_source": "llm",
-"subgenres": [
-"swing"
-],
-"description": "L'énergie du swing au cœur du Melville.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/10/28/huge-eb5edd5da31f86c0d7d8fa07c6616462.png",
-"address": "28 Rue Jean Mermoz, 75008, Paris",
-"area": "8e",
-"headliner": "DROP SIX",
-"support": [],
-"players": {
-"DROP SIX": {
-"spotify": {
-"id": "5qTvVOjJbjGcOL79i1JdTY",
-"url": "https://open.spotify.com/artist/5qTvVOjJbjGcOL79i1JdTY"
-},
-"youtube": {
-"publishedAt": "2026-11-12",
-"title": "Drop Six // Live Aix-en-Provence",
-"videoId": "5Nvd3vxqTSw"
-}
-}
-},
-"lat": 48.8713718,
-"lon": 2.3121803,
-"is_music": true,
-"stale_since": null,
-"id": "0394a71d2f7b",
-"first_seen": "2026-10-29"
-},
-{
-"title": "Django Celebration fête Django Reinhardt & Stéphane Grappelli",
-"date": "2026-12-31",
-"venue": "Sunset / Sunside",
-"venue_slug": "sunset-sunside",
-"source": "tribe",
-"time": "20:30",
-"url": "https://www.sunset-sunside.com/concert/django-celebration-fete-django-reinhardt-stephane-grappelli/",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Albums du mois, Coming Soon",
-"genres": [
-"jazz"
-],
-"genre_source": "llm",
-"subgenres": [
-"jazz manouche",
-"swing"
-],
-"description": "",
-"summary": "Django Celebration rend hommage à Django Reinhardt et Stéphane Grappelli, avec Sébastien Giniaux et Mathieu Chatelain aux guitares, Raphael Tristan Jouaville au violon et William Brunard à la contrebasse.",
-"image": "https://www.sunset-sunside.com/app/uploads/2026/10/Format-carre-19.webp",
-"address": "60 rue des Lombards, 75001 Paris",
-"area": "Châtelet",
-"headliner": "Django Celebration fête Django Reinhardt & Stéphane Grappelli",
-"support": [],
-"players": {},
-"lat": 48.8595,
-"lon": 2.3474,
-"is_music": true,
-"stale_since": null,
-"id": "78bbd5c55996",
-"first_seen": "2026-10-23"
-},
-{
-"title": "Réveillon 2027 au New Morning : concert live et soirée DJ's",
-"date": "2026-12-31",
-"venue": "New Morning",
-"venue_slug": "new-morning",
-"source": "opendata",
-"time": "21:00",
-"url": "https://www.paris.fr/evenements/reveillon-2027-au-new-morning-concert-live-et-soiree-dj-s-126794",
-"ticket_url": "https://www.placeminute.com/event/nouvel-an/le-grand-reveillon-du-nouvel-an-concert-soiree-dj-s,47268.html",
-"price": "De 30 à 60 euros + frais de location. Formule Soirée (1h-5h,",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Nuit, Spectacle musical",
-"genres": [
-"funk",
-"soul-rnb",
-"electro"
-],
-"genre_source": "llm",
-"subgenres": [
-"disco"
-],
-"description": "Grand concert soul-funk de Lady Sheesha Rose & The Sunshine Band, puis DJ’s jusqu’à l’aube : le réveillon le plus groovy de Paris se passe au New Morning.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-3964a989c4e528568b801110cc1ba82e.jpg",
-"address": "9 rue des Petites Écuries, 75010, Paris",
-"area": "Château d'Eau",
-"headliner": "Réveillon 2027",
-"support": [],
-"players": {
-"Réveillon 2027": {
-"youtube": {
-"publishedAt": "2026-09-03",
-"title": "Réveillon 2027 em Família em São Paulo | Palácio Tangará",
-"videoId": "4YIXmExVHxI"
-}
-}
-},
-"lat": 48.8730989856986,
-"lon": 2.35331000869783,
-"is_music": true,
-"stale_since": null,
-"id": "9ae2eb670c81",
-"first_seen": "2026-10-30"
-},
-{
-"title": "Hommage à Al Jarreau avec Ronald Baker Soul Jazz Quintet",
-"date": "2026-12-31",
-"venue": "Sunset / Sunside",
-"venue_slug": "sunset-sunside",
-"source": "tribe",
-"time": "21:30",
-"url": "https://www.sunset-sunside.com/concert/hommage-a-al-jarreau-avec-ronald-baker-soul-jazz-quintet/",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Albums du mois, Coming Soon, Marathon du jazz",
-"genres": [
-"jazz"
-],
-"genre_source": "site",
-"subgenres": [
-"marathon du jazz"
-],
-"description": "",
-"summary": "Dans le cadre du Marathon du jazz, le Ronald Baker Soul Jazz Quintet rend hommage à Al Jarreau, avec Ronald Baker (trompette), Jeff Hoffman (guitare), Patrick Cabon (piano), Nicola Sabato (contrebasse) et Jean-Philippe O'Neill (batterie).",
-"image": "https://www.sunset-sunside.com/app/uploads/2026/10/ronald-baker-quartet-lg.webp",
-"address": "60 rue des Lombards, 75001 Paris",
-"area": "Châtelet",
-"headliner": "Hommage à Al Jarreau",
-"support": [
-"Ronald Baker Soul Jazz Quintet"
-],
-"players": {
-"Hommage à Al Jarreau": {
-"youtube": {
-"publishedAt": "2017-02-22",
-"title": "Alcaline, Le Sujet du 21/02- Hommage à Al Jarreau",
-"videoId": "rqg-ehm-G_w"
-}
-}
-},
-"lat": 48.8595,
-"lon": 2.3474,
-"is_music": true,
-"stale_since": null,
-"id": "5dbca0bbfa4e",
-"first_seen": "2026-10-23"
-},
-{
-"title": "NEW YEAR, TIMELESS GROOVE! Midnight Party",
-"date": "2026-12-31",
-"venue": "JASS CLUB PARIS",
-"venue_slug": "jass-club-paris",
-"source": "opendata",
-"time": "22:00",
-"url": "https://www.paris.fr/evenements/new-year-timeless-groove-midnight-party-129539",
-"ticket_url": "https://billetterie.jassclub.paris/agenda/786-NEW-YEAR-TIMELESS-GROOVE-Early-Party",
-"price": "Tarif standard : 36 EUR Tarif limité ! : 29 EUR Tarif réduit",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"soul-rnb",
-"funk"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Pour le dernier rendez-vous de l’année, place au groove sous toutes ses formes : funk, disco, soul & house !",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/15/huge-9f807ba883f6f08a299657e4b950afa3.jpeg",
-"address": "141 Rue de Tolbiac, 75013, Paris",
-"area": "13e",
-"headliner": "NEW YEAR",
-"support": [
-"TIMELESS GROOVE! Midnight Party"
-],
-"players": {
-"NEW YEAR": {
-"bandcamp": {
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2116253429/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
-"url": "https://new-year.bandcamp.com"
-},
-"spotify": {
-"id": "5zRzXd4KhY82JxhLnypDWI",
-"url": "https://open.spotify.com/artist/5zRzXd4KhY82JxhLnypDWI"
-},
-"youtube": {
-"publishedAt": "2009-05-17",
-"title": "04 - U2 New Years Day (Slane Castle 2001 Live) HD",
-"videoId": "95vkJfeJBw4"
-}
-}
-},
-"lat": 48.8259553,
-"lon": 2.3592185,
-"is_music": true,
-"stale_since": null,
-"id": "fac501ad888b",
-"first_seen": "2026-12-16"
-},
-{
-"title": "Réveillon Do Brasil - Nouvel An 100% Brazil Vibes 2027 !",
-"date": "2026-12-31",
-"venue": "La Recylerie",
-"venue_slug": "la-recylerie",
-"source": "opendata",
-"time": "22:00",
-"url": "https://www.paris.fr/evenements/reveillon-do-brasil-nouvel-an-100-brazil-vibes-2027-128904",
-"ticket_url": "https://shotgun.live/es/events/reveillon-do-brasil-nouvel-an-100-brazil-vibes-2027",
-"price": "De 25 à 35 euros.",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"latin"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Et si on passait le Nouvel An à la brésilienne ?! Direction Ipanema, Copacabana et les plages de Rio… sans quitter Paris !",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-72780e2c57192b90dae207216c5f806b.jpeg",
-"address": "83 Bd Ornano, 75018, Paris",
-"area": "18e",
-"headliner": "Réveillon Do Brasil",
-"support": [
-"Nouvel An 100% Brazil Vibes 2027 !"
-],
-"players": {},
-"lat": 48.8976469817095,
-"lon": 2.34418303814911,
-"is_music": true,
-"stale_since": null,
-"id": "ef0f62ee7b81",
-"first_seen": "baseline"
-},
-{
-"title": "Réveillon 2027 Balkan",
-"date": "2026-12-31",
-"venue": "Le Chinois",
-"venue_slug": "le-chinois",
-"source": "opendata",
-"time": "22:00",
-"url": "https://www.paris.fr/evenements/reveillon-2027-balkan-130173",
-"ticket_url": "https://shotgun.live/fr/events/nouvel-an-balkan-lekip-nomadic-kolectiv-dj-tagada-guests",
-"price": "Tarifs sur place : 20 EUR Early : 10 EUR",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"world"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Nouvel An 2027 - Lekip - Nomedic Kolectiv - DJ Tagada & guests. De l'Anatolie aux Balkans, jusqu'au bout de la nuit.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2022/09/27/huge-80a26864ff0949441aff22f25ddc33b8.jpg",
-"address": "6 Place du Marché, 93100, Montreuil",
-"area": "Montreuil",
-"headliner": "Réveillon 2027 Balkan",
-"support": [],
-"players": {},
-"lat": 48.858369,
-"lon": 2.43408699999998,
-"is_music": true,
-"stale_since": null,
-"id": "a1aab183ce41",
-"first_seen": "2026-12-23"
-},
-{
-"title": "Les 4 Saisons de Vivaldi Intégrale & Petite Musique de Nuit de Mozart",
-"date": "2026-12-31",
-"venue": "Eglise de la Madeleine",
-"venue_slug": "eglise-de-la-madeleine",
-"source": "opendata",
-"time": "22:45",
-"url": "https://www.paris.fr/evenements/les-4-saisons-de-vivaldi-integrale-petite-musique-de-nuit-de-mozart-108024",
-"ticket_url": "https://ensemblehelios.fnacspectacles.com/index.do?sort=date_asc&page=1",
-"price": "De 0 à 60 euros.",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"classical"
-],
-"genre_source": "llm",
-"subgenres": [
-"baroque",
-"chamber music"
-],
-"description": "Retrouvez la magie de la musique classique à travers ce concert réunissant les œuvres les plus célèbres du répertoire.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2024/10/29/huge-394605344ba5282bf65e9a58ce553866.jpg",
-"address": "Place De La Madeleine, 75008, Paris",
-"area": "8e",
-"headliner": "Les 4 Saisons de Vivaldi Intégrale & Petite Musique de Nuit de Mozart",
-"support": [],
-"players": {},
-"lat": 48.8703680216244,
-"lon": 2.32426695629913,
-"is_music": true,
-"stale_since": null,
-"id": "d386381f942a",
-"first_seen": "baseline"
-},
-{
-"title": "Raï Sentimental",
-"date": "2026-12-31",
-"venue": "Bal Chavaux",
-"venue_slug": "bal-chavaux",
-"source": "balchavaux",
-"time": "23:00",
-"url": "https://balchavaux.fr/agenda/rai-sentimental",
-"ticket_url": "https://balchavaux.fr/agenda/rai-sentimental",
-"price": "31.50 €",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"world",
-"pop"
-],
-"genre_source": "llm",
-"subgenres": [
-"raï"
-],
-"description": "Le programme de la soirée : 23h à 1h30 : Karaoké des grands classiques du RaÏ, tout le monde est invité a monter sur scene et a chanter 1h30 4h30 : DJ set Raï old school & moderne, 100% original 4h30 5h30 : là on rentre dans le dur, que du sentimental, triste et sublime pour terminer la soirée les larmes aux yeux Raï ya raï, ce courant musical a pris racines en Oranie dans les années 70 et a bercé",
-"summary": null,
-"image": "https://balchavaux.fr/sites/balchavaux/files/styles/auto_1920/public/2026-11/rai-sentimental-affiche-1280x1600-ff4600_1.png?itok=v1cffoY8",
-"address": "2 avenue de la Résistance, 93100 Montreuil",
-"area": "Montreuil",
-"headliner": "Raï Sentimental",
-"support": [],
-"players": {
-"Raï Sentimental": {
-"youtube": {
-"publishedAt": "2026-10-08",
-"title": "Faycel Sghir | Baqi Fi Bali | Rai Sentimental Live 2026 | فيصل الصغير | باقي في بالي ",
-"videoId": "R0zkRcFNOgk"
-}
-}
-},
-"lat": 48.8584,
-"lon": 2.4368,
-"is_music": true,
-"stale_since": null,
-"id": "e0cb85bd6b64",
-"first_seen": "2026-11-14"
-},
-{
-"title": "ULTRA SUAVE - New Year's Eve",
-"date": "2026-12-31",
-"venue": "Point Éphémère",
-"venue_slug": "point-ephemere",
-"source": "pointephemere",
-"time": "23:00",
-"url": "https://www.pointephemere.org/event/nouvel-an",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": null,
-"summary": null,
-"image": "https://images.prismic.io/pointf/gP45sg7ECi3EMgWS_%E2%9A%93YOUHEARDITRIGHT%2CWE%E2%80%99REBACKFORNYE2027%F0%9F%AA%B8Apr%C3%A8sune%C3%A9ditionplusquesoldouto%C3%B9EnferetP.jpg?auto=format&w=200&q=25&fm=webp",
-"address": "200 quai de Valmy, 75010 Paris",
-"area": "Canal Saint-Martin",
-"headliner": "ULTRA SUAVE",
-"support": [
-"New Year's Eve"
-],
-"players": {
-"ULTRA SUAVE": {
-"bandcamp": {
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=1581964816/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
-"url": "https://ultrasuave1.bandcamp.com"
-},
-"youtube": {
-"publishedAt": "2025-07-11",
-"title": "TSUNAMY - LIVE @ ULTRA SUAVE",
-"videoId": "ZZ6GYlaO8yY"
-}
-},
-"New Year's Eve": {
-"bandcamp": {
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=548358568/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
-"url": "https://newyearseve.bandcamp.com"
-},
-"youtube": {
-"publishedAt": "2026-01-08",
-"title": "2026 CNN New Year's Eve Live -- anchored by Kristie Lu Stout and Will Ripley in Bangkok (7a, 8a, 9a)",
-"videoId": "RWbygKNaVAU"
-}
-}
-},
-"lat": 48.8797,
-"lon": 2.3693,
-"is_music": true,
-"stale_since": null,
-"id": "8403496bbad6",
-"first_seen": "2026-12-10"
-},
-{
-"title": "La Scarlette - New Year Eve",
-"date": "2026-12-31",
-"venue": "Le Hasard Ludique",
-"venue_slug": "le-hasard-ludique",
-"source": "hasardludique",
-"time": null,
-"url": "https://www.lehasardludique.paris/soir%C3%A9e/2026-11-16/la-scarlette-new-year-eve",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "NYE, trance, bounce, techno",
-"genres": [
-"electro"
-],
-"genre_source": "site",
-"subgenres": [
-"trance",
-"bounce",
-"techno"
-],
-"description": null,
-"summary": null,
-"image": "https://s3.eu-central-1.amazonaws.com/lehasardludique/images/17086/SHOTGUN_BANNIERE__2___1_.jpg",
-"address": "128 avenue de Saint-Ouen, 75018 Paris",
-"area": "Porte de Saint-Ouen",
-"headliner": "La Scarlette",
-"support": [
-"New Year Eve"
-],
-"players": {},
-"lat": 48.8969,
-"lon": 2.3277,
-"is_music": false,
-"stale_since": null,
-"id": "399d2831220b",
-"first_seen": "2026-12-05"
-},
-{
-"title": "Rêves 2027",
-"date": "2026-12-31",
-"venue": "Petit Bain",
-"venue_slug": "petit-bain",
-"source": "petitbain",
-"time": null,
-"url": "https://petitbain.org/evenement/reves-party-2/",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "club",
-"genres": [
-"electro"
-],
-"genre_source": "site",
-"subgenres": [],
-"description": null,
-"summary": null,
-"image": "https://petitbain.org/wp-content/uploads/2026/12/reves-4-3-500x500.png",
-"address": "7 port de la Gare, 75013 Paris",
-"area": "13e",
-"headliner": "Rêves 2027",
-"support": [],
-"players": {},
-"lat": 48.8326,
-"lon": 2.3773,
-"is_music": true,
-"stale_since": null,
-"id": "dd87ea9f97d5",
-"first_seen": "2026-12-10"
-},
-{
-"title": "AFTERSHOW - ISAÍAS ALVES et son BAL DU BRESIL",
-"date": "2027-01-01",
-"venue": "Le Baiser Salé",
-"venue_slug": "le-baiser-sale",
-"source": "opendata",
-"time": "01:00",
-"url": "https://www.paris.fr/evenements/aftershow-isaias-alves-et-son-bal-du-bresil-129082",
-"ticket_url": null,
-"price": "Tarif web : 25 EUR",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"latin"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Pour finir l’année en beauté et accueillir 2027, place à la fête, à la danse et à la joie de vivre brésilienne",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/08/huge-4aef434b6726dd17a7738a985554bffe.jpeg",
-"address": "58 Rue des Lombards, 75001, Paris",
-"area": "Châtelet",
-"headliner": "AFTERSHOW",
-"support": [
-"ISAÍAS ALVES et son BAL DU BRESIL"
-],
-"players": {
-"AFTERSHOW": {
-"bandcamp": {
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2149785627/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
-"url": "https://theaftershowmusic.bandcamp.com"
-},
-"youtube": {
-"publishedAt": "2025-11-30",
-"title": "AFTERSHOW LIVE (RED BULL SYMPHONIC)",
-"videoId": "QVKfJx_ARt4"
-}
-}
-},
-"lat": 48.8598354,
-"lon": 2.3478728,
-"is_music": true,
-"stale_since": null,
-"id": "52c0c18ebd74",
-"first_seen": "2026-12-08"
-},
 {
 "title": "Montmartre enchanté, créée par Veronica Antonelli, la seule voix féminine autorisée à Montmartre",
 "date": "2027-01-01",
@@ -3706,13 +2784,13 @@
 "first_seen": "baseline"
 },
 {
-"title": "Hommage à Roland Kirk & Eric Dolphy avec Ludivine Issambourg Quintet",
+"title": "Ludivine Issambourg Quintet Hommage aux Head Hunters",
 "date": "2027-01-02",
 "venue": "Sunset / Sunside",
 "venue_slug": "sunset-sunside",
 "source": "tribe",
 "time": "21:30",
-"url": "https://www.sunset-sunside.com/concert/hommage-a-roland-kirk-eric-dolphy-avec-ludivine-issambourg-quintet/",
+"url": "https://www.sunset-sunside.com/concert/ludivine-issambourg-quintet-hommage-aux-head-hunters/",
 "ticket_url": null,
 "price": null,
 "free": false,
@@ -3722,26 +2800,21 @@
 "genres": [
 "jazz"
 ],
-"genre_source": "llm",
-"subgenres": [
-"post-bop",
-"free jazz"
-],
-"description": "",
-"summary": "Hommage jazz à Roland Kirk et Eric Dolphy par le quintet de la flûtiste Ludivine Issambourg, accompagnée de Maxime Berton (sax, clarinette), Sophia Domancich (piano), Sébastien Boisseau (contrebasse) et Simon Goubert (batterie).",
+"genre_source": "rules",
+"subgenres": [],
+"description": "Avec Head Hunters, Ludivine Issambourg nous invite à redécouvrir l’un des albums les plus emblématiques de l’histoire du jazz, signé Herbie Hancock en 1973. À travers sa flûte, elle s’approprie cet univers musical visionnaire, mêlant jazz, funk et groove, et lui insuffle une énergie nouvelle, libre et audacieuse. Un hommage vibrant à une œuvre intemporelle, où l’héritage rencontre la modernité, où",
+"summary": null,
 "image": "https://www.sunset-sunside.com/app/uploads/2026/11/1-POCHETTE-ALBUM.webp",
 "address": "60 rue des Lombards, 75001 Paris",
 "area": "Châtelet",
-"headliner": "Hommage à Roland Kirk & Eric Dolphy",
-"support": [
-"Ludivine Issambourg Quintet"
-],
+"headliner": "Ludivine Issambourg Quintet Hommage aux Head Hunters",
+"support": [],
 "players": {},
 "lat": 48.8595,
 "lon": 2.3474,
 "is_music": true,
 "stale_since": null,
-"id": "c8a7b331d96f",
+"id": "037656188527",
 "first_seen": "2026-11-20"
 },
 {
@@ -6318,9 +5391,9 @@
 "players": {
 "Adèle Viret Quartet": {
 "youtube": {
-"videoId": "T_RkGR3UIqw",
+"publishedAt": "2026-06-28",
 "title": "Adèle Viret Quartet  Jazz Oloron 27/6/26",
-"publishedAt": "2026-06-28"
+"videoId": "T_RkGR3UIqw"
 }
 }
 },
@@ -11221,17 +10294,17 @@
 "players": {
 "Amin Al Aiedy": {
 "bandcamp": {
-"url": "https://aminalaiedy.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2993899433/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2993899433/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://aminalaiedy.bandcamp.com"
 },
 "spotify": {
 "id": "0zLTvo7po54hgBb5xau6EX",
 "url": "https://open.spotify.com/artist/0zLTvo7po54hgBb5xau6EX"
 },
 "youtube": {
-"videoId": "JNhHCbyPvo4",
+"publishedAt": "2026-10-30",
 "title": "Amin Al Aiedy - Teaser QAMAR (Live @ Opéra de Lyon)",
-"publishedAt": "2026-10-30"
+"videoId": "JNhHCbyPvo4"
 }
 }
 },
@@ -12043,43 +11116,6 @@
 "first_seen": "2026-11-18"
 },
 {
-"title": "Scaramouche et Music-Hall",
-"date": "2027-01-13",
-"venue": "Théâtre du Châtelet",
-"venue_slug": "theatre-du-chatelet",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/scaramouche-et-music-hall-114424",
-"ticket_url": "https://www.chatelet.com/programmation/26-27/scaramouche-et-music-hall/",
-"price": "De 5 à 45 €",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Spectacle musical",
-"genres": [
-"classical"
-],
-"genre_source": "llm",
-"subgenres": [
-"music-hall",
-"operetta"
-],
-"description": "L'Orchestre de chambre de Paris au Théâtre du Châtelet.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/06/18/huge-dc9160c3ece7deda5643d1164c943a89.jpg",
-"address": "1 place du Châtelet, 75001, Paris",
-"area": "1er",
-"headliner": "Scaramouche et Music-Hall",
-"support": [],
-"players": {},
-"lat": 48.857614,
-"lon": 2.346758,
-"is_music": true,
-"stale_since": null,
-"id": "62f87917928b",
-"first_seen": "2026-09-15"
-},
-{
 "title": "Milhaud… Scaramouche et Music-Hall",
 "date": "2027-01-13",
 "venue": "Théâtre du Châtelet",
@@ -12110,6 +11146,43 @@
 "stale_since": null,
 "id": "ce21583dd8f0",
 "first_seen": "2026-12-04"
+},
+{
+"title": "SCARAMOUCHE ET MUSIC-HALL",
+"date": "2027-01-13",
+"venue": "Théâtre du Châtelet",
+"venue_slug": "theatre-du-chatelet",
+"source": "opendata",
+"time": "20:00",
+"url": "https://www.paris.fr/evenements/scaramouche-et-music-hall-123628",
+"ticket_url": "https://www.orchestredechambredeparis.com/concert/scaramouche-et-music-hall/",
+"price": "De 5 à 45€",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Spectacle musical",
+"genres": [
+"classical"
+],
+"genre_source": "llm",
+"subgenres": [
+"music-hall",
+"operetta"
+],
+"description": "Une soirée où la musique classique change de costume. Au Théâtre du Châtelet le 13 janvier à 20h.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/09/10/huge-3f614ff0d3ef8ecd6edb265a46bb7faa.jpg",
+"address": "1 place du Châtelet, 75001, Paris",
+"area": "1er",
+"headliner": "SCARAMOUCHE ET MUSIC-HALL",
+"support": [],
+"players": {},
+"lat": 48.857614,
+"lon": 2.346758,
+"is_music": true,
+"stale_since": null,
+"id": "62f87917928b",
+"first_seen": "2026-09-15"
 },
 {
 "title": "Si me ves ir con todo, es porque a la noche lloro • Performance de Baby Volcano",
@@ -12230,9 +11303,9 @@
 "url": "https://open.spotify.com/artist/5OYR4tl8zIjBqplrQ8iN3l"
 },
 "youtube": {
-"videoId": "33rzmJsT9aQ",
+"publishedAt": "2019-10-08",
 "title": "Agathe de Courcy, mezzo-soprano, YES !",
-"publishedAt": "2019-10-08"
+"videoId": "33rzmJsT9aQ"
 }
 }
 },
@@ -17536,6 +16609,83 @@
 "first_seen": "2026-12-04"
 },
 {
+"title": "Sunday Tribute - Classic Hard Rock (Black Sabbath, Motorhead, Iron Maiden, Alice Cooper)//Supersonic",
+"date": "2027-01-17",
+"venue": "Supersonic",
+"venue_slug": "supersonic",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/sunday-tribute-classic-hard-rock-black-sabbath-motorhead-iron-maiden-alice-cooper-supersonic-128148",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Festival",
+"genres": [
+"metal",
+"rock"
+],
+"genre_source": "llm",
+"subgenres": [
+"hard rock",
+"heavy metal"
+],
+"description": "Les dimanches du Supersonic",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2025/02/04/huge-698be063b32c6dea8bf19ad8a641565c.jpg",
+"address": "9 Rue Biscornet, 75012, Paris",
+"area": "Bastille",
+"headliner": "Sunday Tribute",
+"support": [
+"Classic Hard Rock (Black Sabbath",
+"Motorhead",
+"Iron Maiden",
+"Alice Cooper)//Supersonic"
+],
+"players": {
+"Sunday Tribute": {
+"youtube": {
+"publishedAt": "2016-02-01",
+"title": "David Bowie - Sunday (Tribute Mix by Sébastien Bédé)",
+"videoId": "YXUwKXiAjAU"
+}
+},
+"Motorhead": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=165966084/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://cleopatrarecordsmotrhead.bandcamp.com"
+},
+"spotify": {
+"id": "1DFr97A9HnbV3SKTJFu62M",
+"url": "https://open.spotify.com/artist/1DFr97A9HnbV3SKTJFu62M"
+},
+"youtube": {
+"publishedAt": "2021-06-04",
+"title": "Motorhead - Live At Wacken Open Air 2006 - High Quality Sound [HD]",
+"videoId": "8wP5WFZmB3A"
+}
+},
+"Iron Maiden": {
+"spotify": {
+"id": "6mdiAmATAx73kdxrNrnlao",
+"url": "https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao"
+},
+"youtube": {
+"publishedAt": "2006-09-12",
+"title": "Iron Maiden - Hallowed Be Thy Name (live)",
+"videoId": "7vP2hFFV57E"
+}
+}
+},
+"lat": 48.8502469839762,
+"lon": 2.36970702296574,
+"is_music": true,
+"stale_since": null,
+"id": "da4ac2cc64d2",
+"first_seen": "2026-11-25"
+},
+{
 "title": "Monday Tribute - Classic Hard Rock (Black Sabbath, Motorhead, Iron Maiden, Alice Cooper)",
 "date": "2027-01-17",
 "venue": "Supersonic",
@@ -17618,83 +16768,6 @@
 "is_music": true,
 "stale_since": null,
 "id": "912bdd01cb71",
-"first_seen": "2026-11-25"
-},
-{
-"title": "Sunday Tribute - Classic Hard Rock (Black Sabbath, Motorhead, Iron Maiden, Alice Cooper)//Supersonic",
-"date": "2027-01-17",
-"venue": "Supersonic",
-"venue_slug": "supersonic",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/sunday-tribute-classic-hard-rock-black-sabbath-motorhead-iron-maiden-alice-cooper-supersonic-128148",
-"ticket_url": null,
-"price": "gratuit",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"metal",
-"rock"
-],
-"genre_source": "llm",
-"subgenres": [
-"hard rock",
-"heavy metal"
-],
-"description": "Les dimanches du Supersonic",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2025/02/04/huge-698be063b32c6dea8bf19ad8a641565c.jpg",
-"address": "9 Rue Biscornet, 75012, Paris",
-"area": "Bastille",
-"headliner": "Sunday Tribute",
-"support": [
-"Classic Hard Rock (Black Sabbath",
-"Motorhead",
-"Iron Maiden",
-"Alice Cooper)//Supersonic"
-],
-"players": {
-"Sunday Tribute": {
-"youtube": {
-"publishedAt": "2016-02-01",
-"title": "David Bowie - Sunday (Tribute Mix by Sébastien Bédé)",
-"videoId": "YXUwKXiAjAU"
-}
-},
-"Motorhead": {
-"bandcamp": {
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=165966084/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
-"url": "https://cleopatrarecordsmotrhead.bandcamp.com"
-},
-"spotify": {
-"id": "1DFr97A9HnbV3SKTJFu62M",
-"url": "https://open.spotify.com/artist/1DFr97A9HnbV3SKTJFu62M"
-},
-"youtube": {
-"publishedAt": "2021-06-04",
-"title": "Motorhead - Live At Wacken Open Air 2006 - High Quality Sound [HD]",
-"videoId": "8wP5WFZmB3A"
-}
-},
-"Iron Maiden": {
-"spotify": {
-"id": "6mdiAmATAx73kdxrNrnlao",
-"url": "https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao"
-},
-"youtube": {
-"publishedAt": "2006-09-12",
-"title": "Iron Maiden - Hallowed Be Thy Name (live)",
-"videoId": "7vP2hFFV57E"
-}
-}
-},
-"lat": 48.8502469839762,
-"lon": 2.36970702296574,
-"is_music": true,
-"stale_since": null,
-"id": "da4ac2cc64d2",
 "first_seen": "2026-11-25"
 },
 {
@@ -24418,47 +23491,47 @@
 "players": {
 "FINAL GIRL": {
 "bandcamp": {
-"url": "https://finalgirlin.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=3517511375/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=3517511375/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://finalgirlin.bandcamp.com"
 },
 "spotify": {
 "id": "6ksoDNBibMXng97uItWnYp",
 "url": "https://open.spotify.com/artist/6ksoDNBibMXng97uItWnYp"
 },
 "youtube": {
-"videoId": "Tt5j2UxDpbI",
+"publishedAt": "2023-06-12",
 "title": "Chvrches (Live) - Final Girl (Glasgow, Scotland - Barrowland Ballroom) (6/11/2023)",
-"publishedAt": "2023-06-12"
+"videoId": "Tt5j2UxDpbI"
 }
 },
 "Calin": {
 "bandcamp": {
-"url": "https://calin.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=4001585964/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=4001585964/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://calin.bandcamp.com"
 },
 "spotify": {
 "id": "5lEkQtWa3UKlI1hj7sktcd",
 "url": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
 },
 "youtube": {
-"videoId": "ftwpDIloUEc",
+"publishedAt": "2025-07-19",
 "title": "Calin – Pistácie (Live @ Colours of Ostrava 2025)",
-"publishedAt": "2025-07-19"
+"videoId": "ftwpDIloUEc"
 }
 },
 "Danger!": {
 "bandcamp": {
-"url": "https://haven-game.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2924388844/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2924388844/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://haven-game.bandcamp.com"
 },
 "spotify": {
 "id": "0iQe1CSEQF4YUWxhAaddBx",
 "url": "https://open.spotify.com/artist/0iQe1CSEQF4YUWxhAaddBx"
 },
 "youtube": {
-"videoId": "JJ7aStYVWYU",
+"publishedAt": "2021-03-20",
 "title": "Danger - Haven Virtual Concert - COVID-19 x UE5",
-"publishedAt": "2021-03-20"
+"videoId": "JJ7aStYVWYU"
 }
 }
 },
@@ -26011,65 +25084,6 @@
 "first_seen": "baseline"
 },
 {
-"title": "Flora de Geus, Jazz vocal au 38Riv Jazz Club",
-"date": "2027-01-25",
-"venue": "38Riv Jazz Club",
-"venue_slug": "38riv-jazz-club",
-"source": "opendata",
-"time": "19:30",
-"url": "https://www.paris.fr/evenements/flora-de-geus-jazz-vocal-au-38riv-jazz-club-130425",
-"ticket_url": "https://38riv.com/concerts/flora-de-geus",
-"price": "Tarif plein en ligne : 24€",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"jazz"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Flora de Geus présente à Paris son premier album « Helpless Wanderer ». Elle est accompagnée par Richard Sears au piano, Cyril Drapé à la contrebasse et Théo Moutou à la batterie.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/30/huge-e2b03d804c57b4dc26e6947c14594993.jpg",
-"address": "38, rue de Rivoli, 75004, Paris",
-"area": "4e",
-"headliner": "Flora de Geus",
-"support": [
-"Jazz vocal"
-],
-"players": {
-"Flora de Geus": {
-"bandcamp": {
-"url": "https://floradegeus.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=4285896861/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
-},
-"spotify": {
-"id": "1DvsQglCf7pGyLjfmI9Nll",
-"url": "https://open.spotify.com/artist/1DvsQglCf7pGyLjfmI9Nll"
-},
-"youtube": {
-"videoId": "S_u0omL25bw",
-"title": "Silver & Gold (feat. Flora de Geus)",
-"publishedAt": "2025-09-04"
-}
-},
-"Jazz vocal": {
-"youtube": {
-"publishedAt": "2026-01-30",
-"title": "[playlist] Quiet Jazz Vocal 잔잔한 재즈 보컬 모음집 아날로그 사운드",
-"videoId": "zcfv29R3W4w"
-}
-}
-},
-"lat": 48.856427003097,
-"lon": 2.3564829781449,
-"is_music": true,
-"stale_since": null,
-"id": "2f7414ecd897",
-"first_seen": "2026-12-31"
-},
-{
 "title": "Bettina Martinez Trio en concert au 38Riv Jazz Club",
 "date": "2027-01-25",
 "venue": "38Riv Jazz Club",
@@ -26113,6 +25127,65 @@
 "stale_since": null,
 "id": "1689d598e324",
 "first_seen": "2026-11-24"
+},
+{
+"title": "Flora de Geus, Jazz vocal au 38Riv Jazz Club",
+"date": "2027-01-25",
+"venue": "38Riv Jazz Club",
+"venue_slug": "38riv-jazz-club",
+"source": "opendata",
+"time": "19:30",
+"url": "https://www.paris.fr/evenements/flora-de-geus-jazz-vocal-au-38riv-jazz-club-130425",
+"ticket_url": "https://38riv.com/concerts/flora-de-geus",
+"price": "Tarif plein en ligne : 24€",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [
+"jazz"
+],
+"genre_source": "rules",
+"subgenres": [],
+"description": "Flora de Geus présente à Paris son premier album « Helpless Wanderer ». Elle est accompagnée par Richard Sears au piano, Cyril Drapé à la contrebasse et Théo Moutou à la batterie.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/30/huge-e2b03d804c57b4dc26e6947c14594993.jpg",
+"address": "38, rue de Rivoli, 75004, Paris",
+"area": "4e",
+"headliner": "Flora de Geus",
+"support": [
+"Jazz vocal"
+],
+"players": {
+"Flora de Geus": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=4285896861/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://floradegeus.bandcamp.com"
+},
+"spotify": {
+"id": "1DvsQglCf7pGyLjfmI9Nll",
+"url": "https://open.spotify.com/artist/1DvsQglCf7pGyLjfmI9Nll"
+},
+"youtube": {
+"publishedAt": "2025-09-04",
+"title": "Silver & Gold (feat. Flora de Geus)",
+"videoId": "S_u0omL25bw"
+}
+},
+"Jazz vocal": {
+"youtube": {
+"publishedAt": "2026-01-30",
+"title": "[playlist] Quiet Jazz Vocal 잔잔한 재즈 보컬 모음집 아날로그 사운드",
+"videoId": "zcfv29R3W4w"
+}
+}
+},
+"lat": 48.856427003097,
+"lon": 2.3564829781449,
+"is_music": true,
+"stale_since": null,
+"id": "2f7414ecd897",
+"first_seen": "2026-12-31"
 },
 {
 "title": "Hommage à Bennie Golson avec les Blakettes + Jam Session",
@@ -28762,6 +27835,38 @@
 "first_seen": "2026-12-18"
 },
 {
+"title": "Les contre-soirées électorales",
+"date": "2027-01-27",
+"venue": "Le Hasard Ludique",
+"venue_slug": "le-hasard-ludique",
+"source": "hasardludique",
+"time": null,
+"url": "https://www.lehasardludique.paris/animations/2026-12-17/les-contre-soir%C3%A9es-%C3%A9lectorales",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "talk, politique, élection",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://s3.eu-central-1.amazonaws.com/lehasardludique/images/17614/header_site_hl.jpg",
+"address": "128 avenue de Saint-Ouen, 75018 Paris",
+"area": "Porte de Saint-Ouen",
+"headliner": "Les contre-soirées électorales",
+"support": [],
+"players": {},
+"lat": 48.8969,
+"lon": 2.3277,
+"is_music": false,
+"stale_since": null,
+"id": "e8c00d14a7f1",
+"first_seen": "2027-01-01"
+},
+{
 "title": "Auditions 26-27",
 "date": "2027-01-28",
 "venue": "Conservatoire à rayonnement régional de Paris - Ida Rubinstein",
@@ -29659,9 +28764,9 @@
 "url": "https://open.spotify.com/artist/23nVOQb01LxVbLvb0qxZd4"
 },
 "youtube": {
-"videoId": "oeYWE-Is3uc",
+"publishedAt": "2023-02-16",
 "title": "Live Odayin - Samuel Maingaud - Studio de l'Ermitage Paris - 4'",
-"publishedAt": "2023-02-16"
+"videoId": "oeYWE-Is3uc"
 }
 }
 },
@@ -30424,17 +29529,17 @@
 "players": {
 "Ailleurs": {
 "bandcamp": {
-"url": "https://ailleurs2music.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2151668445/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2151668445/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://ailleurs2music.bandcamp.com"
 },
 "spotify": {
 "id": "6lZfqnRbI1ySFH7gxesBeT",
 "url": "https://open.spotify.com/artist/6lZfqnRbI1ySFH7gxesBeT"
 },
 "youtube": {
-"videoId": "-Wj17y-73ZA",
+"publishedAt": "2012-11-08",
 "title": "Corbeau- Ailleurs \"Live\" 81",
-"publishedAt": "2012-11-08"
+"videoId": "-Wj17y-73ZA"
 }
 }
 },
@@ -31123,54 +30228,54 @@
 "players": {
 "Encore une Autre": {
 "bandcamp": {
-"url": "https://encoreuneautre.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=828214833/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=828214833/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://encoreuneautre.bandcamp.com"
 },
 "spotify": {
 "id": "2VViYNmut3TmULwNvnA1J9",
 "url": "https://open.spotify.com/artist/2VViYNmut3TmULwNvnA1J9"
 },
 "youtube": {
-"videoId": "AwpwpN7oLKw",
+"publishedAt": "2025-07-01",
 "title": "Jeune à Jamais présente 32 & encore une autre (DJ Set & Live) | Rinse France",
-"publishedAt": "2025-07-01"
+"videoId": "AwpwpN7oLKw"
 }
 },
 "Redkoffee": {
 "youtube": {
-"videoId": "R5b9z8fZo4w",
+"publishedAt": "2025-09-30",
 "title": "redkoffee @ Kiosk Radio 25.09.2025",
-"publishedAt": "2025-09-30"
+"videoId": "R5b9z8fZo4w"
 }
 },
 "Piaconcept": {
 "bandcamp": {
-"url": "https://piaconcept.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=1774960806/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=1774960806/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://piaconcept.bandcamp.com"
 },
 "spotify": {
 "id": "1HwB3IPz2EvEJXu3O9EngM",
 "url": "https://open.spotify.com/artist/1HwB3IPz2EvEJXu3O9EngM"
 },
 "youtube": {
-"videoId": "YyA2VCCK734",
+"publishedAt": "2025-11-01",
 "title": "piaconcept I Lumia Presents #3 - Garage, 2-step, Bass",
-"publishedAt": "2025-11-01"
+"videoId": "YyA2VCCK734"
 }
 },
 "Aerodynamisme": {
 "bandcamp": {
-"url": "https://aerodynamisme.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/track=415319907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/track=415319907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://aerodynamisme.bandcamp.com"
 },
 "spotify": {
 "id": "4jgCunEnuroK218qvmYzvp",
 "url": "https://open.spotify.com/artist/4jgCunEnuroK218qvmYzvp"
 },
 "youtube": {
-"videoId": "qPZ8EmHaUIQ",
+"publishedAt": "2025-07-16",
 "title": "Aerodynamisme [MIA MAO live] DJ set | Techno",
-"publishedAt": "2025-07-16"
+"videoId": "qPZ8EmHaUIQ"
 }
 }
 },
@@ -36738,6 +35843,38 @@
 "first_seen": "2026-12-16"
 },
 {
+"title": "Concert Tempo ! Scène musicale ouverte aux amateurs",
+"date": "2027-02-05",
+"venue": "Le Pavillon de la Sirène",
+"venue_slug": "le-pavillon-de-la-sirene",
+"source": "opendata",
+"time": "20:00",
+"url": "https://www.paris.fr/evenements/concert-tempo-scene-musicale-ouverte-aux-amateurs-115883",
+"ticket_url": "https://www.helloasso.com/associations/la-sirene-de-paris/evenements/tempo-scene-ouverte-musicale",
+"price": "Libre participation",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Pour la 4e édition, le Pavillon de la Sirène et la MPAA s’associent pour proposer une nouvelle scène ouverte aux amateurs.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/07/07/huge-da1aff7e72c9c95ab1963ac53541412a.jpg",
+"address": "20 rue Dareau, 75014, Paris",
+"area": "14e",
+"headliner": "Concert Tempo ! Scène musicale ouverte aux amateurs",
+"support": [],
+"players": {},
+"lat": 48.856578,
+"lon": 2.351828,
+"is_music": true,
+"stale_since": null,
+"id": "788bb88ee662",
+"first_seen": "baseline"
+},
+{
 "title": "Tempo ! #2",
 "date": "2027-02-05",
 "venue": "Le Pavillon de la Sirène",
@@ -36778,38 +35915,6 @@
 "stale_since": null,
 "id": "6faf44fc35bd",
 "first_seen": "2026-10-01"
-},
-{
-"title": "Concert Tempo ! Scène musicale ouverte aux amateurs",
-"date": "2027-02-05",
-"venue": "Le Pavillon de la Sirène",
-"venue_slug": "le-pavillon-de-la-sirene",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/concert-tempo-scene-musicale-ouverte-aux-amateurs-115883",
-"ticket_url": "https://www.helloasso.com/associations/la-sirene-de-paris/evenements/tempo-scene-ouverte-musicale",
-"price": "Libre participation",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "Pour la 4e édition, le Pavillon de la Sirène et la MPAA s’associent pour proposer une nouvelle scène ouverte aux amateurs.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/07/07/huge-da1aff7e72c9c95ab1963ac53541412a.jpg",
-"address": "20 rue Dareau, 75014, Paris",
-"area": "14e",
-"headliner": "Concert Tempo ! Scène musicale ouverte aux amateurs",
-"support": [],
-"players": {},
-"lat": 48.856578,
-"lon": 2.351828,
-"is_music": true,
-"stale_since": null,
-"id": "788bb88ee662",
-"first_seen": "baseline"
 },
 {
 "title": "THE LAST INTERNATIONALE",
@@ -41798,17 +40903,17 @@
 "players": {
 "Ailleurs": {
 "bandcamp": {
-"url": "https://ailleurs2music.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2151668445/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2151668445/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://ailleurs2music.bandcamp.com"
 },
 "spotify": {
 "id": "6lZfqnRbI1ySFH7gxesBeT",
 "url": "https://open.spotify.com/artist/6lZfqnRbI1ySFH7gxesBeT"
 },
 "youtube": {
-"videoId": "-Wj17y-73ZA",
+"publishedAt": "2012-11-08",
 "title": "Corbeau- Ailleurs \"Live\" 81",
-"publishedAt": "2012-11-08"
+"videoId": "-Wj17y-73ZA"
 }
 }
 },
@@ -42798,9 +41903,9 @@
 "url": "https://open.spotify.com/artist/1JbeNVsGvV6DHyetLZ40Fk"
 },
 "youtube": {
-"videoId": "JWMlVLaPht0",
+"publishedAt": "2022-08-07",
 "title": "LUIGI - Vino Înapoi (Official Video) (prod. by lv Eight)",
-"publishedAt": "2022-08-07"
+"videoId": "JWMlVLaPht0"
 }
 }
 },
@@ -50233,10 +49338,48 @@
 "first_seen": "baseline"
 },
 {
+"title": "Requiem de Gounod",
+"date": "2027-02-26",
+"venue": "Eglise de la Trinité",
+"venue_slug": "eglise-de-la-trinite",
+"source": "opendata",
+"time": "20:30",
+"url": "https://www.paris.fr/evenements/requiem-de-gounod-126636",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [
+"classical"
+],
+"genre_source": "llm",
+"subgenres": [
+"sacred choral",
+"requiem",
+"romantic"
+],
+"description": "Achevé quelques mois avant la disparition de Charles Gounod, le Requiem en ut majeur occupe une place singulière dans son catalogue. Portée par une écriture à la fois sobre et expressive, cette œuvre testamentaire offre une méditation musicale où la douceur et la clarté l’emportent sur le pathos, faisant entendre une vision apaisée de la spiritualité.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/10/27/huge-5706530477b3bd93ec8fe46fa131e927.png",
+"address": "Place d'Estienne d'Orves, 75009, Paris",
+"area": "9e",
+"headliner": "Requiem de Gounod",
+"support": [],
+"players": {},
+"lat": 48.8765751,
+"lon": 2.3317327,
+"is_music": true,
+"stale_since": null,
+"id": "d0546e654836",
+"first_seen": "2026-10-28"
+},
+{
 "title": "Charles Gounod, Requiem et méditations",
 "date": "2027-02-26",
-"venue": "Église de la Sainte-Trinité",
-"venue_slug": "eglise-de-la-sainte-trinite",
+"venue": "Eglise de la Trinité",
+"venue_slug": "eglise-de-la-trinite",
 "source": "opendata",
 "time": "20:30",
 "url": "https://www.paris.fr/evenements/charles-gounod-requiem-et-meditations-128771",
@@ -50277,42 +49420,8 @@
 "lon": 2.33208944611652,
 "is_music": true,
 "stale_since": null,
-"id": "f700be6f2837",
-"first_seen": "baseline"
-},
-{
-"title": "Requiem de Gounod",
-"date": "2027-02-26",
-"venue": "Église de la Sainte-Trinité",
-"venue_slug": "eglise-de-la-sainte-trinite",
-"source": "opendata",
-"time": "20:30",
-"url": "https://www.paris.fr/evenements/requiem-de-gounod-126636",
-"ticket_url": null,
-"price": "gratuit",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"classical"
-],
-"genre_source": "rules",
-"subgenres": [],
-"description": "Achevé quelques mois avant la disparition de Charles Gounod, le Requiem en ut majeur occupe une place singulière dans son catalogue. Portée par une écriture à la fois sobre et expressive, cette œuvre testamentaire offre une méditation musicale où la douceur et la clarté l’emportent sur le pathos, faisant entendre une vision apaisée de la spiritualité.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/10/27/huge-5706530477b3bd93ec8fe46fa131e927.png",
-"address": "Place d'Estienne d'Orves, 75009, Paris",
-"area": "9e",
-"headliner": "Requiem de Gounod",
-"support": [],
-"players": {},
-"lat": 48.8765751,
-"lon": 2.3317327,
-"is_music": true,
-"stale_since": null,
-"id": "1bdbb4dfa624",
-"first_seen": "baseline"
+"id": "0d6a1da3de5b",
+"first_seen": "2026-12-11"
 },
 {
 "title": "Les 4 Saisons de Vivaldi, Ave Maria et Célèbres Concertos",
@@ -54018,8 +53127,8 @@
 "venue_slug": "38riv-jazz-club",
 "source": "opendata",
 "time": "19:30",
-"url": "https://www.paris.fr/evenements/neil-saidi-noe-codjia-5tet-jazz-standards-au-38riv-jazz-c-129949",
-"ticket_url": "https://38riv.com/concerts/neil-saidi-noe-codjia-5tet-0",
+"url": "https://www.paris.fr/evenements/neil-saidi-noe-codjia-5tet-jazz-standards-au-38riv-jazz-c-129943",
+"ticket_url": "https://38riv.com/concerts/neil-saidi-noe-codjia-5tet",
 "price": "Tarif plein en ligne : 32€",
 "free": false,
 "sold_out": false,
@@ -54032,7 +53141,7 @@
 "subgenres": [],
 "description": "Voilà dix ans que le saxophoniste Neil Saidi et le trompettiste Noé Codjia partagent leur passion pour le jazz à travers une multitude de projets.",
 "summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/18/huge-88b32b4c228ed74d8c22000baa1cdccd.jpg",
+"image": "https://cdn.paris.fr/qfapv4/2026/12/18/huge-2e05f70a26878ce28c68cdf9dc820aa4.jpg",
 "address": "38, rue de Rivoli, 75004, Paris",
 "area": "4e",
 "headliner": "Neil Saidi & Noé Codjia 5tet",
@@ -89503,6 +88612,54 @@
 "first_seen": "2026-11-25"
 },
 {
+"title": "untitled (halo)",
+"date": "2027-07-06",
+"venue": "Point Éphémère",
+"venue_slug": "point-ephemere",
+"source": "pointephemere",
+"time": "20:00",
+"url": "https://www.pointephemere.org/event/amis-de-longue-date-ariana-mamnoon-jack-dione-jay-",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://images.prismic.io/pointf/42jo8ILZO_AVl-jS_halo.jpg?auto=format&w=200&q=25&fm=webp",
+"address": "200 quai de Valmy, 75010 Paris",
+"area": "Canal Saint-Martin",
+"headliner": "untitled",
+"support": [],
+"players": {
+"untitled": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3031811919/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://clubfuture.bandcamp.com"
+},
+"spotify": {
+"id": "1y7Pp7kmnCxZ61qjiLzzYx",
+"url": "https://open.spotify.com/artist/1y7Pp7kmnCxZ61qjiLzzYx"
+},
+"youtube": {
+"publishedAt": "2011-03-29",
+"title": "Simple Plan - Untitled (Live)",
+"videoId": "lid4QEZqdOU"
+}
+}
+},
+"lat": 48.8797,
+"lon": 2.3693,
+"is_music": true,
+"stale_since": null,
+"id": "1d0ac382c581",
+"first_seen": "2027-01-01"
+},
+{
 "title": "Mario Canonge et Michel Zenino – Duo jazz",
 "date": "2027-07-07",
 "venue": "Le Baiser Salé",
@@ -90951,6 +90108,138 @@
 "first_seen": "2026-11-25"
 },
 {
+"title": "LAKNA",
+"date": "2027-09-30",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2461/lakna/?of=20",
+"ticket_url": "https://shotgun.live/fr/events/lakna-a-la-maroquinerie",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2461.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "LAKNA",
+"support": [],
+"players": {
+"LAKNA": {
+"spotify": {
+"id": "4KPdER6eNWruPkJ8ps4f6c",
+"url": "https://open.spotify.com/artist/4KPdER6eNWruPkJ8ps4f6c"
+},
+"youtube": {
+"publishedAt": "2024-08-19",
+"title": "Lakna - Live Showcase RedBull Dance Your Style Final 2024 @redbull @RadioTelevisionSuisse",
+"videoId": "DPM6FfHYMDM"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "9e4aa4bc03c8",
+"first_seen": "2027-01-01"
+},
+{
+"title": "PLANÈTE BOUM BOUM",
+"date": "2027-10-01",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2456/planete-boum-boum/?of=21",
+"ticket_url": "https://shotgun.live/fr/events/planete-boum-boum",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2456.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "PLANÈTE BOUM BOUM",
+"support": [],
+"players": {
+"PLANÈTE BOUM BOUM": {
+"spotify": {
+"id": "4qBlPNSxabM0Ah4N2URReU",
+"url": "https://open.spotify.com/artist/4qBlPNSxabM0Ah4N2URReU"
+},
+"youtube": {
+"videoId": "cICplFdNH38",
+"title": "Planète Boum Boum, \"On veut du fret ferroviaire\" (live) - La der de \"La dernière\"",
+"publishedAt": "2025-07-10"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "a3ade80947cc",
+"first_seen": "2027-01-01"
+},
+{
+"title": "CAESARIA",
+"date": "2027-10-06",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2387/caesaria/?of=22",
+"ticket_url": "https://shotgun.live/fr/events/caesaria-a-la-maroquinerie",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2387.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "CAESARIA",
+"support": [],
+"players": {
+"CAESARIA": {
+"spotify": {
+"id": "3GWHmhaBl7Lx4hygni7di3",
+"url": "https://open.spotify.com/artist/3GWHmhaBl7Lx4hygni7di3"
+},
+"youtube": {
+"videoId": "wPV9btLTJAg",
+"title": "caesaria à lons le Saunier #concert #livemusic",
+"publishedAt": "2026-10-16"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "483bca877edd",
+"first_seen": "2027-01-01"
+},
+{
 "title": "GWENDOLINE",
 "date": "2027-10-07",
 "venue": "La Cigale",
@@ -91098,6 +90387,59 @@
 "stale_since": null,
 "id": "88665621a9fd",
 "first_seen": "2026-11-04"
+},
+{
+"title": "Abba Mania, The Abba Tribute",
+"date": "2027-10-09",
+"venue": "LE DOME DE PARIS",
+"venue_slug": "le-dome-de-paris",
+"source": "opendata",
+"time": "20:30",
+"url": "https://www.paris.fr/evenements/mania-the-abba-tribute-51251",
+"ticket_url": "https://www.ticketmaster.fr/fr/manifestation/mania-the-abba-tribute-billet/idmanif/673235/idtier/28239479",
+"price": "Tarifs : Carré Or : 99 € - Cat.1 : 84 €- Cat. 2 : 64 € - Cat",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Spectacle musical",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Richard Walter Productions est fier d’accueillir à nouveau ABBA MANIA, le Tribute Band d’Abba le plus reconnu dans le monde. « MANIA » est l’incarnation saisissante et plus vraie que nature d’un des groupes les plus Mythiques des « Années 80 » et symbolise à lui seul une époque que nous n’avons jamais cessé de vénérer.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/31/huge-169f7b58bd2157e3f9fbca7785597fed.jpg",
+"address": "34 BOULEVARD VICTOR, 75015, Paris",
+"area": "15e",
+"headliner": "Abba Mania",
+"support": [
+"The Abba Tribute"
+],
+"players": {
+"Abba Mania": {
+"spotify": {
+"id": "4TwMJALVYh6qkgm1KTZCwZ",
+"url": "https://open.spotify.com/artist/4TwMJALVYh6qkgm1KTZCwZ"
+},
+"youtube": {
+"publishedAt": "2022-04-09",
+"title": "ABBA Mania LIVE in Concert @ the Majestic Theater",
+"videoId": "oZdWFHtolyc"
+}
+},
+"The Abba Tribute": {
+"youtube": {
+"publishedAt": "2025-05-15",
+"title": "DANCING QUEEN - Cover by ABBA Tribute, Bjorn Again Australia - Sidney Myer Music Bowl Melbourne",
+"videoId": "Vir4-KrDn5M"
+}
+}
+},
+"lat": 48.8338529871934,
+"lon": 2.28435997026244,
+"is_music": true,
+"stale_since": null,
+"id": "3c7ce1f5b644",
+"first_seen": "2027-01-01"
 },
 {
 "title": "Moi dix Mois",
@@ -91619,6 +90961,54 @@
 "first_seen": "2026-12-10"
 },
 {
+"title": "OMEGA NEBULA",
+"date": "2027-11-05",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2444/omega-nebula/?of=23",
+"ticket_url": "https://cartelconcerts-billetterie.tickandlive.com/reserver/omega-nebula/162409",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2444.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "OMEGA NEBULA",
+"support": [],
+"players": {
+"OMEGA NEBULA": {
+"bandcamp": {
+"url": "https://omega-nebula.bandcamp.com",
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3012669481/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+},
+"spotify": {
+"id": "2iWJJEfxmQK1CZeWqjh4Xn",
+"url": "https://open.spotify.com/artist/2iWJJEfxmQK1CZeWqjh4Xn"
+},
+"youtube": {
+"videoId": "oEsIOHqwevg",
+"title": "OMEGA NEBULA  - 'Cleanse Of Energy' | Live @ Shambala | Chaiwallahs | 2023",
+"publishedAt": "2023-09-27"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "aeabaa02cc80",
+"first_seen": "2027-01-01"
+},
+{
 "title": "FELHUR X ANDRO",
 "date": "2027-11-05",
 "venue": "La Cigale",
@@ -92131,6 +91521,54 @@
 "first_seen": "2026-11-24"
 },
 {
+"title": "THX4CRYING",
+"date": "2027-11-23",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2436/thx4crying/?of=24",
+"ticket_url": "https://shotgun.live/events/thx-4-cryong-a-la-maroquinerie",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2436.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "THX4CRYING",
+"support": [],
+"players": {
+"THX4CRYING": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=4172049127/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://x-thx4crying-x.bandcamp.com"
+},
+"spotify": {
+"id": "0J0Cjv3dejTUnksQtxpZP9",
+"url": "https://open.spotify.com/artist/0J0Cjv3dejTUnksQtxpZP9"
+},
+"youtube": {
+"publishedAt": "2020-12-02",
+"title": "Thx4Crying - Le Concert",
+"videoId": "cUAWzTu6nxk"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "241fd0ae2325",
+"first_seen": "2027-01-01"
+},
+{
 "title": "ANA POPOVIC",
 "date": "2027-11-25",
 "venue": "Café de la Danse",
@@ -92430,6 +91868,114 @@
 "first_seen": "2026-11-12"
 },
 {
+"title": "LAURA COX",
+"date": "2027-12-02",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2428/laura-cox/?of=25",
+"ticket_url": "https://www.ticketmaster.fr/fr/manifestation/laura-cox-billet/idmanif/676295/idtier/10331237",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [
+"rock",
+"blues"
+],
+"genre_source": "llm",
+"subgenres": [
+"blues rock",
+"southern rock"
+],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2428.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "LAURA COX",
+"support": [],
+"players": {
+"LAURA COX": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2701351589/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://lauracox.bandcamp.com"
+},
+"spotify": {
+"id": "1Olw3LDdz2RWOLV491bG75",
+"url": "https://open.spotify.com/artist/1Olw3LDdz2RWOLV491bG75"
+},
+"youtube": {
+"publishedAt": "2020-09-02",
+"title": "Laura Cox – Full Show live, Rockpalast Festival l 2020 | Rockpalast",
+"videoId": "GxaPD-z9NxM"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "cf619b69ceaa",
+"first_seen": "2027-01-01"
+},
+{
+"title": "LAURA COX",
+"date": "2027-12-03",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2427/laura-cox/?of=26",
+"ticket_url": "https://www.ticketmaster.fr/fr/manifestation/laura-cox-billet/idmanif/676295/idtier/10331237",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [
+"rock",
+"blues"
+],
+"genre_source": "llm",
+"subgenres": [
+"blues rock",
+"southern rock"
+],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2427.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "LAURA COX",
+"support": [],
+"players": {
+"LAURA COX": {
+"bandcamp": {
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=2701351589/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://lauracox.bandcamp.com"
+},
+"spotify": {
+"id": "1Olw3LDdz2RWOLV491bG75",
+"url": "https://open.spotify.com/artist/1Olw3LDdz2RWOLV491bG75"
+},
+"youtube": {
+"publishedAt": "2020-09-02",
+"title": "Laura Cox – Full Show live, Rockpalast Festival l 2020 | Rockpalast",
+"videoId": "GxaPD-z9NxM"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "bcecf3d30772",
+"first_seen": "2027-01-01"
+},
+{
 "title": "Noël en chansons à Montmartre Enchanté",
 "date": "2027-12-04",
 "venue": "Square Jehan Rictus",
@@ -92594,6 +92140,49 @@
 "stale_since": null,
 "id": "239da55bcc56",
 "first_seen": "2026-12-16"
+},
+{
+"title": "STÉPHANE",
+"date": "2027-12-09",
+"venue": "La Maroquinerie",
+"venue_slug": "la-maroquinerie",
+"source": "maroquinerie",
+"time": "19:30",
+"url": "https://www.lamaroquinerie.fr/fr/agenda/view/2429/stephane/?of=27",
+"ticket_url": "https://www.ticketmaster.fr/fr/manifestation/stephane-billet/idmanif/678670",
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [
+"pop",
+"chanson"
+],
+"genre_source": "llm",
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.lamaroquinerie.fr/files/event_thumbnail_2429.png",
+"address": "23 rue Boyer, 75020 Paris",
+"area": "Ménilmontant",
+"headliner": "STÉPHANE",
+"support": [],
+"players": {
+"STÉPHANE": {
+"youtube": {
+"publishedAt": "2020-11-25",
+"title": "Underscope: Ouai Stéphane live @ Gaîté Lyrique",
+"videoId": "7lQzJbEgpYQ"
+}
+}
+},
+"lat": 48.8686,
+"lon": 2.3906,
+"is_music": true,
+"stale_since": null,
+"id": "29364af85578",
+"first_seen": "2027-01-01"
 },
 {
 "title": "Noël en chansons à Montmartre Enchanté",
@@ -92771,6 +92360,38 @@
 "stale_since": null,
 "id": "168b51565915",
 "first_seen": "2026-12-01"
+},
+{
+"title": "LA PROCHAINE FOIS QUE TU MORDRAS LA POUSSIERE",
+"date": "2027-12-18",
+"venue": "Le Trianon",
+"venue_slug": "le-trianon",
+"source": "trianon",
+"time": null,
+"url": "https://www.letrianon.fr/fr/programmation/la-prochaine-fois-que-tu-mordras-la-poussiere/",
+"ticket_url": null,
+"price": null,
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": null,
+"summary": null,
+"image": "https://www.letrianon.fr/wp-content/uploads/la-prochaine-fois-que-tu-morderas-la-poussiere-trianon.jpg",
+"address": "80 boulevard de Rochechouart, 75018 Paris",
+"area": "Pigalle",
+"headliner": "LA PROCHAINE FOIS QUE TU MORDRAS LA POUSSIERE",
+"support": [],
+"players": {},
+"lat": 48.8826,
+"lon": 2.3436,
+"is_music": false,
+"stale_since": null,
+"id": "a1fc7efd3652",
+"first_seen": "2027-01-01"
 },
 {
 "title": "Noël en chansons à Montmartre Enchanté",
