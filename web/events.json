@@ -1,6 +1,6 @@
 {
-"generated_at": "2027-01-01T13:07:46",
-"today": "2027-01-01",
+"generated_at": "2027-01-02T11:44:56",
+"today": "2027-01-02",
 "new_window_days": 7,
 "tags": [
 "rock",
@@ -1476,7 +1476,7 @@
 {
 "venue": "Paris open data (Que faire à Paris ?)",
 "ok": true,
-"count": 1414
+"count": 1405
 },
 {
 "venue": "Le Bataclan",
@@ -1546,7 +1546,7 @@
 {
 "venue": "Supersonic",
 "ok": false,
-"error": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-01&page=1"
+"error": "HTTP 404 for https://supersonic-club.fr/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-02&page=1"
 },
 {
 "venue": "Dernier Bar avant la Fin du Monde",
@@ -1561,57 +1561,57 @@
 {
 "venue": "Sunset / Sunside",
 "ok": true,
-"count": 148
+"count": 147
 },
 {
 "venue": "Accor Arena",
 "ok": false,
-"error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMH4s8hu83FgZ9uGKi, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 5): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXq3PsEvQ6wESYvtCHi, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "L'Olympia",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMHrzSwVoQzE73Q8fJ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXq4fWcS8i7TVb9UNWL, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Zénith Paris",
 "ok": false,
-"error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMJXvVaYMwFntf83Ty, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 103): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXq5jkdxyWU3HMY5cud, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Seine Musicale",
 "ok": false,
-"error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMKA8K6cPyAfZquQBQ, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 64): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXq6mGcHF2b1aogPNzR, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Plenitude Arena",
 "ok": false,
-"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMLHqTdESFxU1dnBhT, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXq7sFBpifMHig93TGM, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Alhambra",
 "ok": false,
-"error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMLzW7ZEEY3C2SpWcf, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 53): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXq8xj8PoqHDjbRFK9A, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Cabaret Sauvage",
 "ok": false,
-"error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMMcxV2SJhrtGdabTN, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 44): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqA3TxBwZrqpDizGJL, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Bellevilloise",
 "ok": false,
-"error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMNHthKqSoVjrYV4GY, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 58): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqB2zp3q5HvLZ9RniY, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Marbrerie",
 "ok": false,
-"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMNyZs3CBMwGr2JwUu, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqC6z8VdnTojDpqEbD, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Plan",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMPdW6YVemivUNCzge, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqD71si2teFwx9om8m, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "File7",
@@ -1621,568 +1621,155 @@
 {
 "venue": "Glazart",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMSarVGZYUgVgtfgh8, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqHvjFwKgyRUYEYx4f, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Machine du Moulin Rouge",
 "ok": false,
-"error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMTEJLHz3y8P3LPCwi, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 29): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqJvkjmqMLhU31imyT, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Duc des Lombards",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMTs116suveLjvGzhM, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqKw2xzT6a347rj6JZ, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Baiser Salé",
 "ok": false,
-"error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMUUxGSUf9udvysfzS, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 24): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqM1GrwUyXvvt1E1B7, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Centquatre",
 "ok": false,
-"error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMV8QQWMrVZbS27av6, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 18): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqMzoXysAhaZVFeyEV, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Petite Halle",
 "ok": false,
-"error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMVoaXPSCVoX52ZMjv, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 14): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqNzarsKQ6qXghSCTx, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Grand Rex",
 "ok": false,
-"error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMWSXUSHWHeySENRQz, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 78): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqPzcHHEw7DxXHjnfZ, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Mains d'Œuvres",
 "ok": false,
-"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMXABpZb62SvNSupWY, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqR4rPxWkEYPbSXHsL, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Badaboum",
 "ok": false,
-"error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMXneDanP8owhrDEJe, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 21): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqS67oMdtrmRbzgwz6, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Philharmonie de Paris",
 "ok": false,
-"error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMYRb7md2U5fP1PWZB, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 270): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqTkL7pQxXHhwSUnuo, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Trabendo",
 "ok": false,
-"error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMZ4nmFKmhRgRwCHWN, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 66): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqUwWxuTL7vbUow1to, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "FGO-Barbara",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMZhyjcLGp93MrPJAe, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqVx33f8BKfeCVpbmp, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Station - Gare des Mines",
 "ok": false,
-"error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMaLSL7gdLWkh5rAm6, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 11): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqX1nHNz1jAQS11iZ2, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Cirque Electrique",
 "ok": false,
-"error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMavQbqVEH7Si69DA4, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 33): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqYCUB3PHPpdnRM9zN, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Dame de Canton",
 "ok": false,
-"error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMbZMRN4aHGQ9ZDYGi, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 17): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqZFE8RNM5Qk8hYp7k, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Java",
 "ok": false,
-"error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMcBosEgLvT6zQrvZg, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 8): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqaFkHxeBEyt8JohWS, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "DOC",
 "ok": false,
-"error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMcomRpg5o4zbsR5g4, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 3): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqbFn2XSqwPBcJt2MB, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Bal Blomet",
 "ok": false,
-"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMdSDN3Bjhc9gZszpi, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 15): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqcKGneYvRvbLaja38, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Studio de l'Ermitage",
 "ok": false,
-"error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMe7eDpAFoGVjH6zdq, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 34): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqdPmEN92RC6zGGnxT, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Les Trois Baudets",
 "ok": false,
-"error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMer3kSGWTPsg5ZUMk, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 22): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqeUVvfPGtMFwwCafp, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le 360 Paris Music Factory",
 "ok": false,
-"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMfWV7ehLCCLHnPsuN, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqfW1ryo8BfcuWqcNt, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Triton",
 "ok": false,
-"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMgBfgRQXWBnb8c86T, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 38): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqgbVhQPhAdgr2Lh1i, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Dynamo de Banlieues Bleues",
 "ok": false,
-"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMgrbPCgPdrVwA3BxA, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 6): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqhc26W3QzoxRQ9QUn, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Canal 93",
 "ok": false,
-"error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMhVJQaV1taesctukp, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 1): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqicnN7XE1M2koNgWg, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Espace 1789",
 "ok": false,
-"error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMi8Vc7g79pkLXMNvc, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 37): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqjkkPWKVoth1xrBB1, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Gaîté Lyrique",
 "ok": false,
-"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMimwPBVRGStuVnqZ4, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 20): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqkwBwMvyd24GMoMrR, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "PopUp!",
 "ok": false,
-"error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMjScr4etmi2GvqR4u, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 63): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqmxTM5dux4aeNhUS8, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Le Truskel",
 "ok": false,
-"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMk74LiJkVEuvGtkYC, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 4): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqnyiqwSzQuL9tBvMa, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "Nouveau Casino",
 "ok": false,
-"error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMkimVPjbwfKBqoTHX, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 25): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqp7BsMD958GFVmWcr, path: /v1/messages, type: invalid_request_error)"
 },
 {
 "venue": "La Générale",
 "ok": false,
-"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibkMmLin2dR1p5kUs7vV, path: /v1/messages, type: invalid_request_error)"
+"error": "0 events parsed (was 9): Claude API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXqqBBArxuytAZEXCKs, path: /v1/messages, type: invalid_request_error)"
 }
 ],
 "events": [
-{
-"title": "Montmartre enchanté, créée par Veronica Antonelli, la seule voix féminine autorisée à Montmartre",
-"date": "2027-01-01",
-"venue": "Départ Place des Abbesses à la sortie du métro Abbesses",
-"venue_slug": "depart-place-des-abbesses-a-la-sortie-du-metro-abbesses",
-"source": "opendata",
-"time": "15:30",
-"url": "https://www.paris.fr/evenements/montmartre-enchante-37097",
-"ticket_url": "https://www.veronicaantonelli.com",
-"price": "payant",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Balade urbaine, Conférence",
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "Et si vous visitiez Montmartre en suivant les ailes de la cantatrice Veronica Antonelli ? Seule voix féminine autorisée de chanter dans les ruelles de Montmartre, c'est elle la créatrice de la visite chantée et commentée du quartier bohème de Paris.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2025/09/13/huge-e295287f26f8b7c5a6f0e468f6932215.jpeg",
-"address": "Place des Abbesses, 75018, Paris",
-"area": "18e",
-"headliner": "Montmartre enchanté",
-"support": [],
-"players": {},
-"lat": 48.8842764592082,
-"lon": 2.33871954749705,
-"is_music": false,
-"stale_since": null,
-"id": "9dc79317f062",
-"first_seen": "baseline"
-},
-{
-"title": "Grand Concert du Nouvel An",
-"date": "2027-01-01",
-"venue": "église St Philippe du Roule",
-"venue_slug": "eglise-st-philippe-du-roule",
-"source": "opendata",
-"time": "16:00",
-"url": "https://www.paris.fr/evenements/grand-concert-du-nouvel-an-127913",
-"ticket_url": "https://www.eventbrite.fr/e/2005134939581?aff=oddtdtcreator",
-"price": "Les Concerts Ne Sont Pas Gratuits Un Don Respectueux de 8€ p",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"classical"
-],
-"genre_source": "llm",
-"subgenres": [
-"strings",
-"new year concert"
-],
-"description": "par L’ensemble à Cordes avec Violon Solo « Les Virtuoses » & Soprano.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2025/09/10/huge-0b6d60640be8d2749fe242ed0f6c3ab1.jpg",
-"address": "154 rue du Fbg St Honoré, 75008, Paris",
-"area": "8e",
-"headliner": "Grand Concert du Nouvel An",
-"support": [],
-"players": {
-"Grand Concert du Nouvel An": {
-"youtube": {
-"publishedAt": "2012-10-16",
-"title": "GRAND CHINESE NEW YEAR CONCERT  (Le grand concert du Nouvel-An Chinois)",
-"videoId": "gQeBBCCP2Uo"
-}
-}
-},
-"lat": 48.8730779890311,
-"lon": 2.31037798445223,
-"is_music": true,
-"stale_since": null,
-"id": "2366c52a198b",
-"first_seen": "2026-11-21"
-},
-{
-"title": "Hommage à Wayne Shorter, John Coltrane & Art Blakey avec les Blakettes",
-"date": "2027-01-01",
-"venue": "Sunset / Sunside",
-"venue_slug": "sunset-sunside",
-"source": "tribe",
-"time": "18:00",
-"url": "https://www.sunset-sunside.com/concert/hommage-a-wayne-shorter-john-coltrane-art-blakey-avec-les-blakettes/",
-"ticket_url": null,
-"price": null,
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Entrée libre",
-"genres": [
-"jazz"
-],
-"genre_source": "venue",
-"subgenres": [],
-"description": "Concert à 18H / 20H / 22H. Ouverture des portes 30mm avant. Pas de réservations Consommation obligatoire A savoir : L’entrée est libre mais une consommation est obligatoire (première consommation majorée 7e). Pas de majoration pour la deuxième consommation. Consommations à partir de 5 euros",
-"summary": null,
-"image": "https://www.sunset-sunside.com/app/uploads/2026/11/Format-carre-9.webp",
-"address": "60 rue des Lombards, 75001 Paris",
-"area": "Châtelet",
-"headliner": "Hommage à Wayne Shorter",
-"support": [
-"John Coltrane & Art Blakey"
-],
-"players": {
-"Hommage à Wayne Shorter": {
-"youtube": {
-"publishedAt": "2022-03-29",
-"title": "Speak no Evil, extrait du concert hommage à Wayne Shorter du 15 février 2022",
-"videoId": "PePPE6mD7K8"
-}
-}
-},
-"lat": 48.8595,
-"lon": 2.3474,
-"is_music": true,
-"stale_since": null,
-"id": "dbaa0bc1bc20",
-"first_seen": "2026-11-06"
-},
-{
-"title": "Lisa Berri Quartet : “ODYSSÉE”",
-"date": "2027-01-01",
-"venue": "Le Baiser Salé",
-"venue_slug": "le-baiser-sale",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/lisa-berri-quartet-odyssee-130314",
-"ticket_url": "https://www.lebaisersale.com/fr/agenda/6246-lisa-berri-quartet-odyssee",
-"price": "Tarif réduit : 13 EUR Tarif en ligne : 28 EUR",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"jazz"
-],
-"genre_source": "llm",
-"subgenres": [
-"vocal jazz"
-],
-"description": "« Une Odyssée », celle de Lisa Berri, nous emmène parcourir les paysages intérieurs que traverse une vie",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-ddb6e73980aa99d6be2d913e40e2caf1.jpeg",
-"address": "58 Rue des Lombards, 75001, Paris",
-"area": "Châtelet",
-"headliner": "Lisa Berri Quartet",
-"support": [
-"“ODYSSÉE”"
-],
-"players": {
-"“ODYSSÉE”": {
-"bandcamp": {
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=2875783951/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
-"url": "https://odysseemusic.bandcamp.com"
-},
-"youtube": {
-"publishedAt": "2025-07-03",
-"title": "▶ Sur la route d'Odyssée Live   Reportage France 3   1ère partie",
-"videoId": "vvlpUMsx9dY"
-}
-}
-},
-"lat": 48.8598354,
-"lon": 2.3478728,
-"is_music": true,
-"stale_since": null,
-"id": "07ce35797b28",
-"first_seen": "2026-12-16"
-},
-{
-"title": "Ella Rabeson & Joyride trio, Jazz vocal au 38Riv Jazz Club",
-"date": "2027-01-01",
-"venue": "38Riv Jazz Club",
-"venue_slug": "38riv-jazz-club",
-"source": "opendata",
-"time": "19:30",
-"url": "https://www.paris.fr/evenements/ella-rabeson-joyride-trio-jazz-vocal-au-38riv-jazz-club-127470",
-"ticket_url": "https://38riv.com/concerts/ella-rabeson-joyride-trio",
-"price": "Tarif plein en ligne : 27€",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"jazz"
-],
-"genre_source": "llm",
-"subgenres": [
-"vocal jazz"
-],
-"description": "Jazz vocal - Ella Rabeson enchante par sa voix captivante, tandis que le Joyride Trio insuffle une énergie explosive, redéfinissant les frontières du jazz.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-c328a323024c19702b0b40b450f37ba9.jpg",
-"address": "38, rue de Rivoli, 75004, Paris",
-"area": "4e",
-"headliner": "Ella Rabeson & Joyride trio",
-"support": [
-"Jazz vocal"
-],
-"players": {
-"Jazz vocal": {
-"youtube": {
-"publishedAt": "2026-01-30",
-"title": "[playlist] Quiet Jazz Vocal 잔잔한 재즈 보컬 모음집 아날로그 사운드",
-"videoId": "zcfv29R3W4w"
-}
-}
-},
-"lat": 48.856427003097,
-"lon": 2.3564829781449,
-"is_music": true,
-"stale_since": null,
-"id": "02c67de123fe",
-"first_seen": "2026-11-13"
-},
-{
-"title": "Saint-Paul par Victor Hugo",
-"date": "2027-01-01",
-"venue": "Église Saint-Paul-Saint-Louis",
-"venue_slug": "eglise-saint-paul-saint-louis",
-"source": "opendata",
-"time": "19:30",
-"url": "https://www.paris.fr/evenements/saint-paul-par-victor-hugo-127758",
-"ticket_url": "https://luminiscence.com/paris/",
-"price": "Billet simple : 29€ Tarifs réduits : 23€ Étudiants et - de 2",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Spectacle musical",
-"genres": [
-"classical"
-],
-"genre_source": "llm",
-"subgenres": [
-"lecture musicale",
-"sacred music"
-],
-"description": "Pour Noël, Victor Hugo renaît sous les arches illuminées de l'église Saint-Paul-Saint-Louis.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/18/huge-19126da3837fef4e188801d46071d80c.jpg",
-"address": "99, rue Saint-Antoine, 75004, Paris",
-"area": "4e",
-"headliner": "Saint-Paul par Victor Hugo",
-"support": [],
-"players": {},
-"lat": 48.854759,
-"lon": 2.361743,
-"is_music": true,
-"stale_since": null,
-"id": "3259e43b7532",
-"first_seen": "2026-11-24"
-},
-{
-"title": "Jam Session Soul Funk ouverte à tous",
-"date": "2027-01-01",
-"venue": "Tennessee Bar",
-"venue_slug": "tennessee-bar",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/jam-session-soul-funk-ouverte-a-tous-126451",
-"ticket_url": "https://streetjam-paris.web.app",
-"price": "gratuit",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Spectacle musical",
-"genres": [
-"soul-rnb",
-"funk"
-],
-"genre_source": "llm",
-"subgenres": [],
-"description": "Deux fois par mois une jam session Funk Soul ouverte à tous et toutes, à Odéon et Denfert-Rochereau.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/10/22/huge-8dc0c960d58fca61061984fa0456793e.png",
-"address": "12, rue Mazet, 75005, Paris",
-"area": "5e",
-"headliner": "Jam Session Soul Funk ouverte à tous",
-"support": [],
-"players": {},
-"lat": 48.8537789922458,
-"lon": 2.339053983958,
-"is_music": true,
-"stale_since": null,
-"id": "3be8659b8c41",
-"first_seen": "baseline"
-},
-{
-"title": "Concert Gospel Hélios à l’Église Saint Philippe du Roule",
-"date": "2027-01-01",
-"venue": "Église Saint Philippe du Roule",
-"venue_slug": "eglise-saint-philippe-du-roule",
-"source": "opendata",
-"time": "20:45",
-"url": "https://www.paris.fr/evenements/concert-gospel-helios-a-l-eglise-saint-philippe-du-roule-109877",
-"ticket_url": "https://www.orchestrehelios.com/concerts",
-"price": "Prestige : 60 EUR Carré Or : 40 EUR Tarif Réduit (étudiants,",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Festival",
-"genres": [
-"soul-rnb"
-],
-"genre_source": "llm",
-"subgenres": [
-"gospel"
-],
-"description": "Grand concert de Gospel Hélios , ne le manquez pas",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/04/14/huge-4dac42af925838fbe47f35a0464ab8e7.jpeg",
-"address": "154 Rue du Faubourg Saint-Honoré, 75008, Paris",
-"area": "8e",
-"headliner": "Concert Gospel Hélios à l’Église Saint Philippe du Roule",
-"support": [],
-"players": {},
-"lat": 48.8731926,
-"lon": 2.3104281,
-"is_music": true,
-"stale_since": null,
-"id": "9cde232f16ea",
-"first_seen": "baseline"
-},
-{
-"title": "Gospel Hélios, profitez d'un concert à l’Église de Saint Philippe du Roule",
-"date": "2027-01-01",
-"venue": "Église Saint-Philippe-du-Roule",
-"venue_slug": "eglise-saint-philippe-du-roule",
-"source": "opendata",
-"time": "20:45",
-"url": "https://www.paris.fr/evenements/gospel-helios-profitez-d-un-concert-a-l-eglise-de-saint-philippe-du-roule-109846",
-"ticket_url": "https://www.orchestrehelios.com/concerts",
-"price": "De 20 à 60 euros.",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"soul-rnb"
-],
-"genre_source": "llm",
-"subgenres": [
-"gospel"
-],
-"description": "Ne manquez pas cette incroyable performance du chœur Gospel Hélios dirigé par Dominique Magloire, dans les prestigieuses Églises de Saint-Germain des Prés !",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2024/11/13/huge-c2ad1eaccab54092d52d436cc3ae7006.jpg",
-"address": "154, rue du Faubourg-Saint-Honoré, 75008, Paris",
-"area": "8e",
-"headliner": "Gospel Hélios",
-"support": [],
-"players": {
-"Gospel Hélios": {
-"youtube": {
-"publishedAt": "2026-04-10",
-"title": "Gospel Hélios – Live à l’Église de Saint-Germain-des-Prés",
-"videoId": "FAQ8ho1jHe4"
-}
-}
-},
-"lat": 48.873078,
-"lon": 2.310378,
-"is_music": true,
-"stale_since": null,
-"id": "55872b1bb247",
-"first_seen": "baseline"
-},
-{
-"title": "Je reviens te chanter",
-"date": "2027-01-01",
-"venue": "Théâtre Comédie Bastille",
-"venue_slug": "theatre-comedie-bastille",
-"source": "opendata",
-"time": "21:00",
-"url": "https://www.paris.fr/evenements/je-reviens-te-chanter-125320",
-"ticket_url": "https://comedie-bastille-billetterie.tickandlive.com/evenement/je-reviens-te-chanter",
-"price": "De 12,50 à 40 euros.",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Spectacle musical, Théâtre",
-"genres": [
-"chanson"
-],
-"genre_source": "llm",
-"subgenres": [
-"tour de chant"
-],
-"description": "Gilbert Becaud chanté et raconté par Pascal Zelcer.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/10/02/huge-97cab26ce923d5f305b112d8dae71824.jpg",
-"address": "5, rue Nicolas Appert, 75011, Paris",
-"area": "11e",
-"headliner": "Je reviens te chanter",
-"support": [],
-"players": {
-"Je reviens te chanter": {
-"youtube": {
-"publishedAt": "2026-11-20",
-"title": "[BANDE ANNONCE] - Je reviens te chanter",
-"videoId": "5MDs8FESYkE"
-}
-}
-},
-"lat": 48.8588409912115,
-"lon": 2.370225024582,
-"is_music": true,
-"stale_since": null,
-"id": "7a6cf30f9995",
-"first_seen": "baseline"
-},
 {
 "title": "Mario Ponce-Enrile raconte Frank Sinatra, Velours, velours",
 "date": "2027-01-02",
@@ -2784,7 +2371,7 @@
 "first_seen": "baseline"
 },
 {
-"title": "Ludivine Issambourg Quintet Hommage aux Head Hunters",
+"title": "Ludivine Issambourg Quintet « Tribute To The Headhunters »",
 "date": "2027-01-02",
 "venue": "Sunset / Sunside",
 "venue_slug": "sunset-sunside",
@@ -2807,14 +2394,14 @@
 "image": "https://www.sunset-sunside.com/app/uploads/2026/11/1-POCHETTE-ALBUM.webp",
 "address": "60 rue des Lombards, 75001 Paris",
 "area": "Châtelet",
-"headliner": "Ludivine Issambourg Quintet Hommage aux Head Hunters",
+"headliner": "Ludivine Issambourg Quintet « Tribute To The Headhunters »",
 "support": [],
 "players": {},
 "lat": 48.8595,
 "lon": 2.3474,
 "is_music": true,
 "stale_since": null,
-"id": "037656188527",
+"id": "acbe15408a24",
 "first_seen": "2026-11-20"
 },
 {
@@ -5262,7 +4849,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DAMIEN GILLARD",
@@ -6196,9 +5783,9 @@
 "venue_slug": "eglise-de-la-madeleine",
 "source": "opendata",
 "time": "20:00",
-"url": "https://www.paris.fr/evenements/les-4-saisons-de-vivaldi-ave-maria-concerto-de-mendelssohn-36800",
+"url": "https://www.paris.fr/evenements/les-4-saisons-de-vivaldi-ave-maria-concerto-de-mendelssohn-129550",
 "ticket_url": "https://www.orchestrehelios.com/concerts",
-"price": "De 20 à 60 euros.",
+"price": "Tarif Unique : 30 EUR Carré Or : 40 EUR Tarif Réduit (étudia",
 "free": false,
 "sold_out": false,
 "cancelled": false,
@@ -6213,7 +5800,7 @@
 ],
 "description": "Retrouvez la magie de la musique classique à travers ce concert réunissant les œuvres les plus célèbres du répertoire.",
 "summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2024/11/12/huge-40d18780a1c6b283ce3c2994c7de6dbd.jpg",
+"image": "https://cdn.paris.fr/qfapv4/2026/10/18/huge-bd5a032136f6273d61708c7b111af8c1.jpg",
 "address": "Place de la Madeleine, 75008, Paris",
 "area": "8e",
 "headliner": "Les 4 Saisons de Vivaldi",
@@ -6316,7 +5903,7 @@
 ],
 "description": null,
 "summary": "K-Reen, pionnière du R&B en France, donne son tout premier concert solo : après plus de 30 ans de carrière, elle y réunit ses plus grands succès, des invités surprises et des moments inédits.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/08/k-reen-cigale-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/08/k-reen-cigale-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "K-REEN",
@@ -11116,38 +10703,6 @@
 "first_seen": "2026-11-18"
 },
 {
-"title": "Milhaud… Scaramouche et Music-Hall",
-"date": "2027-01-13",
-"venue": "Théâtre du Châtelet",
-"venue_slug": "theatre-du-chatelet",
-"source": "opendata",
-"time": "20:00",
-"url": "https://www.paris.fr/evenements/milhaud-scaramouche-et-music-hall-128643",
-"ticket_url": "https://www.chatelet.com/programmation/26-27/scaramouche-et-music-hall/",
-"price": "payant",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "Concert des élèves de musique ancienne et pratiques historiques dans le cadre des stages d’insertion professionnelle « La pépinière du Concert Spirituel »",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-19d6c3e52bb5369f0127fd29fb595be1.jpg",
-"address": "1 place du Châtelet, 75001, Paris",
-"area": "1er",
-"headliner": "Milhaud… Scaramouche et Music-Hall",
-"support": [],
-"players": {},
-"lat": 48.8576140063152,
-"lon": 2.3467579588046,
-"is_music": true,
-"stale_since": null,
-"id": "ce21583dd8f0",
-"first_seen": "2026-12-04"
-},
-{
 "title": "SCARAMOUCHE ET MUSIC-HALL",
 "date": "2027-01-13",
 "venue": "Théâtre du Châtelet",
@@ -11183,6 +10738,38 @@
 "stale_since": null,
 "id": "62f87917928b",
 "first_seen": "2026-09-15"
+},
+{
+"title": "Milhaud… Scaramouche et Music-Hall",
+"date": "2027-01-13",
+"venue": "Théâtre du Châtelet",
+"venue_slug": "theatre-du-chatelet",
+"source": "opendata",
+"time": "20:00",
+"url": "https://www.paris.fr/evenements/milhaud-scaramouche-et-music-hall-128643",
+"ticket_url": "https://www.chatelet.com/programmation/26-27/scaramouche-et-music-hall/",
+"price": "payant",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Concert des élèves de musique ancienne et pratiques historiques dans le cadre des stages d’insertion professionnelle « La pépinière du Concert Spirituel »",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-19d6c3e52bb5369f0127fd29fb595be1.jpg",
+"address": "1 place du Châtelet, 75001, Paris",
+"area": "1er",
+"headliner": "Milhaud… Scaramouche et Music-Hall",
+"support": [],
+"players": {},
+"lat": 48.8576140063152,
+"lon": 2.3467579588046,
+"is_music": true,
+"stale_since": null,
+"id": "ce21583dd8f0",
+"first_seen": "2026-12-04"
 },
 {
 "title": "Si me ves ir con todo, es porque a la noche lloro • Performance de Baby Volcano",
@@ -12196,7 +11783,7 @@
 ],
 "description": null,
 "summary": "Heaven Sam, DJ et artiste-performer de la scène afro, architecte du mouvement Afro Disco et créateur du phénomène SKALALA, investit La Cigale pour son show « The Afrodisco Experience », présenté comme une expérience sensorielle totale.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/650x650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/650x650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "HEAVEN SAM",
@@ -13277,7 +12864,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Après plus de 100 dates sur les routes de France, la jeune artiste Dinaa présente un show sublimé à La Cigale, où sa voix soul raconte ses expériences personnelles entre mélancolie et résilience.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/01/650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/01/650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DINAA",
@@ -15455,7 +15042,7 @@
 ],
 "description": null,
 "summary": "Concert du rappeur et auteur-interprète parisien DMA, entre rap introspectif et mélodie, qui défend son album CŒUR DE LION dans un live intense et habité.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-affiche-vierge-dma-la-cigale-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-affiche-vierge-dma-la-cigale-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DMA",
@@ -17846,7 +17433,7 @@
 ],
 "description": null,
 "summary": "Le saxophoniste Léon Phal, figure de la nouvelle scène jazz européenne, défend son quatrième album Bodies & Ideas, entre jazz, groove et électronique, accompagné de Gauthier Toux, Zacharie Ksyk, Rémi Bouyssière et Arthur Alard pour un live dansant et intense.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/format-site-phal-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/format-site-phal-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LÉON PHAL",
@@ -18421,38 +18008,6 @@
 "first_seen": "2026-11-24"
 },
 {
-"title": "Il fait noir, enfant, voleur d'étincelles",
-"date": "2027-01-20",
-"venue": "Bibliothèque Valeyre",
-"venue_slug": "bibliotheque-valeyre",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/enfant-voleur-d-etincelles-126555",
-"ticket_url": null,
-"price": "gratuit",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "À l’occasion des Nuits de la lecture, les jeunes élèves du Conservatoire Nadia et Lili Boulanger invitent petits et grands à un voyage sensible au cœur de l’imaginaire. Entre récits, poésie et musique, les mots et les sons se répondent pour faire naître des paysages intérieurs et réveiller les souvenirs de l’enfance.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-d1bb92c0cf36ce456a451d3683dbc933.png",
-"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
-"area": "9e",
-"headliner": "Il fait noir",
-"support": [],
-"players": {},
-"lat": 48.877975,
-"lon": 2.34501,
-"is_music": false,
-"stale_since": null,
-"id": "63840df72d0f",
-"first_seen": "2026-10-27"
-},
-{
 "title": "Nuit de la lecture : Il fait noir, enfant, voleur d'étincelles",
 "date": "2027-01-20",
 "venue": "Bibliothèque Valeyre",
@@ -18487,6 +18042,38 @@
 "stale_since": null,
 "id": "d7184d132dcf",
 "first_seen": "2026-11-25"
+},
+{
+"title": "Il fait noir, enfant, voleur d'étincelles",
+"date": "2027-01-20",
+"venue": "Bibliothèque Valeyre",
+"venue_slug": "bibliotheque-valeyre",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/enfant-voleur-d-etincelles-126555",
+"ticket_url": null,
+"price": "gratuit",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "À l’occasion des Nuits de la lecture, les jeunes élèves du Conservatoire Nadia et Lili Boulanger invitent petits et grands à un voyage sensible au cœur de l’imaginaire. Entre récits, poésie et musique, les mots et les sons se répondent pour faire naître des paysages intérieurs et réveiller les souvenirs de l’enfance.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-d1bb92c0cf36ce456a451d3683dbc933.png",
+"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
+"area": "9e",
+"headliner": "Il fait noir",
+"support": [],
+"players": {},
+"lat": 48.877975,
+"lon": 2.34501,
+"is_music": false,
+"stale_since": null,
+"id": "63840df72d0f",
+"first_seen": "2026-10-27"
 },
 {
 "title": "BJAM : jam baroque",
@@ -19151,7 +18738,7 @@
 ],
 "description": null,
 "summary": "MICO, artiste alt-pop-rock philippino-canadien révélé par l'EP Internet hometown hero puis l'album When the lights turn on, est de passage à Paris dans le cadre de sa tournée IN:BETWEEN, entre nostalgie pop-punk, alt-pop moderne et hyperpop.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/mico-milwaukee-9.28-40-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/mico-milwaukee-9.28-40-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MICO",
@@ -20500,7 +20087,7 @@
 ],
 "description": null,
 "summary": "Brothers in Band rend hommage à Dire Straits avec The Very Best of Dire Straits, un spectacle qui parcourt les grandes périodes du groupe de Mark Knopfler et ses titres emblématiques comme « Sultans of Swing », « Money for Nothing » ou « Brothers in Arms », dans le respect des arrangements d'origine.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/dire-straits-bib-la-cigale-650x650px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/dire-straits-bib-la-cigale-650x650px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "bROTHERS iN bAND",
@@ -21810,7 +21397,7 @@
 ],
 "description": "LOGICALTRAMP ravive avec éclat l’esprit de Supertramp : un hommage authentique, soutenu par les membres historiques, pour replonger dans des titres légendaires au charme intact. Un voyage musical fidèle, brillant & intensément Supertramp.",
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/logicaltramp-la-cigale-650x650px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/logicaltramp-la-cigale-650x650px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LOGICALTRAMP",
@@ -23430,7 +23017,7 @@
 ],
 "description": "Après le succès sans précédent de leurs spectacles à travers toute l'Europe, \"LeNoise\" arrive enfin en France grâce au CONCERT EXTRAORDINAIRE, afin de combler les fans de Neil Young qui pourront revivre sur scène les versions originales plus vraies que nature, de ses plus grands classiques.",
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/le-noise-la-cigale-650x650px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/le-noise-la-cigale-650x650px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LENOISE",
@@ -24635,7 +24222,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/06/hl-tour-press-pic-scaled-e1782220099550-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/06/hl-tour-press-pic-scaled-e1782220099550-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DAN & PHIL",
@@ -25084,51 +24671,6 @@
 "first_seen": "baseline"
 },
 {
-"title": "Bettina Martinez Trio en concert au 38Riv Jazz Club",
-"date": "2027-01-25",
-"venue": "38Riv Jazz Club",
-"venue_slug": "38riv-jazz-club",
-"source": "opendata",
-"time": "19:30",
-"url": "https://www.paris.fr/evenements/bettina-martinez-trio-en-concert-au-38riv-jazz-club-128062",
-"ticket_url": "https://38riv.com/concerts/bettina-martinez-trio",
-"price": "Tarif plein en ligne : 24€",
-"free": false,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": null,
-"genres": [
-"jazz"
-],
-"genre_source": "llm",
-"subgenres": [
-"contemporary jazz",
-"piano trio"
-],
-"description": "Jazz contemporain - Avec une influence sonore puisée chez les grands du genre, le Bettina Martinez Trio promet une expérience musicale riche et captivante sur la scène parisienne.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-609bf24514ae8858f72789140489e05e.jpg",
-"address": "38, rue de Rivoli, 75004, Paris",
-"area": "4e",
-"headliner": "Bettina Martinez Trio",
-"support": [],
-"players": {
-"Bettina Martinez Trio": {
-"youtube": {
-"publishedAt": "2025-11-02",
-"title": "STONE - Bettina Martinez Trio",
-"videoId": "obILdgB3sgA"
-}
-}
-},
-"lat": 48.856427003097,
-"lon": 2.3564829781449,
-"is_music": true,
-"stale_since": null,
-"id": "1689d598e324",
-"first_seen": "2026-11-24"
-},
-{
 "title": "Flora de Geus, Jazz vocal au 38Riv Jazz Club",
 "date": "2027-01-25",
 "venue": "38Riv Jazz Club",
@@ -25186,6 +24728,51 @@
 "stale_since": null,
 "id": "2f7414ecd897",
 "first_seen": "2026-12-31"
+},
+{
+"title": "Bettina Martinez Trio en concert au 38Riv Jazz Club",
+"date": "2027-01-25",
+"venue": "38Riv Jazz Club",
+"venue_slug": "38riv-jazz-club",
+"source": "opendata",
+"time": "19:30",
+"url": "https://www.paris.fr/evenements/bettina-martinez-trio-en-concert-au-38riv-jazz-club-128062",
+"ticket_url": "https://38riv.com/concerts/bettina-martinez-trio",
+"price": "Tarif plein en ligne : 24€",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": null,
+"genres": [
+"jazz"
+],
+"genre_source": "llm",
+"subgenres": [
+"contemporary jazz",
+"piano trio"
+],
+"description": "Jazz contemporain - Avec une influence sonore puisée chez les grands du genre, le Bettina Martinez Trio promet une expérience musicale riche et captivante sur la scène parisienne.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-609bf24514ae8858f72789140489e05e.jpg",
+"address": "38, rue de Rivoli, 75004, Paris",
+"area": "4e",
+"headliner": "Bettina Martinez Trio",
+"support": [],
+"players": {
+"Bettina Martinez Trio": {
+"youtube": {
+"publishedAt": "2025-11-02",
+"title": "STONE - Bettina Martinez Trio",
+"videoId": "obILdgB3sgA"
+}
+}
+},
+"lat": 48.856427003097,
+"lon": 2.3564829781449,
+"is_music": true,
+"stale_since": null,
+"id": "1689d598e324",
+"first_seen": "2026-11-24"
 },
 {
 "title": "Hommage à Bennie Golson avec les Blakettes + Jam Session",
@@ -26062,7 +25649,7 @@
 ],
 "description": null,
 "summary": "Concert pop de Pi Ja Ma, alias Pauline de Tarragon, autour de son nouvel album « Magnetofille », pour une « Pi Ja Ma party » mêlant douceur, humour et poésie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/01/visuel_pi-ja-ma-la-cigale-2-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/01/visuel_pi-ja-ma-la-cigale-2-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PI JA MA",
@@ -27359,7 +26946,7 @@
 ],
 "description": null,
 "summary": "Le groupe rock britannique Editors est en tournée après son single « Call It In », premier morceau depuis l'album EBM, qui annonce un nouveau chapitre pour la formation menée par Tom Smith.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/editors-2026by-rahi-rezvani-first-press-shot-600x399.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/editors-2026by-rahi-rezvani-first-press-shot-600x399.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "EDITORS",
@@ -29611,7 +29198,7 @@
 ],
 "description": null,
 "summary": "Concert de rap du artiste Sean, dans le cadre de sa tournée « tfkpourlafindumonde? ».",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/©erwan-blaszka-1038304-600x600.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/©erwan-blaszka-1038304-600x600.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "SEAN",
@@ -31290,7 +30877,7 @@
 ],
 "description": null,
 "summary": "Resolve donne son plus gros concert parisien en tête d'affiche, dans un registre metal puissant mêlant mélodies accrocheuses et intensité émotionnelle, avec Spleen en première partie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/resolve-2026-aurelien-mariat-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/resolve-2026-aurelien-mariat-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RESOLVE",
@@ -37240,7 +36827,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/pinpon-cigale2-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/pinpon-cigale2-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RÊVES",
@@ -41939,7 +41526,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-17-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-17-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FOREVER MUSIC",
@@ -42812,7 +42399,7 @@
 ],
 "description": null,
 "summary": "Le trio britannique The Molotovs, mené par Matt et Issey Cartlidge avec le batteur Noah Riley, défend son premier album Wasted On Youth. Un rock live et énergique mêlant new wave, punk et indie, avec une esthétique inspirée de la culture mod.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/the-molotovs-photo-promo-credit_-rankin-480x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/the-molotovs-photo-promo-credit_-rankin-480x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THE MOLOTOVS",
@@ -43298,7 +42885,7 @@
 ],
 "description": null,
 "summary": "Le quatuor canadien de hard rock Theory of a Deadman revient à La Cigale avec « The Barricade Tour », en défense de son EP « Funeral Songs Vol. 1 » qui renoue avec un heavy rock brut, énergique et accrocheur.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/format-site-theory-of-a-deadman-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THEORY OF A DEADMAN",
@@ -46394,7 +45981,7 @@
 ],
 "description": null,
 "summary": "Le trio berlinois d'électro Klangphonics défend son nouvel album « Zest », écrit par Maxl Walmsley-Pledl, avec des collaborations (Anna Metko, BRØR, LUCIE, The Bros. Landreth) et une production entre house et techno. Leur nouveau spectacle est conçu comme une rencontre entre l'expérience du concert et celle du club.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/1_1_klang_press-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/1_1_klang_press-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "KLANGPHONICS",
@@ -51623,7 +51210,7 @@
 ],
 "description": null,
 "summary": "La chanteuse portugaise Cristina Branco célèbre 30 ans de carrière, entre fado traditionnel, poésie et influences jazz, accompagnée de Bernardo Couto à la guitare portugaise, Bernardo Moreira à la contrebasse et Luís Figueiredo au piano.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/cristina_brancofado1_@augusto_brazio-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/cristina_brancofado1_@augusto_brazio-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "CRISTINA BRANCO",
@@ -52089,7 +51676,7 @@
 ],
 "description": null,
 "summary": "Le compositeur et producteur danois Anders Trentemøller livre un live en groupe mêlant post-rock, électronica, shoegaze et dark wave, entre atmosphères cinématographiques et climax sonores.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/trente_2026_credit_jj-345x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/trente_2026_credit_jj-345x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "TRENTEMØLLER",
@@ -53320,7 +52907,7 @@
 ],
 "description": null,
 "summary": "Le groupe britannique Palace revient à Paris pour défendre Ox, son cinquième album enregistré à Deptford avec Adam Jaffrey, aux couleurs organiques et americana inspirées de The Band ou Townes Van Zandt.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/credit-adrian-lee-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/credit-adrian-lee-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PALACE",
@@ -54241,7 +53828,7 @@
 ],
 "description": "Delco music présente Loa Mercury à La Cigale (Paris), le 6 mars 2027 à 20 h.",
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/01/loa@lacigale_650x650.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/01/loa@lacigale_650x650.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LOA MERCURY",
@@ -54982,7 +54569,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Philippe Manoeuvre, figure du journalisme rock, monte sur scène pour la première fois avec « Un enfant du rock », un spectacle mêlant musique, nostalgie, émotion et humour autour d'une époque révolue.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/manoeuvre-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/manoeuvre-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PHILIPPE MANOEUVRE",
@@ -55342,7 +54929,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-10-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-10-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "Match d’Impro Pro",
@@ -55793,7 +55380,7 @@
 ],
 "description": null,
 "summary": "Le chanteur bruxellois Noé Preszow, auteur-compositeur de chanson française, vient présenter sur scène les titres de son troisième album.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650_cigale-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650_cigale-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NOÉ PRESZOW",
@@ -56445,7 +56032,7 @@
 ],
 "description": null,
 "summary": "Lancelot revient sur scène après son EP Curriculum Vitae, son single Madame et son dernier morceau Guéri, une pop française nostalgique et teintée d'humour sur les tourments amoureux.",
-"image": "https://lacigale.fr/wp-content/uploads/2025/04/lancelot_1000x1000_chugolardenet-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2025/04/lancelot_1000x1000_chugolardenet-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LANCELOT",
@@ -57277,6 +56864,38 @@
 "first_seen": "baseline"
 },
 {
+"title": "Montmartre enchanté, créée par Veronica Antonelli, la seule voix féminine autorisée à Montmartre",
+"date": "2027-03-12",
+"venue": "Départ Place des Abbesses à la sortie du métro Abbesses",
+"venue_slug": "depart-place-des-abbesses-a-la-sortie-du-metro-abbesses",
+"source": "opendata",
+"time": "15:30",
+"url": "https://www.paris.fr/evenements/montmartre-enchante-37097",
+"ticket_url": "https://www.veronicaantonelli.com",
+"price": "payant",
+"free": false,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Balade urbaine, Conférence",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Et si vous visitiez Montmartre en suivant les ailes de la cantatrice Veronica Antonelli ? Seule voix féminine autorisée de chanter dans les ruelles de Montmartre, c'est elle la créatrice de la visite chantée et commentée du quartier bohème de Paris.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2025/09/13/huge-e295287f26f8b7c5a6f0e468f6932215.jpeg",
+"address": "Place des Abbesses, 75018, Paris",
+"area": "18e",
+"headliner": "Montmartre enchanté",
+"support": [],
+"players": {},
+"lat": 48.8842764592082,
+"lon": 2.33871954749705,
+"is_music": false,
+"stale_since": null,
+"id": "c8cc0af10db3",
+"first_seen": "2027-01-02"
+},
+{
 "title": "Musiques à réaction 18.1",
 "date": "2027-03-12",
 "venue": "Conservatoire à rayonnement régional de Paris - Ida Rubinstein",
@@ -57606,7 +57225,7 @@
 ],
 "description": null,
 "summary": "Blanco White, projet solo du Londonien Josh Edwards, mêle guitare flamenco, charango et musique andalouse et latino à ses influences folk anglo-saxonnes, dans le sillage de son album Tarifa.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/blanco-white-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/blanco-white-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "BLANCO WHITE",
@@ -58080,9 +57699,9 @@
 "venue_slug": "bibliotheque-valeyre",
 "source": "opendata",
 "time": "11:00",
-"url": "https://www.paris.fr/evenements/dialogue-slave-sofia-goubaidoulina-svetlana-alexievitch-128272",
+"url": "https://www.paris.fr/evenements/dialogue-slave-sofia-goubaidoulina-svetlana-alexievitch-126641",
 "ticket_url": null,
-"price": "Vous pouvez suivre toutes nos activités sur le compte Instag",
+"price": "gratuit",
 "free": true,
 "sold_out": false,
 "cancelled": false,
@@ -58095,9 +57714,9 @@
 "contemporary classical",
 "chamber music"
 ],
-"description": "Comment la musique et les mots peuvent ils raconter l’Histoire ? À travers la rencontre entre la Sonate pour deux bassons de Sofia Goubaïdoulina et les témoignages recueillis par Svetlana Alexievitch, ce spectacle tisse un récit où création artistique et mémoire collective se répondent avec une rare intensité.",
+"description": "Comment la musique et les mots peuvent-ils raconter l’Histoire ? À travers la rencontre entre la Sonate pour deux bassons de Sofia Goubaïdoulina et les témoignages recueillis par Svetlana Alexievitch, ce spectacle tisse un récit où création artistique et mémoire collective se répondent avec une rare intensité.",
 "summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-75eb31ee91547529b57bca82fefc27ad.jpg",
+"image": "https://cdn.paris.fr/qfapv4/2026/10/27/huge-310d6262c313c2cc67965576eaa009d7.png",
 "address": "24 rue Marguerite de Rochechouart, 75009, Paris",
 "area": "9e",
 "headliner": "Dialogue slave",
@@ -58472,7 +58091,7 @@
 ],
 "description": null,
 "summary": "Retour sur scène d'Assassin, groupe mythique du hip-hop français mené par Rockin' Squat, pionnier d'un rap conscient et engagé produit en indépendance.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/03/2_1080x1350-assassin-la-cigale-c-sixtine-raider-480x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/03/2_1080x1350-assassin-la-cigale-c-sixtine-raider-480x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ASSASSIN",
@@ -60191,7 +59810,7 @@
 ],
 "description": null,
 "summary": "Cali présente « Caliciuri », nouvel album et nouveau spectacle de chanson française, dans un concert placé sous le signe de la proximité et du partage avec le public.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/cali_cigale_site-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/cali_cigale_site-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "CALI",
@@ -60905,7 +60524,7 @@
 ],
 "description": null,
 "summary": "Joyce Jonathan présente sur scène « De justesse », son sixième album personnel qu'elle a produit elle-même, évoquant amour, séparation, maternité et reconstruction, en alternant nouvelles chansons et titres emblématiques.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/1080x1080-neutre-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/1080x1080-neutre-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JOYCE JONATHAN",
@@ -61643,7 +61262,7 @@
 ],
 "description": null,
 "summary": "Le rappeur Asfar Shamsi est en concert, après des dates complètes à La Boule Noire et à La Maroquinerie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/02/cigale4-480x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/02/cigale4-480x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ASFAR SHAMSI",
@@ -62382,7 +62001,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/madam-credit-boby-1-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/madam-credit-boby-1-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MADAM",
@@ -63160,7 +62779,7 @@
 ],
 "description": null,
 "summary": "Auteur-compositeur-interprète et producteur inclassable, CHATON revient à La Cigale avec son univers à la croisée de la chanson, du dub et de l'électro, dans des concerts intimes où il se livre seul sur scène, parfois accompagné de ses enfants.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/650-x-650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/650-x-650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "CHATON",
@@ -64330,7 +63949,7 @@
 ],
 "description": null,
 "summary": "Jäde, autrice-compositrice-productrice à la croisée du R'n'B, de la pop et du rap, prolonge son album « Les Malheurs de Jäde » et son EP « Sexe & the City » avec une nouvelle ère plus pop et électronique ouverte par le single « Mon Sac ».",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/sans-titre-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/sans-titre-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JÄDE",
@@ -64792,7 +64411,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Dominique A défend sur scène « Spirales », son quinzième album studio, à l'esthétique plus brute et plus rock, aux textes autobiographiques et universels.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/650x650-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/650x650-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DOMINIQUE A",
@@ -65022,40 +64641,6 @@
 "first_seen": "2026-11-25"
 },
 {
-"title": "Printemps des poètes : Poésie en mouvement",
-"date": "2027-03-25",
-"venue": "Bibliothèque Valeyre",
-"venue_slug": "bibliotheque-valeyre",
-"source": "opendata",
-"time": "19:00",
-"url": "https://www.paris.fr/evenements/printemps-des-poetes-poesie-en-mouvement-128268",
-"ticket_url": null,
-"price": "Réservation conseillée par téléphone, courriel ou sur place.",
-"free": true,
-"sold_out": false,
-"cancelled": false,
-"raw_genre": "Littérature, Théâtre",
-"genres": [],
-"genre_source": null,
-"subgenres": [],
-"description": "Dans le cadre du Printemps des Poètes, élèves musiciens et comédiens unissent leurs talents autour d’un programme où les vers, les sonorités et les émotions se croisent. Une célébration de la poésie comme espace de création, et de partage.",
-"summary": null,
-"image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-70c6bfb6613bf7359db42c10410c288a.jpg",
-"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
-"area": "9e",
-"headliner": "Printemps des poètes",
-"support": [
-"Poésie en mouvement"
-],
-"players": {},
-"lat": 48.877975,
-"lon": 2.34501,
-"is_music": false,
-"stale_since": null,
-"id": "e35d79da5984",
-"first_seen": "2026-11-26"
-},
-{
 "title": "Poésie en mouvement",
 "date": "2027-03-25",
 "venue": "Bibliothèque Valeyre",
@@ -65090,6 +64675,40 @@
 "stale_since": null,
 "id": "139b2da1719f",
 "first_seen": "2026-10-29"
+},
+{
+"title": "Printemps des poètes : Poésie en mouvement",
+"date": "2027-03-25",
+"venue": "Bibliothèque Valeyre",
+"venue_slug": "bibliotheque-valeyre",
+"source": "opendata",
+"time": "19:00",
+"url": "https://www.paris.fr/evenements/printemps-des-poetes-poesie-en-mouvement-128268",
+"ticket_url": null,
+"price": "Réservation conseillée par téléphone, courriel ou sur place.",
+"free": true,
+"sold_out": false,
+"cancelled": false,
+"raw_genre": "Littérature, Théâtre",
+"genres": [],
+"genre_source": null,
+"subgenres": [],
+"description": "Dans le cadre du Printemps des Poètes, élèves musiciens et comédiens unissent leurs talents autour d’un programme où les vers, les sonorités et les émotions se croisent. Une célébration de la poésie comme espace de création, et de partage.",
+"summary": null,
+"image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-70c6bfb6613bf7359db42c10410c288a.jpg",
+"address": "24 rue Marguerite de Rochechouart, 75009, Paris",
+"area": "9e",
+"headliner": "Printemps des poètes",
+"support": [
+"Poésie en mouvement"
+],
+"players": {},
+"lat": 48.877975,
+"lon": 2.34501,
+"is_music": false,
+"stale_since": null,
+"id": "e35d79da5984",
+"first_seen": "2026-11-26"
 },
 {
 "title": "Concert intimiste Paris 17",
@@ -66543,7 +66162,7 @@
 ],
 "description": null,
 "summary": "Colonel Reyel célèbre les 16 ans de son album « Au rapport », qui a marqué la pop urbaine française, en reprenant ses titres emblématiques comme « Celui », « Aurélie » ou « Toutes les nuits ».",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/colonel-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/colonel-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "COLONEL REYEL",
@@ -66975,7 +66594,7 @@
 ],
 "description": null,
 "summary": "Hervé Salters, alias General Elektriks, présente sa soul funk nourrie de musiques afro-américaines (funk, soul, hip-hop, jazz) et portée par son jeu de claviers, à l'occasion d'un septième album. Entouré de Jessie Chaton, Guillaume Lantonnet, Toma Milteau et Eric Starczan, il réarrange ses morceaux pour un show live sans laptop.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/ge-600x600-1.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/ge-600x600-1.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "General Elektriks",
@@ -68171,7 +67790,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/oria650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/oria650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ORIA",
@@ -68594,7 +68213,7 @@
 ],
 "description": null,
 "summary": "Le trio réunionnais PLL (Power Love Life), composé de Lil King, S.G et Luidgi, mêle dancehall, shatta, afro-caribéen et musiques urbaines. Le groupe, connu pour les titres Shattiment, Maya ou Roulman, joue pour la première fois à La Cigale.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/07/p.l.l-hd-©tony-600x400.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/07/p.l.l-hd-©tony-600x400.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "P.L.L",
@@ -70115,7 +69734,7 @@
 ],
 "description": null,
 "summary": "STARSEED'Z, girl group français formé de Léa, Kalee, Kanya et Nana, présente son ECLIPSE TOUR : des compositions originales aux influences K-pop portées par des performances vocales et des chorégraphies millimétrées.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/sublime_groupe-1800x1800px-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/sublime_groupe-1800x1800px-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "STARSEED’Z",
@@ -71794,7 +71413,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/ranelle_lacigale_650x650_fond-noir_credit-@sonianayass-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/ranelle_lacigale_650x650_fond-noir_credit-@sonianayass-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RANELLE BROWN",
@@ -72063,7 +71682,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/visu-cigale-650x650-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/visu-cigale-650x650-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LUSHE",
@@ -72209,7 +71828,7 @@
 ],
 "description": null,
 "summary": "Premier concert parisien de Ntaba 2 London, artiste afro-urbaine et danseuse de formation incarnant une nouvelle génération féminine du ndombolo moderne, entre tradition congolaise et sonorités afro contemporaines.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-8-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-8-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NTABA 2 LONDON",
@@ -72713,7 +72332,7 @@
 ],
 "description": null,
 "summary": "Le Duo Jatekok (Adélaïde Panaget et Naïri Badal) présente « Rammstein on the beach », un concert hybride mis en scène par David Gauchard qui fait dialoguer l'univers rock de Rammstein, avec lequel les pianistes ont tourné, et la musique minimaliste de Monk, Adams et Glass.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-ctina-dubrovsky-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-ctina-dubrovsky-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DUO JATEKOK",
@@ -73013,7 +72632,7 @@
 ],
 "description": null,
 "summary": "Le rappeur Django défend son album LAZAR, prolongeant un univers introspectif et mélancolique entre emo-rap, noirceur de la drill et mélodies autotunées.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/django-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/django-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DJANGO",
@@ -73774,7 +73393,7 @@
 ],
 "description": null,
 "summary": "Juste Shani, voix montante du rap français révélée par son EP « Diamant Noir » et ses vidéos virales, monte sur la scène de La Cigale après avoir rempli la Gaîté Lyrique.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-justeshani-cigale-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/04/650x650-justeshani-cigale-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JUSTE SHANI",
@@ -73992,7 +73611,7 @@
 ],
 "description": null,
 "summary": "Nouvelle Vague présente son septième album, entièrement consacré aux reprises de Depeche Mode : treize titres emblématiques réinterprétés par de nouvelles voix et enregistrés à Rio avec des musiciens brésiliens.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/nouvelle-vague-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/nouvelle-vague-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NOUVELLE VAGUE",
@@ -74497,7 +74116,7 @@
 ],
 "description": null,
 "summary": "La Yegros, figure de la nu-cumbia et des musiques globales, défend son album « HAZ » mêlant folklore latino-américain, reggae, ska et électro, dans un show live survolté.",
-"image": "https://lacigale.fr/wp-content/uploads/2023/03/1080x1080_sansecri-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2023/03/1080x1080_sansecri-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LA YEGROS",
@@ -75054,7 +74673,7 @@
 ],
 "description": null,
 "summary": "The Odds, groupe français de pop-rock formé en 2021 et révélé par les EP « Danse Animale » et « Kids » ainsi que le titre « Gabriella », présente son pop-rock moderne et dansant sur scène.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THE ODDS",
@@ -76393,7 +76012,7 @@
 ],
 "description": null,
 "summary": "Le trio strasbourgeois Emile Londonien — Nils Boyny (claviers), Théodore Eristoff (basse) et Matthieu Drago (batterie) — issu du collectif Omezis, propose un jazz nourri de la scène britannique et de culture clubbing. Après les albums Legacy et Inwards, le groupe élargit son univers vers le R&B et la house moderne.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/c-ambre-savagnac-1-338x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/c-ambre-savagnac-1-338x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "EMILE LONDONIEN",
@@ -76705,7 +76324,7 @@
 ],
 "description": null,
 "summary": "Mélissa Laveaux présente en live son album « At my softest, I am most dangerous », une pop indé aux guitares électriques en fingerpicking psychédélique, avec un travail marqué sur la voix et les chœurs.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/05/melissa-laveaux-cigale-650x650-v2-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/05/melissa-laveaux-cigale-650x650-v2-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MÉLISSA LAVEAUX",
@@ -77430,7 +77049,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-px-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/1800x1800-px-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PHILIPPINE LAVREY",
@@ -78586,7 +78205,7 @@
 ],
 "description": null,
 "summary": "Le chanteur Séverin défend sur scène son nouvel album « Tout est vrai », enregistré sur l'île de Wight, entouré de ses musiciens complices et d'invités surprises.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/07/visuel-neutre-severin-650x650px-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/07/visuel-neutre-severin-650x650px-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "SEVERIN",
@@ -78762,7 +78381,7 @@
 "subgenres": [],
 "description": null,
 "summary": "Révélée par la Star Academy, Anouk, 21 ans, lance sa première tournée après son premier titre Ta peau. Elle défend une pop intime et contrastée, dans la lignée d'Olivia Rodrigo ou Gracie Abrams.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/anouk-©ghalia-kriaa-1080x1350-1-e1793724305808-600x449.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/anouk-©ghalia-kriaa-1080x1350-1-e1793724305808-600x449.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ANOUK",
@@ -80497,7 +80116,7 @@
 ],
 "description": null,
 "summary": "Manon Lisa, révélée sur les réseaux pour ses textes engagés et son flow percutant après les titres « Le Petit Pêcheur » et « Jeune Demoiselle », se produit avec ses trois musiciennes. Un concert de chanson/pop française annoncé comme émouvant, puissant et intense.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/051126©elodiedaguin_manonlisa__534_cmjn_fogra39-400x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/051126©elodiedaguin_manonlisa__534_cmjn_fogra39-400x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MANON LISA",
@@ -80755,7 +80374,7 @@
 ],
 "description": null,
 "summary": "Le rappeur Hippocampe Fou vient présenter un tout nouveau projet, après sa trilogie consacrée au cycle de l'eau, son spectacle musical immersif et son album de famille.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/page-artiste-cigale-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/page-artiste-cigale-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "HIPPOCAMPE FOU",
@@ -81167,7 +80786,7 @@
 "venue_slug": "theatre-des-champs-elysees",
 "source": "opendata",
 "time": "20:00",
-"url": "https://www.paris.fr/evenements/beethoven-1808-124757",
+"url": "https://www.paris.fr/evenements/beethoven-1808-123652",
 "ticket_url": "https://www.orchestredechambredeparis.com/concert/beethoven-1808/",
 "price": "De 10 à 64 €",
 "free": false,
@@ -81867,7 +81486,7 @@
 ],
 "description": null,
 "summary": "Brakence revient à Paris avec son mélange d'hyperpop, d'émo et d'électronique et ses textes très personnels, après les albums punk2, hypochondriac et son nouvel opus MarroW.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-brakence-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/650x650-brakence-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "BRAKENCE",
@@ -82386,7 +82005,7 @@
 ],
 "description": null,
 "summary": "Stanislas, jeune auteur-compositeur-interprète de Colombes révélé avec l'EP « Topless », défend son rap indie teinté de pop alternative.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/07/1080-x-1440-450x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/07/1080-x-1440-450x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "STANISLAS",
@@ -86054,7 +85673,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-13-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-13-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PIT BACCARDI",
@@ -86135,7 +85754,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/10/nataly-aukar-bio-photo-600x400.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/10/nataly-aukar-bio-photo-600x400.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NATALY AUKAR",
@@ -86387,7 +86006,7 @@
 ],
 "description": null,
 "summary": "Les Californiens de The Interrupters, figures du ska punk produites par Tim Armstrong, reviennent à Paris avec The Suicide Machines en première partie.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-2-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-2-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "THE INTERRUPTERS",
@@ -86730,7 +86349,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/dz_cigale_1800x1800-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/dz_cigale_1800x1800-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "DWEEZIL ZAPPA",
@@ -87151,7 +86770,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ISS",
@@ -90028,7 +89647,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/fr_paris_650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/fr_paris_650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FRANCIS ROSSI",
@@ -90182,9 +89801,9 @@
 "url": "https://open.spotify.com/artist/4qBlPNSxabM0Ah4N2URReU"
 },
 "youtube": {
-"videoId": "cICplFdNH38",
+"publishedAt": "2025-07-10",
 "title": "Planète Boum Boum, \"On veut du fret ferroviaire\" (live) - La der de \"La dernière\"",
-"publishedAt": "2025-07-10"
+"videoId": "cICplFdNH38"
 }
 }
 },
@@ -90226,9 +89845,9 @@
 "url": "https://open.spotify.com/artist/3GWHmhaBl7Lx4hygni7di3"
 },
 "youtube": {
-"videoId": "wPV9btLTJAg",
+"publishedAt": "2026-10-16",
 "title": "caesaria à lons le Saunier #concert #livemusic",
-"publishedAt": "2026-10-16"
+"videoId": "wPV9btLTJAg"
 }
 }
 },
@@ -90260,7 +89879,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/prio_gwendoline-nifaitniafaire-hd-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/prio_gwendoline-nifaitniafaire-hd-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "GWENDOLINE",
@@ -90310,7 +89929,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/bleu_nuage_normandie_2_photo_seule_1080x1080-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/bleu_nuage_normandie_2_photo_seule_1080x1080-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "BLEU NUAGE",
@@ -90359,7 +89978,7 @@
 ],
 "description": null,
 "summary": "Figure du rock métal français, No One Is Innocent, fort de dix albums et d'une solide réputation scénique, poursuit son combat rock sans concession. Le groupe revient avec le single Folamour, qui vise le duo Trump/Poutine.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/nooneisinnocent-bikini-creditphotoericcanto_10-600x400.jpeg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/nooneisinnocent-bikini-creditphotoericcanto_10-600x400.jpeg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "NO ONE IS INNOCENT",
@@ -90601,7 +90220,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/makoto_cigale_650x650-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/makoto_cigale_650x650-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MAKOTO SAN",
@@ -90987,17 +90606,17 @@
 "players": {
 "OMEGA NEBULA": {
 "bandcamp": {
-"url": "https://omega-nebula.bandcamp.com",
-"embed": "https://bandcamp.com/EmbeddedPlayer/album=3012669481/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+"embed": "https://bandcamp.com/EmbeddedPlayer/album=3012669481/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+"url": "https://omega-nebula.bandcamp.com"
 },
 "spotify": {
 "id": "2iWJJEfxmQK1CZeWqjh4Xn",
 "url": "https://open.spotify.com/artist/2iWJJEfxmQK1CZeWqjh4Xn"
 },
 "youtube": {
-"videoId": "oEsIOHqwevg",
+"publishedAt": "2023-09-27",
 "title": "OMEGA NEBULA  - 'Cleanse Of Energy' | Live @ Shambala | Chaiwallahs | 2023",
-"publishedAt": "2023-09-27"
+"videoId": "oEsIOHqwevg"
 }
 }
 },
@@ -91032,7 +90651,7 @@
 ],
 "description": null,
 "summary": "Le duo Felhur x Andro présente un nouveau show après une tournée indépendante : un rap doux et acide nourri de chanson, de rock et de techno, où Felhur écrit les textes et Andro signe les compositions. Après l'album-roman Liaisons & Ruptures et l'EP Pousser sur des cendres, porté par le titre viral Bébou.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/09/affiche-felhuretandro-7794-scaled-e1789656496947-535x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/09/affiche-felhuretandro-7794-scaled-e1789656496947-535x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FELHUR",
@@ -91095,7 +90714,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/2-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/2-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "FANTASTIC NEGRITO",
@@ -91147,7 +90766,7 @@
 ],
 "description": null,
 "summary": "La rappeuse Mona Guba, après le Solo Théâtre, la Boule Noire et la Maroquinerie, monte sur la scène de La Cigale avec des textes piquants et sincères, mêlant les genres, les messages engagés et l'humour.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "MONA GUBA",
@@ -91196,7 +90815,7 @@
 ],
 "description": null,
 "summary": "La Chica présente son nouvel album dans un live entièrement repensé : fini le piano-voix, elle joue en trio pour un set électronique et physique mêlant synthés, beats et voix.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-4-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-4-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LA CHICA",
@@ -91295,7 +90914,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/satine-©️shoot-me-alberto-format-650x650-1-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/satine-©️shoot-me-alberto-format-650x650-1-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "SATINE",
@@ -91442,7 +91061,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1080x1080_sansecri-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "RANDJESS",
@@ -91706,7 +91325,7 @@
 ],
 "description": null,
 "summary": "Le groupe punk Public Image Ltd (PiL), mené par John Lydon, passe par La Cigale dans le cadre de son « Actual Intelligence Tour », qui accompagne la sortie de son nouvel album studio Actual Intelligence enregistré à Porto et à Londres.",
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/pil_2027_visuelweb_salle_650x650-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/pil_2027_visuelweb_salle_650x650-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "PUBLIC IMAGE LTD",
@@ -92063,7 +91682,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/jessecook-lacigale-v1-photo-650x650-1-600x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/jessecook-lacigale-v1-photo-650x650-1-600x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "JESSE COOK",
@@ -92116,7 +91735,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/12/4_preview-e1797353422315-537x600.jpg",
+"image": "https://lacigale.fr/wp-content/uploads/2026/12/4_preview-e1797353422315-537x600.jpg.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "ESTL",
@@ -92336,7 +91955,7 @@
 ],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-15-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/1800x1800-15-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "LENAÏG",
@@ -92670,7 +92289,7 @@
 "subgenres": [],
 "description": null,
 "summary": null,
-"image": "https://lacigale.fr/wp-content/uploads/2026/11/650x650ensemble-600x600.png",
+"image": "https://lacigale.fr/wp-content/uploads/2026/11/650x650ensemble-600x600.png.webp",
 "address": "120 boulevard de Rochechouart, 75018 Paris",
 "area": "Pigalle",
 "headliner": "COLLECTIF ENSEMBLE !!!",
